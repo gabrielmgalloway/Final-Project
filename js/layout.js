@@ -105,8 +105,10 @@
       role: "img",
       "aria-label": GF.fill(labels.placeholderAlt, { brand: opts.brand, name: opts.name })
     }, [
-      el("span", { className: "placeholder-card__brand", text: opts.brand, "aria-hidden": "true" }),
-      el("span", { className: "placeholder-card__name", text: opts.name, "aria-hidden": "true" })
+      el("div", { className: "placeholder-card__inner", "aria-hidden": "true" }, [
+        el("span", { className: "placeholder-card__brand", text: opts.brand }),
+        el("span", { className: "placeholder-card__name", text: opts.name })
+      ])
     ]);
   };
 
