@@ -55,7 +55,8 @@
     "placeholderAlt": "Photo coming soon: {brand} {name}",
     "notVerified": "Not verified yet",
     "notPublished": "Not published",
-    "source": "Source"
+    "source": "Source",
+    "sourceNumbered": "Source {n}"
   },
   "home": {}
 }

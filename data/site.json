@@ -38,7 +38,7 @@
   },
   "hwoBox": {
     "title": "Why hard wax oil over polyurethane?",
-    "body": "",
+    "body": "Polyurethane forms a plastic-like film on top of the wood. Hard wax oil soaks in and hardens inside the wood, so the surface still looks and feels like wood. The bigger difference shows up years later: when polyurethane wears through or gets scratched, the usual fix is sanding the whole surface back to bare wood and starting over. Hard wax oil can be repaired in just the worn spot, with a cloth and a little more oil, so a well-used table or floor keeps looking good without a full refinish.",
     "learnMoreLabel": "Learn more",
     "learnMoreHref": "why-hard-wax-oil.html"
   },
@@ -54,7 +54,8 @@
     "notVerified": "Not verified yet",
     "notPublished": "Not published",
     "source": "Source",
-    "placeholderAlt": "Photo coming soon: {brand} {name}"
+    "placeholderAlt": "Photo coming soon: {brand} {name}",
+    "sourceNumbered": "Source {n}"
   },
   "home": {
     "headline": "Grain & Finish",
@@ -81,5 +82,51 @@
     },
     "finishCardsHeading": "Finishes we compare",
     "finishCardLinkLabel": "Compare brands →"
+  },
+  "whichFinish": {
+    "heading": "Which Finish Should I Use?",
+    "pickerLegend": "What are you finishing?",
+    "options": [
+      {
+        "tag": "tabletops",
+        "label": "Tabletops/countertops"
+      },
+      {
+        "tag": "floors",
+        "label": "Floors"
+      },
+      {
+        "tag": "furniture",
+        "label": "Furniture"
+      },
+      {
+        "tag": "cabinets",
+        "label": "Cabinets"
+      },
+      {
+        "tag": "outdoor",
+        "label": "Outdoor wood (decks, furniture)"
+      },
+      {
+        "tag": "food-contact",
+        "label": "Cutting boards/food-contact"
+      },
+      {
+        "tag": "all",
+        "label": "Show all finishes"
+      }
+    ],
+    "resultsSummary": "{count} finishes for: {option}",
+    "ourPick": "Our pick",
+    "bestFor": "Best for",
+    "pros": "Pros",
+    "cons": "Cons",
+    "durability": "Durability",
+    "maintenance": "Maintenance",
+    "priceRange": "Price range",
+    "compareButton": "Compare brands →",
+    "sources": "Sources",
+    "prompt": "Pick what you're finishing to see the finishes that suit it.",
+    "resultsSummaryAll": "All {count} finishes"
   }
 }

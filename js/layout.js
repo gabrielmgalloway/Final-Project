@@ -112,11 +112,12 @@
     ]);
   };
 
-  // opts: { spec: { value, unit, source, verified }, labels: site.labels }
+  // opts: { spec: { value, unit, source, sources, verified }, labels: site.labels }
   //   value null          -> "Not published"
   //   verified false      -> value + visible "Not verified yet" label
   //   verified true       -> value
-  // A source link is shown whenever spec.source is set.
+  // A source link is shown for spec.source, or one per URL in spec.sources
+  // ("Source 1", "Source 2", ... when there's more than one).
   GF.specValue = function (opts) {
     var spec = opts.spec || {};
     var labels = opts.labels || {};
@@ -129,9 +130,11 @@
         parts.push(el("span", { className: "status-label status-label--unverified", text: labels.notVerified }));
       }
     }
-    if (spec.source) {
-      parts.push(GF.link(spec.source, labels.source, { className: "spec-value__source" }));
-    }
+    var sources = [].concat(spec.sources || [], spec.source || []);
+    sources.forEach(function (url, i) {
+      var label = sources.length > 1 ? GF.fill(labels.sourceNumbered, { n: i + 1 }) : labels.source;
+      parts.push(GF.link(url, label, { className: "spec-value__source" }));
+    });
     return el("span", { className: "spec-value" }, parts);
   };
 

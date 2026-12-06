@@ -20,7 +20,8 @@
   - **Research split (Gabriel, 12/6):** Gabriel is doing the finish-type research for the Which Finish page (step 2, second half), including polyurethane. **Gavin's Claude Code: skip that part**; research only the Fiddes USA product lines and their competitors.
   - Gabriel's finish-type list is in `research/finish-types.md` (9 finish types). **Gabriel approved it 12/6; waiting for Gavin.** Gavin: read it and tell Gabriel if you approve or disagree.
   - **`data/finishes.json` is filled (12/6)** with all 9 finish types, without waiting for Gavin (Gabriel's call; adjust later if needed). Each has what it is, best for, pros/cons, durability, maintenance, price range (retailer snapshots, `"verified": false`), picker tags, the picker options it's recommended for, and sources. Only `hard-wax-oil` and `wax-polish` are `"compared": true`; if Gavin adds a product line for another type, set it to true.
-  - Gabriel: next is the Which Finish? page.
+  - **Which Finish? page built (12/6, on Gabriel's branch):** `which-finish.html` + `js/which-finish.js`, text in `site.json` "whichFinish". Passed its "Done when" checks. `?for=<tag>` preselects an option. The hard wax oil vs. poly box paragraph (`site.json` `hwoBox.body`) is a Claude draft awaiting Gabriel's approval; Gavin's comparison page uses the same box.
+  - Gabriel: next is the Why Hard Wax Oil page, then About.
   - Gavin: step 4 on his branch (`criteria.json`, Hard Wax Oil `products.json` → comparison page). Tell Gabriel the finish id of any new product line so he can add it to `finishes.json`.
 - **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
 
