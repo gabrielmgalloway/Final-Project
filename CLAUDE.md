@@ -18,9 +18,10 @@
 - **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
 - **Next:**
   - **Research split (Gabriel, 12/6):** Gabriel is doing the finish-type research for the Which Finish page (step 2, second half), including polyurethane. **Gavin's Claude Code: skip that part**; research only the Fiddes USA product lines and their competitors.
-  - Gabriel's finish-type list is in `research/finish-types.md` (9 finish types). **Gabriel approved it 12/6; waiting for Gavin.** Gavin: read it and tell Gabriel if you approve or disagree. `finishes.json` is filled after both approve.
+  - Gabriel's finish-type list is in `research/finish-types.md` (9 finish types). **Gabriel approved it 12/6; waiting for Gavin.** Gavin: read it and tell Gabriel if you approve or disagree.
+  - **`data/finishes.json` is filled (12/6)** with all 9 finish types, without waiting for Gavin (Gabriel's call; adjust later if needed). Each has what it is, best for, pros/cons, durability, maintenance, price range (retailer snapshots, `"verified": false`), picker tags, the picker options it's recommended for, and sources. Only `hard-wax-oil` and `wax-polish` are `"compared": true`; if Gavin adds a product line for another type, set it to true.
+  - Gabriel: next is the Which Finish? page.
   - Gavin: step 4 on his branch (`criteria.json`, Hard Wax Oil `products.json` → comparison page). Tell Gabriel the finish id of any new product line so he can add it to `finishes.json`.
-  - Gabriel: after approval, Which Finish? page.
 - **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
 
 ---

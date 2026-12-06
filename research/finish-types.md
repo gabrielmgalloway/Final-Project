@@ -1,6 +1,6 @@
 # Finish types for the Which Finish page — PROPOSAL
 
-**Status:** **approved by Gabriel (12/6)** with the answers below. **Waiting for Gavin's approval** (CLAUDE.md §6, step 2). Nothing here is in `data/finishes.json` yet.
+**Status:** **approved by Gabriel (12/6)** with the answers below. **Waiting for Gavin's approval** (CLAUDE.md §6, step 2). **Now in `data/finishes.json` (12/6)**, filled without waiting for Gavin; adjust later if needed.
 **Researched:** 2026-12-06 by Claude Code (Gabriel's session).
 **Scope:** every finish type a buyer might consider for the Which Finish picker (CLAUDE.md §4.2), including types Fiddes doesn't sell. Fiddes product lines and competitor brands are Gavin's half of the research and are not covered here.
 
