@@ -13,7 +13,7 @@
   - Step 1 (setup): Gabriel's four page shells, folders, empty `data/site.json` + `data/finishes.json`, README skeleton. Gavin makes his own files (`compare.html`, `best-brands.html`, `products.json`, `criteria.json`, their JS) on his branch.
   - Step 3 (shared design pieces): `css/styles.css` (all §5 values as CSS variables), `js/data.js` (`GF.load`, helpers), `js/layout.js` (top bar, sidebar, mobile ☰ menu + "Finish types" dropdown, footer, and the components `GF.accordion`, `GF.winnerBadge`, `GF.placeholderCard`, `GF.hwoBox`). Page scripts start with `GF.ready.then(({site, finishes}) => ...)`. All visible text, including button/badge labels, comes from `site.json` (`labels`, `hwoBox`, `nav`, etc.).
   - Prep for Gavin (12/6): `site.json` filled with the wording the spec gives (nav, footer, box title, labels); disclosure, "How we pick winners" text and the hard wax oil box text are still empty and stay hidden until written. `finishes.json` has `hard-wax-oil` and `wax-polish` (ids and names only). New shared component `GF.specValue` shows "Not verified yet" / "Not published" labels and source links.
-  - Temporary test page: `test.html` + `js/test.js` + `data/test/` (fake data). **Delete all three before merging to main.**
+  - Test page: `test.html` + `js/test.js` + `data/test/`. See "Shared pieces and the test page" in §11. Kept on purpose.
 - **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
 - **Next:** Step 2 (research, needs approval), then step 4 pages (Home first).
 - **Known issues:** see "Not yet decided" and "Ask the client" at the bottom.
@@ -243,7 +243,7 @@ Every product is rated on these 14 criteria plus Best Overall. If a criterion do
 13. Ease of application
 14. Aesthetics
 
-★ **Best Overall:** a summary verdict. **Decided 12/6 (Gabriel):** Best Overall goes to the product that leads in every category. How to handle a product that leads in most but not all categories, or a tie, is still open (see §14).
+★ **Best Overall:** a summary verdict. **Decided 12/6 (Gabriel):** Best Overall goes to the product that **wins the most categories**. If two or more products tie on category wins: **Fiddes wins if it's one of them; otherwise the cheaper one wins** (the winner of the Cost criterion). Criteria marked "tie" or "n/a" don't count as a win for anyone.
 
 ---
 
@@ -360,6 +360,13 @@ A `winner` can be a product id, `"tie"`, or `"n/a"`.
 - Shared files are changed only on Gabriel's branch. Gavin's branch pulls them in from `main`.
 - Pull the latest `main` before starting. Merge into `main` only after the page has been checked.
 
+### Shared pieces and the test page (read this, Gavin's Claude Code)
+- **`test.html` is a reference page, not part of the site.** It shows every shared piece (top bar, sidebar, mobile menus, footer, button, winner badges, accordion, spec value status labels, placeholder card, hard wax oil box) so you can see how they look and copy how they're called. Open it at `http://localhost:8000/test.html`. Its code is in `js/test.js`.
+- **All of its text and products are fake.** It reads from `data/test/`, never from the real data files. Never copy values from `data/test/` into `products.json` or any real data file, and never link to `test.html` from a real page.
+- It stays on `main` (Gabriel's decision, 12/6) until both people's pages are done; then Gabriel deletes `test.html`, `js/test.js` and `data/test/`. It's hidden from search engines (`noindex`).
+- The shared pieces live in `js/layout.js` (`GF.accordion`, `GF.winnerBadge`, `GF.specValue`, `GF.placeholderCard`, `GF.hwoBox`) and `js/data.js` (`GF.load`, `GF.el`, `GF.link`). Each is documented at the top of its file. Page scripts start with `GF.ready.then(({site, finishes}) => ...)` and load their own files with `GF.load("products")`.
+- Labels such as "Tie", "Winner: {name}" and "Not verified yet" come from `data/site.json` `labels`. If a page needs a new shared label or component, that's a Gabriel file: stop and ask, don't add it on Gavin's branch.
+
 ---
 
 ## 12. Build steps for Claude Code
@@ -420,12 +427,12 @@ Stop after each step so the owner can check it in the browser before moving on.
 ## 14. Not yet decided (team)
 
 - Test plan details (§13): testers and final tasks
-- Best Overall: the rule is "the product that leads in every category" (12/6). Still open: what happens when no product leads in every category (most category wins? equal weight for all 14?), and how to break a tie.
 - Heading font sizes and spacing scale
 - Check that the name "Grain & Finish" isn't already taken
 
 ### Decided
 
+- **12/6:** Best Overall = most category wins; ties go to Fiddes, otherwise to the cheaper product. Full rule in §7.
 - **12/6:** Fiddes product links look the same as competitor links (same button style).
 - **12/6:** Finish type ids are the finish name in lowercase with hyphens (`hard-wax-oil`, `wax-polish`). The `id` in `data/finishes.json` and the category `id` in `data/products.json` must match exactly, because the sidebar links to `compare.html?finish=<id>`.
 - **12/6:** In `products.json`, a spec the manufacturer doesn't publish has `"value": null`; the page shows "Not published". Use `GF.specValue()` from `js/layout.js` to show any spec value with its status label and source link.

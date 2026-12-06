@@ -1,7 +1,7 @@
 {
   "_note": "FAKE TEST DATA for test.html only.",
   "title": "Shared design pieces (test page)",
-  "intro": "This page only exists to check the shared pieces at 375, 768 and 1280px. All text and products here are fake. Delete test.html, js/test.js and data/test/ before merging to main.",
+  "intro": "This page only exists to check the shared pieces at 375, 768 and 1280px. All text and products here are fake. Never copy anything from here into the real data files.",
   "sections": {
     "type": "Type and colors",
     "buttons": "Button",

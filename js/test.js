@@ -1,4 +1,4 @@
-/* TEMPORARY test page script. Delete with test.html and data/test/ before merging to main. */
+/* Reference page for the shared pieces. Fake data only. See CLAUDE.md §11 "Shared pieces and the test page". */
 (function () {
   "use strict";
   var GF = window.GF;
