@@ -3,12 +3,30 @@
   "tagline": "Honest comparisons of premium wood finishes.",
   "lastUpdated": "2026-12-06",
   "nav": [
-    { "label": "Home", "href": "index.html" },
-    { "label": "Which Finish?", "href": "which-finish.html" },
-    { "label": "Compare", "href": "compare.html" },
-    { "label": "Best Brands", "href": "best-brands.html" },
-    { "label": "Why Hard Wax Oil", "href": "why-hard-wax-oil.html" },
-    { "label": "About", "href": "about.html" }
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Which Finish?",
+      "href": "which-finish.html"
+    },
+    {
+      "label": "Compare",
+      "href": "compare.html"
+    },
+    {
+      "label": "Best Brands",
+      "href": "best-brands.html"
+    },
+    {
+      "label": "Why Hard Wax Oil",
+      "href": "why-hard-wax-oil.html"
+    },
+    {
+      "label": "About",
+      "href": "about.html"
+    }
   ],
   "footer": {
     "copyright": "Grain & Finish © 2026"
@@ -38,5 +56,30 @@
     "source": "Source",
     "placeholderAlt": "Photo coming soon: {brand} {name}"
   },
-  "home": {}
+  "home": {
+    "headline": "Grain & Finish",
+    "pitch": "Honest comparisons of premium wood finishes.",
+    "buttons": [
+      {
+        "label": "Specific Finish Comparisons",
+        "href": "compare.html"
+      },
+      {
+        "label": "Which Finish Should I Use?",
+        "href": "which-finish.html"
+      },
+      {
+        "label": "Best Brand for Each Finish",
+        "href": "best-brands.html"
+      }
+    ],
+    "hwoTeaser": {
+      "heading": "Why hard wax oil?",
+      "body": "Hard wax oil soaks into the wood and hardens there, so the surface still looks and feels like wood instead of a plastic coating. When it wears, you can usually touch up just the worn spot instead of sanding the whole piece back.",
+      "linkLabel": "Learn more",
+      "linkHref": "why-hard-wax-oil.html"
+    },
+    "finishCardsHeading": "Finishes we compare",
+    "finishCardLinkLabel": "Compare brands →"
+  }
 }
