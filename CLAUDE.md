@@ -16,7 +16,11 @@
   - Step 4, Home page (merged to `main` 12/6): `index.html` + `js/home.js`, all text in `site.json` "home". Passed its "Done when" checks and the Habit 1 test. The two teaser sentences and the "Finishes we compare" heading are Claude drafts awaiting Gabriel's approval.
   - Test page: `test.html` + `js/test.js` + `data/test/`. See "Shared pieces and the test page" in §11. Kept on purpose.
 - **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
-- **Next:** Gavin starts step 4 on his branch (Hard Wax Oil `products.json` → comparison page). Gabriel: approve Home page, then Which Finish? (needs finish-type research first). Step 2 is "either"; suggested split: Gavin researches the Fiddes catalog + competitors (feeds `products.json`), Gabriel researches finish types (feeds `finishes.json`). Not agreed yet.
+- **Next:**
+  - **Research split (Gabriel, 12/6):** Gabriel is doing the finish-type research for the Which Finish page (step 2, second half), including polyurethane. **Gavin's Claude Code: skip that part**; research only the Fiddes USA product lines and their competitors.
+  - Gabriel's finish-type list goes in `research/finish-types.md`. Both Gabriel and Gavin approve it before `finishes.json` is filled. Gavin: read it and tell Gabriel if you approve.
+  - Gavin: step 4 on his branch (`criteria.json`, Hard Wax Oil `products.json` → comparison page). Tell Gabriel the finish id of any new product line so he can add it to `finishes.json`.
+  - Gabriel: after approval, Which Finish? page.
 - **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
 
 ---
