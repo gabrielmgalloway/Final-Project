@@ -1,0 +1,39 @@
+{
+  "_note": "FAKE TEST DATA for test.html only.",
+  "title": "Shared design pieces (test page)",
+  "intro": "This page only exists to check the shared pieces at 375, 768 and 1280px. All text and products here are fake. Delete test.html, js/test.js and data/test/ before merging to main.",
+  "sections": {
+    "type": "Type and colors",
+    "buttons": "Button",
+    "badges": "Winner badges",
+    "accordion": "Accordion (dropdown sections)",
+    "cards": "Placeholder cards",
+    "hwo": "Hard wax oil vs. poly box"
+  },
+  "type": {
+    "h1": "Heading 1 (temporary size)",
+    "h2": "Heading 2 (temporary size)",
+    "h3": "Heading 3 (temporary size)",
+    "h4": "Heading 4 (temporary size)",
+    "body": "Body text is DM Sans at 18px with a line height of about 1.6. This sentence is long enough to wrap so you can judge the line length and spacing.",
+    "muted": "Small muted text, #6B6B6B.",
+    "linkText": "A sample text link"
+  },
+  "buttonLabel": "Sample button",
+  "badges": [
+    { "winner": "Sample Brand One Product" },
+    { "winner": "Sample Brand Two Product" },
+    { "winner": "tie" },
+    { "winner": "n/a" }
+  ],
+  "accordions": [
+    { "title": "Sample criterion: Drying time", "winner": "Sample Brand One Product", "body": "Two to four sentences explaining the verdict would go here. This one is fake." },
+    { "title": "Sample criterion: Odor", "winner": "tie", "body": "Fake explanation for a tie." },
+    { "title": "Sample criterion: Tint options", "winner": "n/a", "body": "Fake explanation for a criterion that doesn't apply." }
+  ],
+  "cards": [
+    { "brand": "Sample Brand One", "name": "Product Name" },
+    { "brand": "Sample Brand Two", "name": "A Longer Sample Product Name" },
+    { "brand": "Sample Brand Three", "name": "Product" }
+  ]
+}

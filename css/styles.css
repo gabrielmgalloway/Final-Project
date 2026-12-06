@@ -1,1 +1,422 @@
-/* Grain & Finish styles. Design system (CLAUDE.md §5) added in build step 3. */
+/* ==========================================================================
+   Grain & Finish — shared styles
+   Design system from CLAUDE.md §5. Change colors, fonts and sizes here,
+   in the variables below, not in individual rules.
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display&display=swap");
+
+:root {
+  /* Colors (palette: Charcoal & Brass) */
+  --color-bg: #FFFFFF;
+  --color-text: #1E1E1E;
+  --color-heading: #2F2A26;
+  --color-brass: #B08442;        /* buttons, winner badges, accents */
+  --color-on-brass: #1E1E1E;     /* never white on brass */
+  --color-muted: #6B6B6B;        /* small/muted text: no lighter than this */
+
+  /* Neutrals derived from the palette, for card backgrounds and borders.
+     Not in §5; added so cards and dividers have something to use. */
+  --color-surface: #F7F3ED;
+  --color-border: #E2DCD3;
+
+  /* Fonts */
+  --font-heading: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-size-body: 18px;
+  --font-size-small: 16px;
+  --line-height-body: 1.6;
+
+  /* TEMPORARY heading scale and spacing scale.
+     §14 says these aren't decided yet. Change them here only. */
+  --font-size-h1: clamp(2.25rem, 1.6rem + 2.6vw, 3.25rem);
+  --font-size-h2: clamp(1.75rem, 1.4rem + 1.4vw, 2.25rem);
+  --font-size-h3: 1.5rem;
+  --font-size-h4: 1.25rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4.5rem;
+
+  /* Layout */
+  --max-width: 1280px;
+  --sidebar-width: 240px;
+  --gutter: clamp(1rem, 0.5rem + 2vw, 2rem);
+  --radius: 0;                   /* square corners everywhere */
+  --focus-ring: 3px solid var(--color-brass);
+}
+
+/* ---------- Base ---------- */
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  color: var(--color-heading);
+  line-height: 1.2;
+  margin: 0 0 var(--space-3);
+}
+h1 { font-size: var(--font-size-h1); }
+h2 { font-size: var(--font-size-h2); }
+h3 { font-size: var(--font-size-h3); }
+h4 { font-size: var(--font-size-h4); }
+
+p { margin: 0 0 var(--space-3); }
+
+img { max-width: 100%; height: auto; display: block; }
+
+/* Brass text on white is under 4.5:1, so links use the heading color
+   with a brass underline instead of brass text. */
+a {
+  color: var(--color-heading);
+  text-decoration: underline;
+  text-decoration-color: var(--color-brass);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+a:hover { text-decoration-thickness: 3px; }
+
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.muted,
+small { color: var(--color-muted); font-size: var(--font-size-small); }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-3);
+  top: -100px;
+  z-index: 100;
+  background: var(--color-brass);
+  color: var(--color-on-brass);
+  padding: var(--space-2) var(--space-3);
+  font-weight: 600;
+}
+.skip-link:focus { top: var(--space-3); }
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;              /* comfortable tap target */
+  padding: 0.6rem 1.4rem;
+  border: 2px solid var(--color-brass);
+  border-radius: var(--radius);
+  background: var(--color-brass);
+  color: var(--color-on-brass);
+  font-family: var(--font-body);
+  font-size: var(--font-size-body);
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background: #9C7438; border-color: #9C7438; }
+.btn:focus-visible { outline: 3px solid var(--color-heading); outline-offset: 2px; }
+
+/* ---------- Top bar ---------- */
+
+.site-header {
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-bg);
+}
+.site-header__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-3) var(--gutter);
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+.site-logo {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--color-heading);
+  text-decoration: none;
+  white-space: nowrap;
+  margin-right: auto;
+}
+.site-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+}
+.site-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  padding: var(--space-1) 0;
+  border-bottom: 3px solid transparent;
+}
+.site-nav a:hover,
+.site-nav a[aria-current="page"] { border-bottom-color: var(--color-brass); }
+
+/* Buttons that only show on small screens (☰ menu, finish types) */
+.header-toggle {
+  display: none;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0.4rem 0.8rem;
+  border: 2px solid var(--color-heading);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  color: var(--color-heading);
+  font-family: var(--font-body);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  cursor: pointer;
+}
+.header-toggle[aria-expanded="true"] { background: var(--color-surface); }
+.header-toggle__icon { font-size: 1.2rem; line-height: 1; }
+
+.header-panel { display: none; }
+
+/* ---------- Page layout: sidebar + main ---------- */
+
+.layout {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-5) var(--gutter) var(--space-7);
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  gap: var(--space-6);
+}
+.layout > main { min-width: 0; }
+
+.sidebar__heading {
+  font-family: var(--font-body);
+  font-size: var(--font-size-small);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-muted);
+  margin-bottom: var(--space-3);
+}
+.finish-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.finish-list a {
+  display: block;
+  padding: var(--space-2) var(--space-3);
+  border-left: 3px solid var(--color-border);
+  text-decoration: none;
+}
+.finish-list a:hover { border-left-color: var(--color-brass); background: var(--color-surface); }
+.finish-list a[aria-current="page"] {
+  border-left-color: var(--color-brass);
+  background: var(--color-surface);
+  font-weight: 600;
+}
+
+/* ---------- Small screens: ☰ menu + finish dropdown, no sidebar ----------
+   Breakpoint 1023px: at 768px a sidebar plus six top-bar links doesn't fit,
+   so tablets get the mobile layout. Change this number in all three places
+   below if the team decides otherwise. */
+@media (max-width: 1023px) {
+  .site-header__inner { flex-wrap: wrap; gap: var(--space-2); }
+  .header-toggle { display: inline-flex; }
+  .site-nav--desktop { display: none; }
+  .header-panel {
+    flex-basis: 100%;
+    padding-top: var(--space-2);
+  }
+  .header-panel.is-open { display: block; }
+  .header-panel .site-nav ul { flex-direction: column; gap: 0; }
+  .header-panel .site-nav a,
+  .header-panel .finish-list a {
+    display: block;
+    padding: var(--space-2) 0;
+    border-bottom: 1px solid var(--color-border);
+    border-left: 0;
+  }
+  .header-panel .site-nav a[aria-current="page"],
+  .header-panel .finish-list a[aria-current="page"] {
+    border-bottom-color: var(--color-brass);
+    background: none;
+  }
+  .layout { grid-template-columns: minmax(0, 1fr); padding-top: var(--space-4); }
+  .sidebar { display: none; }
+}
+@media (max-width: 420px) {
+  .site-logo { font-size: 1.35rem; flex-basis: 100%; }
+  .site-header__inner { row-gap: var(--space-3); }
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: var(--font-size-small);
+}
+.site-footer__inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--space-5) var(--gutter);
+  display: grid;
+  gap: var(--space-3);
+}
+.site-footer .site-nav ul { gap: var(--space-1) var(--space-4); }
+.site-footer .site-nav a { font-weight: 400; border-bottom: 0; text-decoration: underline; text-decoration-color: var(--color-brass); }
+.site-footer p { margin: 0; }
+.site-footer .footer-meta { color: var(--color-muted); }
+.site-footer .footer-name { font-family: var(--font-heading); font-size: 1.25rem; color: var(--color-heading); }
+
+/* ---------- Accordion (dropdown sections) ---------- */
+
+.accordion {
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+.accordion + .accordion { border-top: 0; }
+.accordion__heading { margin: 0; font-size: inherit; }
+.accordion__button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-2);
+  border: 0;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--color-heading);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-h4);
+  text-align: left;
+  cursor: pointer;
+}
+.accordion__button:hover { background: var(--color-surface); }
+.accordion__title { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
+.accordion__icon {
+  flex: none;
+  width: 0.7em; height: 0.7em;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translate(-25%, -25%);
+  transition: transform 0.15s;
+}
+.accordion__button[aria-expanded="true"] .accordion__icon { transform: rotate(-135deg); }
+.accordion__panel { padding: 0 var(--space-2) var(--space-4); }
+.accordion__panel[hidden] { display: none; }
+
+/* Small accordion used in the footer ("How we pick winners") */
+.accordion--small { border: 0 !important; }
+.accordion--small .accordion__button {
+  width: auto;
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: var(--font-size-small);
+  text-decoration: underline;
+  text-decoration-color: var(--color-brass);
+  text-underline-offset: 3px;
+}
+.accordion--small .accordion__button:hover { background: none; }
+.accordion--small .accordion__panel { padding: var(--space-2) 0 0; max-width: 70ch; color: var(--color-text); }
+
+/* ---------- Winner badge ----------
+   Looks the same whichever brand wins. */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 0.2rem 0.65rem;
+  border: 2px solid var(--color-brass);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: var(--font-size-small);
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: normal;
+}
+.badge--winner { background: var(--color-brass); color: var(--color-on-brass); }
+.badge--tie { background: var(--color-bg); color: var(--color-text); }
+.badge--na { background: var(--color-bg); color: var(--color-muted); border-color: var(--color-border); font-weight: 600; }
+
+/* ---------- Placeholder card (4:3) ---------- */
+
+.placeholder-card {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  text-align: center;
+  background:
+    repeating-linear-gradient(100deg, transparent 0 22px, rgba(176, 132, 66, 0.07) 22px 24px),
+    var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-brass);
+}
+.placeholder-card__brand {
+  font-size: var(--font-size-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.placeholder-card__name {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-h3);
+  color: var(--color-heading);
+  line-height: 1.2;
+}
+
+/* ---------- "Why hard wax oil over polyurethane?" box ---------- */
+
+.hwo-box {
+  border: 1px solid var(--color-border) !important;
+  border-left: 5px solid var(--color-brass) !important;
+  background: var(--color-surface);
+  margin: var(--space-5) 0;
+}
+.hwo-box .accordion__button { padding: var(--space-4); }
+.hwo-box .accordion__button:hover { background: #F1EBE2; }
+.hwo-box .accordion__panel { padding: 0 var(--space-4) var(--space-4); max-width: 75ch; }
+
+/* ---------- Message shown when data can't load ---------- */
+
+.load-error {
+  border: 2px solid var(--color-heading);
+  padding: var(--space-4);
+  margin: var(--space-4) 0;
+}

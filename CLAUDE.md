@@ -9,8 +9,12 @@
 ## Current status
 
 - **Last updated:** 2026-12-06
-- **Built so far:** Build step 1 (setup) done on Gabriel's branch: Gabriel's four page shells (`index`, `which-finish`, `why-hard-wax-oil`, `about`), `css/styles.css`, `js/data.js`, `js/layout.js`, one JS file per Gabriel page, empty `data/site.json` and `data/finishes.json`, `images/` folders, README skeleton. Gavin's files (`compare.html`, `best-brands.html`, `products.json`, `criteria.json`, their JS) not created yet: ownership question open.
-- **Next:** Build step 3 (shared design pieces). Step 2 (research) still to do.
+- **Built so far (Gabriel's branch):**
+  - Step 1 (setup): Gabriel's four page shells, folders, empty `data/site.json` + `data/finishes.json`, README skeleton. Gavin makes his own files (`compare.html`, `best-brands.html`, `products.json`, `criteria.json`, their JS) on his branch.
+  - Step 3 (shared design pieces): `css/styles.css` (all §5 values as CSS variables), `js/data.js` (`GF.load`, helpers), `js/layout.js` (top bar, sidebar, mobile ☰ menu + "Finish types" dropdown, footer, and the components `GF.accordion`, `GF.winnerBadge`, `GF.placeholderCard`, `GF.hwoBox`). Page scripts start with `GF.ready.then(({site, finishes}) => ...)`. All visible text, including button/badge labels, comes from `site.json` (`labels`, `hwoBox`, `nav`, etc.).
+  - Temporary test page: `test.html` + `js/test.js` + `data/test/` (fake data). **Delete all three before merging to main.**
+- **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
+- **Next:** Step 2 (research, needs approval), then step 4 pages (Home first).
 - **Known issues:** see "Not yet decided" and "Ask the client" at the bottom.
 
 ---

@@ -1,0 +1,40 @@
+{
+  "_note": "FAKE TEST DATA for test.html only. Delete the data/test folder before merging to main.",
+  "siteName": "Grain & Finish",
+  "tagline": "[Test] Sample tagline",
+  "lastUpdated": "2026-12-06",
+  "nav": [
+    { "label": "Home", "href": "index.html" },
+    { "label": "Which Finish?", "href": "which-finish.html" },
+    { "label": "Compare", "href": "compare.html" },
+    { "label": "Best Brands", "href": "best-brands.html" },
+    { "label": "Why Hard Wax Oil", "href": "why-hard-wax-oil.html" },
+    { "label": "About", "href": "about.html" }
+  ],
+  "footer": {
+    "copyright": "Grain & Finish © 2026"
+  },
+  "disclosure": "[Test] Sample disclosure line. Real wording pending Tom.",
+  "howWePickWinners": {
+    "label": "How we pick winners",
+    "body": "[Test] Sample text explaining the scoring method. The real method isn't decided yet. This paragraph is long enough to check how a few lines of text wrap inside the footer at different screen widths."
+  },
+  "hwoBox": {
+    "title": "Why hard wax oil over polyurethane?",
+    "body": "[Test] Sample paragraph. The real answer is written in build step 4. This text is here only to check that the box expands, that the paragraph wraps nicely, and that the Learn more button sits below it.",
+    "learnMoreLabel": "Learn more",
+    "learnMoreHref": "why-hard-wax-oil.html"
+  },
+  "labels": {
+    "skipToContent": "Skip to content",
+    "mainNav": "Main",
+    "menu": "Menu",
+    "finishTypes": "Finish types",
+    "lastUpdated": "Last updated: {date}",
+    "winner": "Winner: {name}",
+    "tie": "Tie",
+    "notApplicable": "N/A for this product type",
+    "placeholderAlt": "Photo coming soon: {brand} {name}"
+  },
+  "home": {}
+}

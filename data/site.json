@@ -1,9 +1,32 @@
 {
   "siteName": "",
+  "tagline": "",
   "lastUpdated": "",
   "nav": [],
-  "home": {},
-  "footer": {},
+  "footer": {
+    "copyright": ""
+  },
   "disclosure": "",
-  "howWePickWinners": ""
+  "howWePickWinners": {
+    "label": "",
+    "body": ""
+  },
+  "hwoBox": {
+    "title": "",
+    "body": "",
+    "learnMoreLabel": "",
+    "learnMoreHref": ""
+  },
+  "labels": {
+    "skipToContent": "",
+    "mainNav": "",
+    "menu": "",
+    "finishTypes": "",
+    "lastUpdated": "",
+    "winner": "",
+    "tie": "",
+    "notApplicable": "",
+    "placeholderAlt": ""
+  },
+  "home": {}
 }
