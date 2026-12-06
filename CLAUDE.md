@@ -1,0 +1,444 @@
+# CLAUDE.md — Grain & Finish (wood finish review site)
+
+> This file is the project spec AND Claude Code's memory for this project.
+> Read all of it before doing anything. If something here is unclear or contradicts itself, ask. Don't guess.
+> Update the **Current status** section at the end of every work session.
+
+---
+
+## Current status
+
+- **Last updated:** 2026-12-03
+- **Built so far:** nothing yet. Spec finished 12/3.
+- **Next:** Phase 1 (research and approval of product lines).
+- **Known issues:** see "Not yet decided" and "Ask the client" at the bottom.
+
+---
+
+## 1. Project summary
+
+**Grain & Finish** is a wood finish review and comparison site built by Gabriel Galloway and Gavin Sandner for their client **Tom Nobles, who runs Fiddes USA**. Its users are higher-end buyers who finish wood themselves (DIYers and handymen) and want a second opinion before buying. The one main thing it must do is **compare wood finishes fairly and make the case for hard wax oil, so buyers trust it and choose Fiddes products**, while still saying so when a competitor is better.
+
+---
+
+## 2. Users and goals
+
+| User | What they need to accomplish |
+|---|---|
+| **High-end DIYer** (main user) | One of three things, each with its own home page button: (A) dig into a full brand comparison for a finish type, (B) figure out which type of finish to use for their project, (C) get a quick answer on which brand is best for a finish type. |
+| **Handyman / finisher** | Same needs and same pages as the DIYer. No special features. |
+| **Tom (client / owner)** | Have a credible, fair-looking site he can send a link to when customers ask "why Fiddes?" |
+
+---
+
+## 3. Site map and navigation
+
+### Pages
+
+| Page | File | Reached from |
+|---|---|---|
+| Home | `index.html` | Logo, top bar |
+| Which Finish Should I Use? | `which-finish.html` | Home button B, top bar |
+| Full comparison (one per finish type) | `compare.html?finish=<id>` | Home button A, top bar "Compare", sidebar, Which Finish page |
+| Quick verdict / Best Brands (one per finish type) | `best-brands.html?finish=<id>` | Home button C, top bar "Best Brands" |
+| Why Hard Wax Oil? | `why-hard-wax-oil.html` | Top bar, home teaser, hard wax oil vs. poly box "Learn more" |
+| About | `about.html` | Top bar |
+
+`compare.html` and `best-brands.html` each open with a **dropdown to pick the finish type**. The page fills in from the data files for whichever finish is picked.
+
+### On every page
+
+- **Top bar (desktop and mobile):** Home · Which Finish? · Compare · Best Brands · Why Hard Wax Oil · About
+- **Left sidebar (desktop):** lists every finish type the site compares; each links to its full comparison page.
+- **Mobile:** the sidebar disappears, and the finish types move into a dropdown in the top bar. The top bar links collapse into a ☰ menu.
+- **Footer:**
+  - "Grain & Finish © 2026"
+  - "Last updated: [date]" (read from `data/site.json`)
+  - One-line disclosure of the Fiddes USA connection (**wording pending Tom**; see Ask the client #1)
+  - Main links repeated
+  - A small **"How we pick winners"** link that expands to explain the scoring method
+
+### Words: "finish," not "stain"
+
+- Everything visitors read says **"finish."** Hard wax oil and wax polish are finishes, not stains.
+- **"Stain" is used only in page `<title>`s and meta descriptions**, so people who search "stain" still find the site. Example: `Hard Wax Oil Finish & Stain Comparison | Grain & Finish`.
+
+---
+
+## 4. Page-by-page requirements
+
+### 4.1 Home
+**Purpose:** say what the site is, and send each visitor down the right path.
+
+Sections, in order:
+1. **Headline + pitch:** "Grain & Finish," then "Honest comparisons of premium wood finishes."
+2. **Three buttons:**
+   - A: **"Specific Finish Comparisons"** → `compare.html`
+   - B: **"Which Finish Should I Use?"** → `which-finish.html`
+   - C: **"Best Brand for Each Finish"** → `best-brands.html`
+3. **"Why hard wax oil?" teaser:** two sentences plus a "Learn more" link to the Why Hard Wax Oil page.
+4. **Finish type cards:** one card per finish type the site compares, each linking to its comparison page.
+5. Footer.
+
+**Done when:** all three buttons go to the right page, the cards come from the data file, and it looks right at 375px and 1280px.
+
+### 4.2 Which Finish Should I Use?
+**Purpose:** help someone who doesn't know which *type* of finish they need. Covers **every** finish type a buyer might consider, including types Fiddes doesn't sell, such as polyurethane.
+
+- **Layout:** a picker titled **"What are you finishing?"** with these options:
+  Tabletops/countertops · Floors · Furniture · Cabinets · Outdoor wood (decks, furniture) · Cutting boards/food-contact · **Show all finishes**
+- Picking an option shows the matching finish types. Each one shows, in this order:
+  1. What it is (one sentence)
+  2. Best for… (project types)
+  3. Pros and cons
+  4. Durability and maintenance level
+  5. Price range
+  6. A **"Compare brands →"** button, only for finish types the site compares (none for poly)
+- **Hard wax oil is the recommended choice** wherever it fits the project. Poly is described honestly, but it is never the recommendation here.
+- The **"Why hard wax oil over polyurethane?" box** (4.5) appears on this page, next to where poly is shown.
+
+**Done when:** every picker option shows at least one finish, "Show all" shows all of them, the box expands, and the "Compare brands" buttons land on the right comparison.
+
+### 4.3 Full comparison page (`compare.html`, button A)
+**Purpose:** the in-depth comparison of every brand in one finish type.
+
+Sections, in order:
+1. **Finish type dropdown** (preselected from `?finish=`)
+2. **Header:** finish name + a one-paragraph explanation of what this finish type is
+3. **Overview:** most common uses + the best overall brand with a one-sentence reason + a link to that product
+4. **Quick comparison table:** every brand side by side, with key specs at a glance (scrolls sideways or collapses on mobile)
+5. **One dropdown (accordion) per criterion** (§7). Each shows a winner badge (or "Tie" / "N/A for this product type"), a 2–4 sentence reason, and each brand's value.
+6. **"Best Overall" dropdown, placed near the bottom** after the criteria. It holds the summary verdict plus runner-up picks (e.g., "Best budget pick," "Easiest for beginners").
+7. **Product links:** one for every brand. Fiddes products link to their Fiddes USA product page; competitors link to their official product page.
+8. **"Why hard wax oil over polyurethane?" box** (hard wax oil comparisons only), see 4.5
+9. **Customer review summary** (per product, optional): common praise and complaints, **paraphrased and linked to real sources.**
+
+**No polyurethane products in comparisons.** Comparisons are between brands of the same finish type.
+
+**Done when:** every criterion dropdown shows a winner, Tie, or N/A with a reason; every value has a source or a status label; and every product link works.
+
+### 4.4 Quick verdict page (`best-brands.html`, button C)
+**Purpose:** the fast answer, a short version of the comparison page.
+
+1. **Finish type dropdown**
+2. **Winning brand name + placeholder photo** (4:3)
+3. **"Why it wins":** 2–3 sentences
+4. **A link to that product's page** (Fiddes USA page for Fiddes products, official page for competitors)
+5. **"See full comparison →"** button to `compare.html?finish=<same id>`
+
+No runner-ups, no table, no disclosure line here (the footer carries the disclosure).
+
+**Done when:** switching the dropdown changes the verdict, and both links work.
+
+### 4.5 "Why hard wax oil over polyurethane?" box
+- A **collapsed card** (not a pop-up that blocks the page) titled "Why hard wax oil over polyurethane?"
+- Clicking it expands a one-paragraph answer.
+- A **"Learn more"** button at the bottom goes to the Why Hard Wax Oil page.
+- Appears on hard wax oil comparison pages and on the Which Finish page.
+- Must be usable by keyboard (Enter/Space toggles, `aria-expanded` set).
+
+### 4.6 Why Hard Wax Oil?
+**Purpose:** the strong, easy-to-find case for hard wax oil over polyurethane.
+
+Sections, in order:
+1. What hard wax oil is and how it works
+2. Benefits
+3. **"When poly might make sense"**: one short, honest section. This is the only place the site says poly can be the better choice.
+4. Hard wax oil vs. poly comparison table
+5. Call to action: links to the hard wax oil comparison and to buy Fiddes Hard Wax Oil
+
+**Done when:** the argument is clear and strong, the poly section is short and honest, and both call-to-action links work.
+
+### 4.7 About
+- Who made the site and why
+- The Fiddes USA connection (disclosure; **wording pending Tom**)
+- Data sources and the last-updated date
+- ("How we pick winners" lives in the footer link, not here.)
+
+### 4.8 Images (prototype and final)
+No real photos yet. Each product shows a **placeholder card** (4:3, brand + product name, styled to match the site). **Never download or hotlink competitor product photos.** Keep a list of every image needed in the README.
+
+---
+
+## 5. Design system
+
+### Colors (palette: Charcoal & Brass)
+| Use | Hex |
+|---|---|
+| Page background | `#FFFFFF` |
+| Body text | `#1E1E1E` |
+| Headings | `#2F2A26` |
+| Buttons, winner badges, accents | `#B08442` (brass) |
+| Text on brass | `#1E1E1E`. **Never white on brass** (not enough contrast) |
+| Small/muted text | `#6B6B6B` (no lighter, so it still meets WCAG AA) |
+
+- Winner badges look **the same whichever brand wins.**
+- Don't copy Fiddes's own brand colors.
+
+### Fonts (Google Fonts)
+- **Headings:** DM Serif Display
+- **Body:** DM Sans, **18px**, line height about 1.6
+- Heading sizes: *not decided yet* (see "Not yet decided")
+
+### Layout rules
+- **Max content width:** 1280px, centered
+- **Buttons:** square corners (**0px radius**), brass fill, dark text
+- **Images/placeholders:** **4:3**
+- Generous white space; it should feel like a trustworthy review site, not an ad.
+- Responsive breakpoints to check: **375px, 768px, 1280px**
+
+### Reference sites
+| Site | Borrow | Avoid |
+|---|---|---|
+| Wirecutter | "Our pick / Runner-up / Budget pick" verdict boxes | Long walls of text before the answer |
+| RTINGS | Clean side-by-side comparison tables | Cluttered, data-heavy look with too many numbers |
+| Rubio Monocoat / Osmo sites | Premium wood photos and white space | Salesy, one-brand feel |
+
+---
+
+## 6. Products and research rules
+
+### Known matchups (from Tom)
+| Finish type | Fiddes product | Competitors |
+|---|---|---|
+| Hard Wax Oil | Fiddes Hard Wax Oil | Osmo Polyx-Oil, Rubio Monocoat Oil Plus 2C |
+| Wax Polish | Fiddes Supreme Wax Polish | Briwax |
+
+### Everything else
+Claude Code researches **every product line Fiddes USA sells** (starting from the Fiddes USA website) and 2–3 main competitors for each, plus the finish types for the Which Finish page (including polyurethane). **Present the full list to Gabriel and Gavin and wait for approval before building it.**
+
+### Honesty rules (non-negotiable)
+- **Never invent** specs, prices, test results, ratings, reviews, or quotes.
+- Every spec value carries a **source URL** (manufacturer page, technical data sheet, or retailer listing).
+- Every value has a status, shown on the page:
+  - `"verified": true` → show the value
+  - `"verified": false` → show the value with a visible **"Not verified yet"** label (allowed on the prototype only)
+  - Manufacturer doesn't publish it → show **"Not published"**
+- If a competitor is better on a criterion or a whole product, **the site says so**, with the same visual weight as a Fiddes win. Fiddes gets the benefit of the doubt only on true ties or judgment calls.
+- Review summaries are paraphrased from real public sources and linked. No long copied passages.
+
+---
+
+## 7. Review criteria (from the team's research)
+
+Every product is rated on these 14 criteria plus Best Overall. If a criterion doesn't apply, show "N/A for this product type"; don't hide the row.
+
+1. Cost (price + price per sq ft)
+2. Sanding grit level
+3. Application options
+4. Drying time (hours)
+5. Curing time (days)
+6. Number of coats
+7. Abrasion between coats
+8. Coverage claims
+9. Sheen levels
+10. Tint options
+11. Odor
+12. Sanding scratches
+13. Ease of application
+14. Aesthetics
+
+★ **Best Overall:** a summary verdict. The weighting is *not decided yet* (see below). Claude Code may propose one; the team chooses.
+
+---
+
+## 8. Data and file structure
+
+**Rule for Claude Code: no content typed directly into page code. Pages read everything from the data files.**
+
+```
+/
+├── CLAUDE.md                 ← this file
+├── README.md                 ← for people (see Habit 3)
+├── index.html
+├── which-finish.html
+├── compare.html
+├── best-brands.html
+├── why-hard-wax-oil.html
+├── about.html
+├── css/
+│   └── styles.css            ← colors, fonts, layout rules as CSS variables
+├── js/
+│   ├── data.js               ← loads the JSON files
+│   ├── layout.js             ← top bar, sidebar, footer (shared on every page)
+│   └── [one file per page]
+├── data/
+│   ├── site.json             ← site name, nav links, home text, footer text, disclosure, "how we pick winners", lastUpdated
+│   ├── finishes.json         ← every finish type (incl. poly): what it is, best for, pros/cons, durability, price range, picker tags, compared yes/no
+│   ├── criteria.json         ← the 14 criteria: id, name, short explanation
+│   └── products.json         ← comparison categories, products, spec values, verdicts, links
+└── images/
+    ├── placeholders/         ← placeholder-<brand>-<product>.jpg
+    └── products/             ← real photos later: <brand>-<product>.jpg (lowercase, hyphens)
+```
+
+### `products.json` shape (Claude Code may refine; keep this idea)
+```json
+{
+  "categories": [
+    {
+      "id": "hard-wax-oil",
+      "name": "Hard Wax Oil",
+      "intro": "...",
+      "commonUses": ["Tabletops", "Floors", "Furniture"],
+      "bestOverall": { "productId": "fiddes-hwo", "reason": "...", "runnersUp": [{ "label": "Best budget pick", "productId": "..." }] },
+      "showHwoBox": true,
+      "verdicts": { "cost": { "winner": "osmo-polyx", "explanation": "..." } },
+      "products": ["fiddes-hwo", "osmo-polyx", "rubio-monocoat-2c"]
+    }
+  ],
+  "products": {
+    "fiddes-hwo": {
+      "brand": "Fiddes",
+      "name": "Hard Wax Oil",
+      "productUrl": "https://... (Fiddes USA product page)",
+      "image": "images/placeholders/placeholder-fiddes-hwo.jpg",
+      "specs": {
+        "dryTimeHours": { "value": "...", "unit": "hours", "source": "https://...", "verified": false }
+      },
+      "reviewSummary": { "pros": ["..."], "cons": ["..."], "sources": ["https://..."] }
+    }
+  }
+}
+```
+A `winner` can be a product id, `"tie"`, or `"n/a"`.
+
+---
+
+## 9. Technical requirements
+
+- **Plain HTML, CSS, and vanilla JavaScript.** No frameworks, no build step, no backend, no paid services.
+- Pages load the JSON with `fetch()`, which **doesn't work by double-clicking `index.html`**. Preview with a local server (`python3 -m http.server`) or the GitHub Pages link.
+- **Hosting:** GitHub Pages from the `main` branch, for both class deadlines. A different host for the public launch is an open question.
+- **Responsive:** works at 375px, 768px, and 1280px. Mobile matters, since people check it in the store or on the job.
+- **Accessible:** semantic HTML; dropdowns, accordions, and the picker work by keyboard; `aria-expanded` on toggles; alt text on every image; WCAG AA contrast.
+- **SEO basics:** a unique `<title>` and meta description per page (with "stain" for search, see §3).
+- External links open in a new tab.
+
+---
+
+## 10. Priorities
+
+### Must have for the prototype (Mon 12/7)
+- All six pages, the three home buttons, the top bar + sidebar (mobile dropdown), and the footer
+- **Every researched product line** (after the team approves the list), with unchecked values labeled "Not verified yet"
+- Which Finish picker, comparison dropdowns and tables, quick verdict pages, and the hard wax oil vs. poly box
+- The full design system (§5)
+- Works on phones
+- Merged to `main` and live on GitHub Pages
+
+### Must have for the final (Mon 12/14)
+- Every spec checked against its source; **no "Not verified yet" labels left**
+- Tom's answers applied (disclosure, product priorities, click tracking if he wants it)
+- Fixes from user testing
+- README complete
+- Site live at a public link
+
+### Nice to have
+- Real photos replacing the placeholders, plus an image carousel (arrows, swipe, captions)
+
+### Stretch feature
+- **DIY Tutorials with videos:** step-by-step guides per finish type (prep → sand → apply → buff → cure → maintain), with embedded how-to videos on each tutorial page. **Don't build until asked.**
+
+---
+
+## 11. Team workflow (two people, one repo)
+
+| Person | Owns | Branch |
+|---|---|---|
+| **Gabriel** | Home, Which Finish?, Why Hard Wax Oil, About, **and all shared files** (`css/`, `js/layout.js`, `js/data.js`, `data/site.json`, `data/finishes.json`, CLAUDE.md, README.md) | Gabriel's branch (already set up) |
+| **Gavin** | Full comparison page, quick verdict page, `data/products.json`, `data/criteria.json` | Gavin's branch (already set up) |
+
+**Rules for Claude Code:**
+- At the start of each session, **ask who you're working with and confirm you're on their branch.**
+- Only edit files that person owns. If a change needs a file the other person owns, stop and say so.
+- Shared files are changed only on Gabriel's branch. Gavin's branch pulls them in from `main`.
+- Pull the latest `main` before starting. Merge into `main` only after the page has been checked.
+
+---
+
+## 12. Build steps for Claude Code
+
+Stop after each step so the owner can check it in the browser before moving on.
+
+1. **Setup (Gabriel):** create the folder structure in §8, a README skeleton, and the empty data files.
+2. **Research (either):** research the Fiddes USA catalog, competitors, and the finish types for the Which Finish page. Present the list. **Wait for approval.**
+3. **Shared design pieces first (Gabriel):** CSS variables from §5, then the top bar, sidebar + mobile dropdown, footer, button, winner badge, accordion, placeholder card, hard wax oil vs. poly box, and the data loader. Check them on one test page at 375/768/1280.
+4. **Pages, one at a time in priority order:**
+   - Gavin: `products.json` for Hard Wax Oil → comparison page → quick verdict page → Wax Polish → remaining approved product lines
+   - Gabriel: Home → Which Finish? (with `finishes.json`) → Why Hard Wax Oil → About
+   - Check each page against its "Done when" before starting the next.
+5. **Merge and publish:** merge both branches into `main`, turn on GitHub Pages, and check on a real phone.
+6. **Prototype check (before 12/7):** run the content test below, then usability testing.
+7. **Final (by 12/14):** verify every value, apply Tom's answers, fix testing problems, finish the README.
+
+### Development habits (required)
+1. **Keep content separate from code.**
+   - Text, lists, and settings live in `data/*.json`; pictures go in `images/` with consistent names. Pages read from the data files.
+   - **Test it:** add one new product to `products.json` (or one finish to `finishes.json`) and confirm it appears on the site without editing any other file.
+2. **Keep CLAUDE.md up to date.** Update it whenever a decision changes, and update the **Current status** section (what's built, what's next, known issues) at the end of every work session.
+3. **Create a README.md** for people (Tom, the teacher, whoever maintains it next):
+   - What the site is and who it's for
+   - How to view it and where it's hosted
+   - How to update content step by step, written for a non-programmer (which data file to edit, with an example)
+   - Folder structure, the list of images still needed, and the date of last update
+
+---
+
+## 13. Test plan
+
+> **Status: deferred by the team.** Fill this in before testing the prototype. The tasks below are a **draft** and haven't been approved yet.
+
+- **Who tests:** 3–5 people who match real users (DIYers or handymen, not classmates). *Testers: TBD.* Tom tests separately for content and accuracy.
+- **Devices:** testers' own phones, plus one desktop.
+- **How to run a session (10–15 min):** say "We're testing the site, not you. Please think out loud." Give one task at a time. Don't help or point. Note hesitations, wrong taps, and confusion. Finish with a few questions.
+
+**Draft tasks:**
+| # | Task (read to tester) | Success looks like |
+|---|---|---|
+| 1 | "In 10 seconds, tell me what this site is for." | Says it compares wood finishes |
+| 2 | "You're refinishing a dining table. Find which finish you should use." | Uses the picker and lands on a finish |
+| 3 | "Find the best hard wax oil brand, and go to where you'd buy it." | Reaches the verdict and clicks the product link |
+| 4 | "Which hard wax oil dries fastest?" | Finds it in the drying time dropdown in under 30 seconds |
+| 5 | "Why would someone pick hard wax oil over polyurethane?" | Opens the box or the Why page and explains one reason |
+| 6 | "Who made this site, and are they connected to any brand?" | Finds the disclosure or the About page |
+
+**What to measure:** task success (alone / with a hint / not completed), time on task 3, problems seen (confusion, wrong taps, unreadable text), and 1–5 ratings (easy to use, looks professional, would use it again).
+
+**Results log** (fix the problems most testers hit first):
+| Problem found | Testers who hit it | Fix | Retested? |
+|---|---|---|---|
+| | | | |
+
+---
+
+## 14. Not yet decided (team)
+
+- Test plan details (§13): testers and final tasks
+- Best Overall weighting (which criteria count most)
+- Heading font sizes and spacing scale
+- Whether Fiddes product links get a different button style from competitor links, or all look the same
+- Check that the name "Grain & Finish" isn't already taken
+
+## 15. Ask the client (Tom)
+
+1. **Disclosure:** your interview notes say the site should have "no relation to Fiddes." The site is meant to recommend Fiddes, though, and the FTC's review rules say a site controlled by a business can't present itself as independent. **Is a short disclosure line in the footer OK, and what wording?**
+2. **Product lines:** confirm the list of Fiddes products the site should cover, and **which products you most want to sell.**
+3. **Updates:** after December, will you update the site yourself (prices, products)? If so, the README will walk you through it.
+4. **Click tracking:** do you want tracking tags on Fiddes links so you can see how many visitors the site sends you?
+5. **Photos:** can you send Fiddes product photos and use-case photos for the site?
+6. **Accuracy check:** please review the Fiddes specs, prices, and any claims before the final (12/14).
+7. **Launch:** after the class, do you want a custom domain or a different host?
+
+---
+
+## Appendix: key decisions from the spec interview (12/3)
+
+- Home has three buttons, one per visitor need: full comparison (A), which finish type (B), quick best brand (C). C is the short version of A.
+- Tom's only stated goal: a credible link to send to customers.
+- Handymen use the same pages as DIYers.
+- Option C on scope: every product line researched and built for the prototype; unchecked values labeled "Not verified yet."
+- Hard wax oil is recommended over poly site-wide; the only exception is a short, honest "When poly might make sense" section.
+- No polyurethane in brand comparisons; poly appears on the Which Finish page and the Why Hard Wax Oil page.
+- "Finish" in visible text; "stain" in titles and meta descriptions for search.
+- Videos and DIY Tutorials are combined into one stretch feature.
