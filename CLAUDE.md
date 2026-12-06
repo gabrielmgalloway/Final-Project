@@ -8,9 +8,9 @@
 
 ## Current status
 
-- **Last updated:** 2026-12-03
-- **Built so far:** nothing yet. Spec finished 12/3.
-- **Next:** Phase 1 (research and approval of product lines).
+- **Last updated:** 2026-12-06
+- **Built so far:** Build step 1 (setup) done on Gabriel's branch: Gabriel's four page shells (`index`, `which-finish`, `why-hard-wax-oil`, `about`), `css/styles.css`, `js/data.js`, `js/layout.js`, one JS file per Gabriel page, empty `data/site.json` and `data/finishes.json`, `images/` folders, README skeleton. Gavin's files (`compare.html`, `best-brands.html`, `products.json`, `criteria.json`, their JS) not created yet: ownership question open.
+- **Next:** Build step 3 (shared design pieces). Step 2 (research) still to do.
 - **Known issues:** see "Not yet decided" and "Ask the client" at the bottom.
 
 ---
