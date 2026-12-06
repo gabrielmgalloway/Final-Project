@@ -128,5 +128,160 @@
     "sources": "Sources",
     "prompt": "Pick what you're finishing to see the finishes that suit it.",
     "resultsSummaryAll": "All {count} finishes"
+  },
+  "whyHwo": {
+    "heading": "Why Hard Wax Oil?",
+    "lead": "For tabletops, floors, furniture and cabinets, hard wax oil gives you a finish that looks like wood, feels like wood, and can be repaired one spot at a time.",
+    "sourcesLabel": "Sources",
+    "whatItIs": {
+      "heading": "What hard wax oil is and how it works",
+      "paragraphs": [
+        "Hard wax oil is a blend of natural oils and waxes. The oil soaks into the wood and hardens inside it as it cures. The wax stays near the surface, adding a thin layer of protection that still lets the wood breathe.",
+        "Because it works inside the wood instead of sitting on top of it, there's no plastic shell to crack or peel as the wood expands and shrinks with the seasons. The surface keeps the look and feel of real wood."
+      ],
+      "sources": [
+        "https://workshopcompanion.com/know-how/materials/finish/hard-wax-finish.html",
+        "https://www.rubiomonocoatusa.com/blogs/blog/what-is-hardwax-oil",
+        "https://www.woodcraft.com/blogs/sanding-finishing/hard-wax-oil-finishes",
+        "https://osmouk.com/faq/wood/hardwax-oil-protects-and-seals-wood-floors/"
+      ]
+    },
+    "benefits": {
+      "heading": "Benefits",
+      "items": [
+        {
+          "title": "Looks and feels like wood",
+          "text": "There's no plastic film between your hand and the grain. The finish brings out the wood's color and texture instead of covering it."
+        },
+        {
+          "title": "Repair just the worn spot",
+          "text": "Scratches and worn areas can be cleaned and touched up with a little more oil, and they blend into the rest of the surface. With polyurethane, the usual fix is sanding the whole surface back to bare wood and recoating."
+        },
+        {
+          "title": "Won't crack, peel or flake",
+          "text": "With no surface film, there's nothing to lift or chip as the wood moves."
+        },
+        {
+          "title": "Easy to apply",
+          "text": "It's wiped or buffed on with a cloth or pad, usually in one or two thin coats, with no sanding between coats and no brush marks to worry about."
+        },
+        {
+          "title": "Safe around the home once cured",
+          "text": "Many hard wax oils are described as safe for food contact and children's toys once fully cured. Retailers say this of Fiddes Hard Wax Oil too. Check the label of the product you buy."
+        }
+      ],
+      "sources": [
+        "https://rubiomonocoatusa.com/blogs/blog/hardwax-oil-vs-polyurethane",
+        "https://archipro.co.nz/article/oil-hardwax-oil-or-polyurethane-vidaspace",
+        "https://www.bobvila.com/articles/best-hardwood-floor-finish/",
+        "https://www.agwoodcare.co.uk/blog/hardwax-oils-why-use-them",
+        "https://finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
+        "https://www.canadianwoodworking.com/tipstechniques/hardwax-oil",
+        "https://www.wood-finishes-direct.com/product/hard-wax-oil",
+        "https://ardec.ca/en/p/1181/chopping-board-oil-3099"
+      ]
+    },
+    "whenPoly": {
+      "heading": "When poly might make sense",
+      "intro": "Polyurethane can be the better choice if:",
+      "items": [
+        "You want a high-gloss look.",
+        "The surface will see spills that could stain, and they won't always be wiped up quickly.",
+        "You're recoating over an existing varnish or poly and don't want to strip it. Hard wax oil needs bare wood.",
+        "The lowest upfront cost matters most."
+      ],
+      "sources": [
+        "https://www.bobvila.com/articles/best-hardwood-floor-finish/",
+        "https://www.builddirect.com/blogs/expert-advice-on-flooring/oil-vs-urethane-wood-floor-finish-which-one-is-right-for-you",
+        "https://www.wood-finishes-direct.com/product/hard-wax-oil"
+      ]
+    },
+    "table": {
+      "heading": "Hard wax oil vs. polyurethane",
+      "columns": [
+        "",
+        "Hard wax oil",
+        "Polyurethane",
+        "Edge"
+      ],
+      "edgeNames": {
+        "hwo": "Hard wax oil",
+        "poly": "Polyurethane"
+      },
+      "evenLabel": "Depends",
+      "rows": [
+        {
+          "label": "Look and feel",
+          "hwo": "Natural; you feel the wood",
+          "poly": "A film on top that can look and feel like plastic",
+          "edge": "hwo"
+        },
+        {
+          "label": "Fixing scratches and wear",
+          "hwo": "Touch up just the worn spot",
+          "poly": "Usually sand the whole surface and recoat",
+          "edge": "hwo"
+        },
+        {
+          "label": "Cracking and peeling",
+          "hwo": "No film to crack or peel",
+          "poly": "The film can chip or peel as it wears",
+          "edge": "hwo"
+        },
+        {
+          "label": "Applying it",
+          "hwo": "Wiped on, 1–2 thin coats, no sanding between",
+          "poly": "Brushed on in several coats, sanding between coats; brush marks and dust can show",
+          "edge": "hwo"
+        },
+        {
+          "label": "Stain resistance",
+          "hwo": "Good if spills are wiped up",
+          "poly": "Very good",
+          "edge": "poly"
+        },
+        {
+          "label": "Sheen choices",
+          "hwo": "Mostly matte to satin",
+          "poly": "Matte to high gloss",
+          "edge": "poly"
+        },
+        {
+          "label": "Everyday care",
+          "hwo": "Clean with soap made for oiled wood; recoat busy areas every few years",
+          "poly": "Little care until it wears through",
+          "edge": "poly"
+        },
+        {
+          "label": "Overall toughness",
+          "hwo": "Sources disagree on how it compares",
+          "poly": "Rated among the toughest by general guides",
+          "edge": "even"
+        },
+        {
+          "label": "Price",
+          "priceFrom": "finishes",
+          "edge": "poly"
+        }
+      ],
+      "sources": [
+        "https://rubiomonocoatusa.com/blogs/blog/hardwax-oil-vs-polyurethane",
+        "https://archipro.co.nz/article/oil-hardwax-oil-or-polyurethane-vidaspace",
+        "https://www.bobvila.com/articles/best-hardwood-floor-finish/",
+        "https://www.builddirect.com/blogs/expert-advice-on-flooring/oil-vs-urethane-wood-floor-finish-which-one-is-right-for-you",
+        "https://finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
+        "https://www.homedepot.com/c/ah/how-to-apply-polyurethane/9ba683603be9fa5395fab901d96f5888",
+        "https://finewoodworking.com/2004/11/01/selecting-a-finish"
+      ],
+      "showEdge": true
+    },
+    "cta": {
+      "heading": "Ready to choose a hard wax oil?",
+      "compareLabel": "Compare hard wax oil brands →",
+      "compareHref": "compare.html?finish=hard-wax-oil",
+      "buyLabel": "Buy Fiddes Hard Wax Oil →",
+      "buyCategory": "hard-wax-oil",
+      "buyBrand": "Fiddes"
+    }
   }
 }
