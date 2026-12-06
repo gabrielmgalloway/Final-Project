@@ -9,13 +9,13 @@
 ## Current status
 
 - **Last updated:** 2026-12-06
-- **Built so far (Gabriel's branch):**
+- **Built so far (merged to `main` 12/6):**
   - Step 1 (setup): Gabriel's four page shells, folders, empty `data/site.json` + `data/finishes.json`, README skeleton. Gavin makes his own files (`compare.html`, `best-brands.html`, `products.json`, `criteria.json`, their JS) on his branch.
   - Step 3 (shared design pieces): `css/styles.css` (all §5 values as CSS variables), `js/data.js` (`GF.load`, helpers), `js/layout.js` (top bar, sidebar, mobile ☰ menu + "Finish types" dropdown, footer, and the components `GF.accordion`, `GF.winnerBadge`, `GF.placeholderCard`, `GF.hwoBox`). Page scripts start with `GF.ready.then(({site, finishes}) => ...)`. All visible text, including button/badge labels, comes from `site.json` (`labels`, `hwoBox`, `nav`, etc.).
   - Prep for Gavin (12/6): `site.json` filled with the wording the spec gives (nav, footer, box title, labels); disclosure, "How we pick winners" text and the hard wax oil box text are still empty and stay hidden until written. `finishes.json` has `hard-wax-oil` and `wax-polish` (ids and names only). New shared component `GF.specValue` shows "Not verified yet" / "Not published" labels and source links.
   - Test page: `test.html` + `js/test.js` + `data/test/`. See "Shared pieces and the test page" in §11. Kept on purpose.
 - **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
-- **Next:** Step 2 (research, needs approval), then step 4 pages (Home first).
+- **Next:** Gavin starts step 4 on his branch (Hard Wax Oil `products.json` → comparison page). Gabriel: step 4 Home page, and step 2 research. Step 2 is "either"; suggested split: Gavin researches the Fiddes catalog + competitors (feeds `products.json`), Gabriel researches finish types (feeds `finishes.json`). Not agreed yet.
 - **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
 
 ---
