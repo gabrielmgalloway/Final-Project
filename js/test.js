@@ -49,6 +49,10 @@
         }))
       ]),
 
+      section(demo.sections.specs, demo.specs.map(function (row) {
+        return el("p", null, [el("strong", { text: row.label + ": " }), GF.specValue({ spec: row.spec, labels: labels })]);
+      })),
+
       section(demo.sections.cards, [
         el("div", { style: "display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:var(--space-4)" },
           demo.cards.map(function (c) { return GF.placeholderCard({ brand: c.brand, name: c.name, labels: labels }); }))

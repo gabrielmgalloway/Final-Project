@@ -12,6 +12,7 @@
 - **Built so far (Gabriel's branch):**
   - Step 1 (setup): Gabriel's four page shells, folders, empty `data/site.json` + `data/finishes.json`, README skeleton. Gavin makes his own files (`compare.html`, `best-brands.html`, `products.json`, `criteria.json`, their JS) on his branch.
   - Step 3 (shared design pieces): `css/styles.css` (all §5 values as CSS variables), `js/data.js` (`GF.load`, helpers), `js/layout.js` (top bar, sidebar, mobile ☰ menu + "Finish types" dropdown, footer, and the components `GF.accordion`, `GF.winnerBadge`, `GF.placeholderCard`, `GF.hwoBox`). Page scripts start with `GF.ready.then(({site, finishes}) => ...)`. All visible text, including button/badge labels, comes from `site.json` (`labels`, `hwoBox`, `nav`, etc.).
+  - Prep for Gavin (12/6): `site.json` filled with the wording the spec gives (nav, footer, box title, labels); disclosure, "How we pick winners" text and the hard wax oil box text are still empty and stay hidden until written. `finishes.json` has `hard-wax-oil` and `wax-polish` (ids and names only). New shared component `GF.specValue` shows "Not verified yet" / "Not published" labels and source links.
   - Temporary test page: `test.html` + `js/test.js` + `data/test/` (fake data). **Delete all three before merging to main.**
 - **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
 - **Next:** Step 2 (research, needs approval), then step 4 pages (Home first).
@@ -242,7 +243,7 @@ Every product is rated on these 14 criteria plus Best Overall. If a criterion do
 13. Ease of application
 14. Aesthetics
 
-★ **Best Overall:** a summary verdict. The weighting is *not decided yet* (see below). Claude Code may propose one; the team chooses.
+★ **Best Overall:** a summary verdict. **Decided 12/6 (Gabriel):** Best Overall goes to the product that leads in every category. How to handle a product that leads in most but not all categories, or a tie, is still open (see §14).
 
 ---
 
@@ -419,10 +420,15 @@ Stop after each step so the owner can check it in the browser before moving on.
 ## 14. Not yet decided (team)
 
 - Test plan details (§13): testers and final tasks
-- Best Overall weighting (which criteria count most)
+- Best Overall: the rule is "the product that leads in every category" (12/6). Still open: what happens when no product leads in every category (most category wins? equal weight for all 14?), and how to break a tie.
 - Heading font sizes and spacing scale
-- Whether Fiddes product links get a different button style from competitor links, or all look the same
 - Check that the name "Grain & Finish" isn't already taken
+
+### Decided
+
+- **12/6:** Fiddes product links look the same as competitor links (same button style).
+- **12/6:** Finish type ids are the finish name in lowercase with hyphens (`hard-wax-oil`, `wax-polish`). The `id` in `data/finishes.json` and the category `id` in `data/products.json` must match exactly, because the sidebar links to `compare.html?finish=<id>`.
+- **12/6:** In `products.json`, a spec the manufacturer doesn't publish has `"value": null`; the page shows "Not published". Use `GF.specValue()` from `js/layout.js` to show any spec value with its status label and source link.
 
 ## 15. Ask the client (Tom)
 

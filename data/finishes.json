@@ -1,3 +1,6 @@
 {
-  "finishes": []
+  "finishes": [
+    { "id": "hard-wax-oil", "name": "Hard Wax Oil", "compared": true },
+    { "id": "wax-polish", "name": "Wax Polish", "compared": true }
+  ]
 }

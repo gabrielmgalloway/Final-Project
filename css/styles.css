@@ -369,6 +369,27 @@ small { color: var(--color-muted); font-size: var(--font-size-small); }
 .badge--tie { background: var(--color-bg); color: var(--color-text); }
 .badge--na { background: var(--color-bg); color: var(--color-muted); border-color: var(--color-border); font-weight: 600; }
 
+/* ---------- Spec value + status labels ---------- */
+
+.spec-value {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
+}
+.status-label {
+  display: inline-block;
+  padding: 0 0.45rem;
+  border: 1px dashed var(--color-muted);
+  border-radius: var(--radius);
+  color: var(--color-muted);
+  font-size: var(--font-size-small);
+  font-weight: 600;
+  line-height: 1.5;
+}
+.status-label--not-published { border-style: solid; }
+.spec-value__source { font-size: var(--font-size-small); }
+
 /* ---------- Placeholder card (4:3) ---------- */
 
 .placeholder-card {

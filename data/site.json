@@ -1,32 +1,42 @@
 {
-  "siteName": "",
-  "tagline": "",
-  "lastUpdated": "",
-  "nav": [],
+  "siteName": "Grain & Finish",
+  "tagline": "Honest comparisons of premium wood finishes.",
+  "lastUpdated": "2026-12-06",
+  "nav": [
+    { "label": "Home", "href": "index.html" },
+    { "label": "Which Finish?", "href": "which-finish.html" },
+    { "label": "Compare", "href": "compare.html" },
+    { "label": "Best Brands", "href": "best-brands.html" },
+    { "label": "Why Hard Wax Oil", "href": "why-hard-wax-oil.html" },
+    { "label": "About", "href": "about.html" }
+  ],
   "footer": {
-    "copyright": ""
+    "copyright": "Grain & Finish © 2026"
   },
   "disclosure": "",
   "howWePickWinners": {
-    "label": "",
+    "label": "How we pick winners",
     "body": ""
   },
   "hwoBox": {
-    "title": "",
+    "title": "Why hard wax oil over polyurethane?",
     "body": "",
-    "learnMoreLabel": "",
-    "learnMoreHref": ""
+    "learnMoreLabel": "Learn more",
+    "learnMoreHref": "why-hard-wax-oil.html"
   },
   "labels": {
-    "skipToContent": "",
-    "mainNav": "",
-    "menu": "",
-    "finishTypes": "",
-    "lastUpdated": "",
-    "winner": "",
-    "tie": "",
-    "notApplicable": "",
-    "placeholderAlt": ""
+    "skipToContent": "Skip to content",
+    "mainNav": "Main",
+    "menu": "Menu",
+    "finishTypes": "Finish types",
+    "lastUpdated": "Last updated: {date}",
+    "winner": "Winner: {name}",
+    "tie": "Tie",
+    "notApplicable": "N/A for this product type",
+    "notVerified": "Not verified yet",
+    "notPublished": "Not published",
+    "source": "Source",
+    "placeholderAlt": "Photo coming soon: {brand} {name}"
   },
   "home": {}
 }

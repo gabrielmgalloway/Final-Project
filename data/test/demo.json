@@ -8,7 +8,8 @@
     "badges": "Winner badges",
     "accordion": "Accordion (dropdown sections)",
     "cards": "Placeholder cards",
-    "hwo": "Hard wax oil vs. poly box"
+    "hwo": "Hard wax oil vs. poly box",
+    "specs": "Spec values with status labels"
   },
   "type": {
     "h1": "Heading 1 (temporary size)",
@@ -21,19 +22,77 @@
   },
   "buttonLabel": "Sample button",
   "badges": [
-    { "winner": "Sample Brand One Product" },
-    { "winner": "Sample Brand Two Product" },
-    { "winner": "tie" },
-    { "winner": "n/a" }
+    {
+      "winner": "Sample Brand One Product"
+    },
+    {
+      "winner": "Sample Brand Two Product"
+    },
+    {
+      "winner": "tie"
+    },
+    {
+      "winner": "n/a"
+    }
   ],
   "accordions": [
-    { "title": "Sample criterion: Drying time", "winner": "Sample Brand One Product", "body": "Two to four sentences explaining the verdict would go here. This one is fake." },
-    { "title": "Sample criterion: Odor", "winner": "tie", "body": "Fake explanation for a tie." },
-    { "title": "Sample criterion: Tint options", "winner": "n/a", "body": "Fake explanation for a criterion that doesn't apply." }
+    {
+      "title": "Sample criterion: Drying time",
+      "winner": "Sample Brand One Product",
+      "body": "Two to four sentences explaining the verdict would go here. This one is fake."
+    },
+    {
+      "title": "Sample criterion: Odor",
+      "winner": "tie",
+      "body": "Fake explanation for a tie."
+    },
+    {
+      "title": "Sample criterion: Tint options",
+      "winner": "n/a",
+      "body": "Fake explanation for a criterion that doesn't apply."
+    }
   ],
   "cards": [
-    { "brand": "Sample Brand One", "name": "Product Name" },
-    { "brand": "Sample Brand Two", "name": "A Longer Sample Product Name" },
-    { "brand": "Sample Brand Three", "name": "Product" }
+    {
+      "brand": "Sample Brand One",
+      "name": "Product Name"
+    },
+    {
+      "brand": "Sample Brand Two",
+      "name": "A Longer Sample Product Name"
+    },
+    {
+      "brand": "Sample Brand Three",
+      "name": "Product"
+    }
+  ],
+  "specs": [
+    {
+      "label": "Verified value",
+      "spec": {
+        "value": "8–10",
+        "unit": "hours",
+        "source": "https://example.com/sample-tds",
+        "verified": true
+      }
+    },
+    {
+      "label": "Unverified value",
+      "spec": {
+        "value": "12",
+        "unit": "hours",
+        "source": "https://example.com/sample-listing",
+        "verified": false
+      }
+    },
+    {
+      "label": "Not published",
+      "spec": {
+        "value": null,
+        "unit": "hours",
+        "source": null,
+        "verified": false
+      }
+    }
   ]
 }

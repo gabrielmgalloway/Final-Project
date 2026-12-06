@@ -4,12 +4,30 @@
   "tagline": "[Test] Sample tagline",
   "lastUpdated": "2026-12-06",
   "nav": [
-    { "label": "Home", "href": "index.html" },
-    { "label": "Which Finish?", "href": "which-finish.html" },
-    { "label": "Compare", "href": "compare.html" },
-    { "label": "Best Brands", "href": "best-brands.html" },
-    { "label": "Why Hard Wax Oil", "href": "why-hard-wax-oil.html" },
-    { "label": "About", "href": "about.html" }
+    {
+      "label": "Home",
+      "href": "index.html"
+    },
+    {
+      "label": "Which Finish?",
+      "href": "which-finish.html"
+    },
+    {
+      "label": "Compare",
+      "href": "compare.html"
+    },
+    {
+      "label": "Best Brands",
+      "href": "best-brands.html"
+    },
+    {
+      "label": "Why Hard Wax Oil",
+      "href": "why-hard-wax-oil.html"
+    },
+    {
+      "label": "About",
+      "href": "about.html"
+    }
   ],
   "footer": {
     "copyright": "Grain & Finish © 2026"
@@ -34,7 +52,10 @@
     "winner": "Winner: {name}",
     "tie": "Tie",
     "notApplicable": "N/A for this product type",
-    "placeholderAlt": "Photo coming soon: {brand} {name}"
+    "placeholderAlt": "Photo coming soon: {brand} {name}",
+    "notVerified": "Not verified yet",
+    "notPublished": "Not published",
+    "source": "Source"
   },
   "home": {}
 }

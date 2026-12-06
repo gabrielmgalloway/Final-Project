@@ -9,6 +9,7 @@
    GF.winnerBadge(opts)        -> "Winner: X" / "Tie" / "N/A for this product type"
    GF.placeholderCard(opts)    -> 4:3 placeholder image card
    GF.hwoBox(opts)             -> "Why hard wax oil over polyurethane?" box
+   GF.specValue(opts)          -> a spec value with its status label and source link
 
    All visible text comes from data/site.json and data/finishes.json.
    ========================================================================== */
@@ -109,10 +110,34 @@
     ]);
   };
 
+  // opts: { spec: { value, unit, source, verified }, labels: site.labels }
+  //   value null          -> "Not published"
+  //   verified false      -> value + visible "Not verified yet" label
+  //   verified true       -> value
+  // A source link is shown whenever spec.source is set.
+  GF.specValue = function (opts) {
+    var spec = opts.spec || {};
+    var labels = opts.labels || {};
+    var parts = [];
+    if (spec.value === null || spec.value === undefined || spec.value === "") {
+      parts.push(el("span", { className: "status-label status-label--not-published", text: labels.notPublished }));
+    } else {
+      parts.push(el("span", { className: "spec-value__value", text: spec.unit ? spec.value + " " + spec.unit : String(spec.value) }));
+      if (spec.verified !== true) {
+        parts.push(el("span", { className: "status-label status-label--unverified", text: labels.notVerified }));
+      }
+    }
+    if (spec.source) {
+      parts.push(GF.link(spec.source, labels.source, { className: "spec-value__source" }));
+    }
+    return el("span", { className: "spec-value" }, parts);
+  };
+
   // opts: { box: site.hwoBox, headingLevel }
   // A collapsed card, not a pop-up. Expands to a paragraph + "Learn more".
   GF.hwoBox = function (opts) {
     var box = opts.box || {};
+    if (!box.title || !box.body) return document.createDocumentFragment(); // nothing to show until the text is written
     return GF.accordion({
       title: box.title,
       headingLevel: opts.headingLevel || 2,
@@ -226,7 +251,7 @@
         site.lastUpdated
           ? el("p", { className: "footer-meta", text: GF.fill(site.labels.lastUpdated, { date: GF.formatDate(site.lastUpdated) }) })
           : null,
-        how.label
+        how.label && how.body
           ? GF.accordion({ title: how.label, content: how.body, headingLevel: 2, className: "accordion--small" })
           : null
       ])
