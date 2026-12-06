@@ -16,7 +16,7 @@
   - Test page: `test.html` + `js/test.js` + `data/test/`. See "Shared pieces and the test page" in §11. Kept on purpose.
 - **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
 - **Next:** Step 2 (research, needs approval), then step 4 pages (Home first).
-- **Known issues:** see "Not yet decided" and "Ask the client" at the bottom.
+- **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
 
 ---
 
