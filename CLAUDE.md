@@ -18,7 +18,7 @@
 - **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
 - **Next:**
   - **Research split (Gabriel, 12/6):** Gabriel is doing the finish-type research for the Which Finish page (step 2, second half), including polyurethane. **Gavin's Claude Code: skip that part**; research only the Fiddes USA product lines and their competitors.
-  - Gabriel's finish-type list goes in `research/finish-types.md`. Both Gabriel and Gavin approve it before `finishes.json` is filled. Gavin: read it and tell Gabriel if you approve.
+  - Gabriel's finish-type list is in `research/finish-types.md` (9 finish types). **Gabriel approved it 12/6; waiting for Gavin.** Gavin: read it and tell Gabriel if you approve or disagree. `finishes.json` is filled after both approve.
   - Gavin: step 4 on his branch (`criteria.json`, Hard Wax Oil `products.json` → comparison page). Tell Gabriel the finish id of any new product line so he can add it to `finishes.json`.
   - Gabriel: after approval, Which Finish? page.
 - **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
@@ -158,6 +158,8 @@ Sections, in order:
 5. Call to action: links to the hard wax oil comparison and to buy Fiddes Hard Wax Oil
 
 **Done when:** the argument is clear and strong, the poly section is short and honest, and both call-to-action links work.
+
+**Gabriel (12/6):** polyurethane is described fairly elsewhere on the site (the Which Finish page), but this page must make a **convincing** case for hard wax oil. Lead with hard wax oil's real strengths (natural look and feel, spot repair instead of full sanding, easy maintenance) and back each one with a source. Stay within the honesty rules: no invented claims, and the short "When poly might make sense" section stays.
 
 ### 4.7 About
 - Who made the site and why

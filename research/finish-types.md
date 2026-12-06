@@ -1,6 +1,6 @@
 # Finish types for the Which Finish page — PROPOSAL
 
-**Status:** waiting for approval from **Gabriel and Gavin** (CLAUDE.md §6, step 2). Nothing here is in `data/finishes.json` yet.
+**Status:** **approved by Gabriel (12/6)** with the answers below. **Waiting for Gavin's approval** (CLAUDE.md §6, step 2). Nothing here is in `data/finishes.json` yet.
 **Researched:** 2026-12-06 by Claude Code (Gabriel's session).
 **Scope:** every finish type a buyer might consider for the Which Finish picker (CLAUDE.md §4.2), including types Fiddes doesn't sell. Fiddes product lines and competitor brands are Gavin's half of the research and are not covered here.
 
@@ -40,12 +40,22 @@ CLAUDE.md says hard wax oil is the recommendation **wherever it fits** and polyu
 | Floors | Hard wax oil | Polyurethane |
 | Furniture | Hard wax oil | Wax polish, penetrating oil, lacquer, shellac, polyurethane |
 | Cabinets | Hard wax oil | Lacquer, polyurethane |
-| Outdoor wood | **Needs a decision** (see question 1) | Exterior oil, spar varnish |
-| Cutting boards/food-contact | **Needs a decision** (see question 2) | Cutting board oil, hard wax oil |
+| Outdoor wood | Exterior oil (Gabriel, 12/6) | Spar varnish |
+| Cutting boards/food-contact | Cutting board oil for cutting surfaces (Gabriel, 12/6) | Hard wax oil for food-contact surfaces like countertops |
 
 ---
 
 ## Questions for Gabriel and Gavin
+
+**Gabriel's answers (12/6): go with the proposals "for now".** That means:
+1. **Outdoor wood:** recommend **exterior oil**. Revisit if Gavin finds a Fiddes exterior product.
+2. **Cutting boards:** recommend **cutting board oil** for boards you cut on; list hard wax oil as fine for food-contact surfaces like countertops once cured, until a Fiddes data sheet says more.
+3. **Lacquer and shellac:** keep them.
+4. **Conversion varnish and epoxy:** leave them out.
+
+Gavin: if you disagree with any of these, tell Gabriel.
+
+The original questions:
 
 1. **Outdoor wood:** hard wax oil doesn't fit here. Fiddes Hard Wax Oil is sold as an *interior* finish (retailer listings below). Should the page recommend **exterior oil** (closest to hard wax oil in look and upkeep), or not mark any one finish as recommended for outdoor? If Gavin finds a Fiddes exterior product, that changes the answer.
 2. **Cutting boards:** Rubio Monocoat says *not* to use its hard wax oil on cutting surfaces. Retailers say Fiddes Hard Wax Oil is food safe once dry, but that claim isn't from a Fiddes data sheet yet. Proposal: recommend **cutting board oil** for boards you cut on, and list hard wax oil as fine for food-contact surfaces like countertops and tabletops once cured, pending a Fiddes data sheet.
