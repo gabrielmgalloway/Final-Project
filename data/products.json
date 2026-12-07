@@ -1,0 +1,203 @@
+{
+  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil only. Osmo Polyx-Oil is NOT added yet: its data sheet could not be read (see CLAUDE.md status). verdicts and bestOverall are left empty on purpose until all three products have sourced values. A spec with value null means the manufacturer does not publish it. verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final.",
+  "categories": [
+    {
+      "id": "hard-wax-oil",
+      "name": "Hard Wax Oil",
+      "intro": "Hard wax oil is a penetrating oil finish with wax in it. You wipe or brush it on thin, and it leaves a low-build, natural-feeling surface that you can spot-repair without stripping the whole piece.",
+      "commonUses": ["Floors", "Tabletops", "Countertops", "Furniture"],
+      "bestOverall": null,
+      "showHwoBox": true,
+      "verdicts": {},
+      "products": ["fiddes-hwo", "rubio-monocoat-oil-plus-2c"]
+    }
+  ],
+  "products": {
+    "fiddes-hwo": {
+      "brand": "Fiddes",
+      "name": "Hard Wax Oil",
+      "productUrl": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+      "retrieved": "2026-12-07",
+      "specs": {
+        "cost": {
+          "value": "$59.25 per 1 L can (Clear Satin, Matt or Semi-Gloss); about $0.23–$0.28 per sq ft per coat",
+          "unit": "USD",
+          "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "150 grit",
+          "unit": "grit",
+          "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Brush: Fiddes Floor Oil Brush, or a good-quality bristle or synthetic brush. Apply thinly, along the grain. No thinning and no primer.",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "4–6 (between coats, in warm, dry, well-ventilated conditions; overnight is preferred)",
+          "unit": "hours",
+          "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": "days",
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "2 (maximum 2 recommended; a third coat of clear is advised on tinted finishes in heavy-wear areas)",
+          "unit": "coats",
+          "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": "About 215–258 sq ft per litre per coat, depending on how dense the wood is",
+          "unit": "sq ft per litre",
+          "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": "Clear Semi-Gloss, Clear Satin, Clear Matt, Ultra-Raw",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "13 transparent tints: American, Light Oak, Rustic Oak, Dark Oak, English, Walnut, Whiskey, White, Natural, Antique, Smoked Oak, Belgium Grey, Onyx",
+          "unit": "tints",
+          "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+          "verified": true
+        },
+        "odor": {
+          "value": "\"Characteristic\" per the safety data sheet. The page says to ventilate extremely well during and after application.",
+          "unit": null,
+          "source": "https://fiddesusa.com/app/uploads/2018/03/fiddes-hard-wax-oil.pdf",
+          "verified": true
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "rubio-monocoat-oil-plus-2c": {
+      "brand": "Rubio Monocoat",
+      "name": "Oil Plus 2C",
+      "productUrl": "https://www.rubiomonocoatusa.com/products/oil-plus-2c-1-3l",
+      "retrieved": "2026-12-07",
+      "specs": {
+        "cost": {
+          "value": "$241.99 for the 1.3 L set (standard colors; Pure is $189.99); about $0.37–$0.62 per sq ft (Pure: $0.29–$0.49)",
+          "unit": "USD",
+          "source": "https://www.rubiomonocoatusa.com/products/oil-plus-2c-1-3l",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "120 grit recommended (100–150 acceptable); sanding finer hurts oil penetration",
+          "unit": "grit",
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Two-part mix (about 3 parts A to 1 part B). Work in with an applicator pad, plastic spreader or squeegee; brush for walls and vertical surfaces; buffer or trowel for floors. Remove excess with a clean cloth within 30 minutes. Pot life is 4–6 hours after mixing. Do not dilute.",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "24",
+          "unit": "hours",
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": "5 (80% cured in 48 hours)",
+          "unit": "days",
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
+          "verified": true
+        },
+        "coats": {
+          "value": "1 (colors and protects in a single layer)",
+          "unit": "coats",
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": "300–500 sq ft per litre (1.3 L set: about 390–650 sq ft). Guidance only; it varies with wood species and prep.",
+          "unit": "sq ft per litre",
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "tintOptions": {
+          "value": "40 standard colors that can be intermixed",
+          "unit": "colors",
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
+          "verified": true
+        },
+        "odor": {
+          "value": "Oily (component A); none (accelerator B). 0 g/L VOC.",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
+          "verified": true
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    }
+  }
+}
