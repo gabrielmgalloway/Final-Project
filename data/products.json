@@ -1,15 +1,91 @@
 {
-  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil only: Fiddes, Rubio Monocoat and Osmo. verdicts and bestOverall are left empty on purpose until the team decides how to judge the subjective criteria. A spec with value null means the manufacturer does not publish it, EXCEPT Osmo cost, which is null only because no US price source was reachable yet (see that product's note). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final.",
+  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil only: Fiddes, Rubio Monocoat and Osmo. Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT Osmo cost, which has a note: no US price source was reachable yet. verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null.",
   "categories": [
     {
       "id": "hard-wax-oil",
       "name": "Hard Wax Oil",
       "intro": "Hard wax oil is a penetrating oil finish with wax in it. You wipe or brush it on thin, and it leaves a low-build, natural-feeling surface that you can spot-repair without stripping the whole piece.",
-      "commonUses": ["Floors", "Tabletops", "Countertops", "Furniture"],
-      "bestOverall": null,
+      "commonUses": [
+        "Floors",
+        "Tabletops",
+        "Countertops",
+        "Furniture"
+      ],
+      "bestOverall": {
+        "productId": "rubio-monocoat-oil-plus-2c",
+        "reason": "Rubio Monocoat Oil Plus 2C wins the most criteria: 3, against 2 for Fiddes and none for Osmo.",
+        "runnersUp": [
+          {
+            "label": "Fastest drying and most sheen choices",
+            "productId": "fiddes-hwo"
+          }
+        ],
+        "summary": "Rubio wins the most criteria (3 of the 5 where we could pick a winner: number of coats, coverage and tint options), against 2 for Fiddes and none for Osmo. Nine criteria have no winner yet because the makers don't publish the numbers, so this is a result on partial data."
+      },
       "showHwoBox": true,
-      "verdicts": {},
-      "products": ["fiddes-hwo", "osmo-polyx-oil", "rubio-monocoat-oil-plus-2c"]
+      "verdicts": {
+        "cost": {
+          "winner": null,
+          "explanation": "We can't call the cheapest option yet, because Osmo's US price isn't sourced. Fiddes costs about $0.23–$0.28 per sq ft per coat, so about $0.46–$0.55 for its two coats. Rubio's single coat works out to about $0.37–$0.62 per sq ft ($0.29–$0.49 for the uncolored Pure), so the two ranges overlap. All prices are snapshots from the makers' own shops."
+        },
+        "sandingGrit": {
+          "winner": null,
+          "explanation": "This is a prep detail, not a quality score. Fiddes asks for 150 grit, Rubio for 120 (100–150 is fine), and Osmo for 100–150 on floors or 180–240 on furniture. We don't pick a winner."
+        },
+        "applicationOptions": {
+          "winner": null,
+          "explanation": "All three go on thin with a brush, pad or cloth. Osmo and Fiddes are ready to use. Rubio is a two-part mix (about 3 parts A to 1 part B) with a 4–6 hour working time once mixed. That is a difference, but not clearly a better or worse one, so we don't pick a winner."
+        },
+        "dryTimeHours": {
+          "winner": "fiddes-hwo",
+          "explanation": "Fiddes is quickest on the numbers: 4–6 hours before the next coat, against 8–10 hours for Osmo and 24 for Rubio. One caution: Fiddes' figure is the wait between coats, while Osmo's and Rubio's are drying times, so the real gap may be smaller."
+        },
+        "cureTimeDays": {
+          "winner": null,
+          "explanation": "Only Rubio publishes a cure time (5 days, with 80% in 48 hours). Fiddes and Osmo don't, so there is nothing to compare."
+        },
+        "coats": {
+          "winner": "rubio-monocoat-oil-plus-2c",
+          "explanation": "Rubio is the only one that finishes in a single layer. Fiddes and Osmo each take two coats."
+        },
+        "abrasionBetweenCoats": {
+          "winner": null,
+          "explanation": "Osmo says no sanding or primer is needed between coats. Fiddes doesn't say, and Rubio is a one-layer system, so the question doesn't come up. With one product silent and one not applicable, we don't pick a winner."
+        },
+        "coverage": {
+          "winner": "rubio-monocoat-oil-plus-2c",
+          "explanation": "Rubio claims the most: 300–500 sq ft per litre, against 215–258 for Fiddes and about 258 for Osmo. These are the makers' own claims, and Rubio's number assumes its one-layer method, where the excess is wiped off."
+        },
+        "sheenLevels": {
+          "winner": "fiddes-hwo",
+          "explanation": "Fiddes offers four: Clear Semi-Gloss, Satin, Matt and Ultra-Raw. Osmo offers two (matte and satin). Rubio's data sheet for Oil Plus 2C doesn't list sheen levels."
+        },
+        "tintOptions": {
+          "winner": "rubio-monocoat-oil-plus-2c",
+          "explanation": "Rubio has 40 standard colors that can be intermixed. Fiddes has 13 transparent tints, and Osmo's product here is clear only."
+        },
+        "odor": {
+          "winner": null,
+          "explanation": "Each maker describes odor differently, so we can't rank them. Fiddes' safety data sheet says \"characteristic\" and the page says to ventilate extremely well. Osmo says faint or mild, and odorless once dry. Rubio says oily, and lists 0 g/L VOC (Osmo: under 450 g/L; Fiddes doesn't list one)."
+        },
+        "sandingScratches": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        },
+        "easeOfApplication": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        },
+        "aesthetics": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        }
+      },
+      "products": [
+        "fiddes-hwo",
+        "osmo-polyx-oil",
+        "rubio-monocoat-oil-plus-2c"
+      ]
     }
   ],
   "products": {
@@ -21,13 +97,13 @@
       "specs": {
         "cost": {
           "value": "$59.25 per 1 L can (Clear Satin, Matt or Semi-Gloss); about $0.23–$0.28 per sq ft per coat",
-          "unit": "USD",
+          "unit": null,
           "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
           "verified": false
         },
         "sandingGrit": {
           "value": "150 grit",
-          "unit": "grit",
+          "unit": null,
           "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
           "verified": true
         },
@@ -38,20 +114,20 @@
           "verified": true
         },
         "dryTimeHours": {
-          "value": "4–6 (between coats, in warm, dry, well-ventilated conditions; overnight is preferred)",
-          "unit": "hours",
+          "value": "4–6 hours between coats (in warm, dry, well-ventilated conditions; overnight is preferred)",
+          "unit": null,
           "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
           "verified": true
         },
         "cureTimeDays": {
           "value": null,
-          "unit": "days",
+          "unit": null,
           "source": null,
           "verified": false
         },
         "coats": {
-          "value": "2 (maximum 2 recommended; a third coat of clear is advised on tinted finishes in heavy-wear areas)",
-          "unit": "coats",
+          "value": "2 coats (maximum 2 recommended; a third coat of clear is advised on tinted finishes in heavy-wear areas)",
+          "unit": null,
           "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
           "verified": true
         },
@@ -63,7 +139,7 @@
         },
         "coverage": {
           "value": "About 215–258 sq ft per litre per coat, depending on how dense the wood is",
-          "unit": "sq ft per litre",
+          "unit": null,
           "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
           "verified": true
         },
@@ -75,7 +151,7 @@
         },
         "tintOptions": {
           "value": "13 transparent tints: American, Light Oak, Rustic Oak, Dark Oak, English, Walnut, Whiskey, White, Natural, Antique, Smoked Oak, Belgium Grey, Onyx",
-          "unit": "tints",
+          "unit": null,
           "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
           "verified": true
         },
@@ -114,13 +190,13 @@
       "specs": {
         "cost": {
           "value": "$241.99 for the 1.3 L set (standard colors; Pure is $189.99); about $0.37–$0.62 per sq ft (Pure: $0.29–$0.49)",
-          "unit": "USD",
+          "unit": null,
           "source": "https://www.rubiomonocoatusa.com/products/oil-plus-2c-1-3l",
           "verified": false
         },
         "sandingGrit": {
           "value": "120 grit recommended (100–150 acceptable); sanding finer hurts oil penetration",
-          "unit": "grit",
+          "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
           "verified": true
         },
@@ -131,20 +207,20 @@
           "verified": true
         },
         "dryTimeHours": {
-          "value": "24",
-          "unit": "hours",
+          "value": "24 hours",
+          "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
           "verified": true
         },
         "cureTimeDays": {
-          "value": "5 (80% cured in 48 hours)",
-          "unit": "days",
+          "value": "5 days (80% cured in 48 hours)",
+          "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
           "verified": true
         },
         "coats": {
-          "value": "1 (colors and protects in a single layer)",
-          "unit": "coats",
+          "value": "1 coat (colors and protects in a single layer)",
+          "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
           "verified": true
         },
@@ -156,7 +232,7 @@
         },
         "coverage": {
           "value": "300–500 sq ft per litre (1.3 L set: about 390–650 sq ft). Guidance only; it varies with wood species and prep.",
-          "unit": "sq ft per litre",
+          "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
           "verified": true
         },
@@ -168,7 +244,7 @@
         },
         "tintOptions": {
           "value": "40 standard colors that can be intermixed",
-          "unit": "colors",
+          "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
           "verified": true
         },
@@ -208,13 +284,14 @@
       "specs": {
         "cost": {
           "value": null,
-          "unit": "USD",
+          "unit": null,
           "source": null,
-          "verified": false
+          "verified": false,
+          "note": "US price not sourced yet"
         },
         "sandingGrit": {
           "value": "Floors: 100–150 grit final sanding. Furniture: 180–240 grit.",
-          "unit": "grit",
+          "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
           "verified": true
         },
@@ -225,20 +302,20 @@
           "verified": true
         },
         "dryTimeHours": {
-          "value": "8–10 (at 73°F and 50% humidity; lower temperatures or high humidity make it longer)",
-          "unit": "hours",
+          "value": "8–10 hours (at 73°F and 50% humidity; lower temperatures or high humidity make it longer)",
+          "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
           "verified": true
         },
         "cureTimeDays": {
           "value": null,
-          "unit": "days",
+          "unit": null,
           "source": null,
           "verified": false
         },
         "coats": {
-          "value": "2 (apply a second coat the same way)",
-          "unit": "coats",
+          "value": "2 coats (apply a second coat the same way)",
+          "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
           "verified": true
         },
@@ -250,7 +327,7 @@
         },
         "coverage": {
           "value": "About 258 sq ft per litre per coat on smooth, sanded wood",
-          "unit": "sq ft per litre",
+          "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
           "verified": true
         },

@@ -1,0 +1,18 @@
+{
+  "criteria": [
+    { "id": "cost", "name": "Cost", "explanation": "The price of a typical can, and what it works out to per square foot." },
+    { "id": "sandingGrit", "name": "Sanding grit level", "explanation": "How fine the bare wood should be sanded before the finish goes on." },
+    { "id": "applicationOptions", "name": "Application options", "explanation": "The tools and methods the maker says you can use to put it on." },
+    { "id": "dryTimeHours", "name": "Drying time", "explanation": "How long the maker says to wait, in hours, before the next coat or before the surface is dry." },
+    { "id": "cureTimeDays", "name": "Curing time", "explanation": "How many days until the finish reaches its full hardness." },
+    { "id": "coats", "name": "Number of coats", "explanation": "How many coats the maker recommends." },
+    { "id": "abrasionBetweenCoats", "name": "Abrasion between coats", "explanation": "Whether you have to sand lightly between coats." },
+    { "id": "coverage", "name": "Coverage claims", "explanation": "How much surface the maker says one litre will cover." },
+    { "id": "sheenLevels", "name": "Sheen levels", "explanation": "The gloss levels offered, from matte to glossy." },
+    { "id": "tintOptions", "name": "Tint options", "explanation": "Whether you can buy it colored, and how many colors." },
+    { "id": "odor", "name": "Odor", "explanation": "How strong the smell is while you work, and how it is described." },
+    { "id": "sandingScratches", "name": "Sanding scratches", "explanation": "How well the finish hides or shows the sanding scratches left in the wood." },
+    { "id": "easeOfApplication", "name": "Ease of application", "explanation": "How simple it is for a do-it-yourselfer to get a good result." },
+    { "id": "aesthetics", "name": "Aesthetics", "explanation": "How the finished wood looks: color, depth and sheen." }
+  ]
+}
