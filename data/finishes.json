@@ -1,6 +1,454 @@
 {
+  "_about": "Every finish type for the Which Finish page (CLAUDE.md 4.2). Research and sources: research/finish-types.md. pickerTags: which picker options show this finish (tabletops, floors, furniture, cabinets, outdoor, food-contact). recommendedFor: picker options where this finish is the recommended choice. priceRange values are retailer snapshots and need checking before the final (verified: false).",
   "finishes": [
-    { "id": "hard-wax-oil", "name": "Hard Wax Oil", "compared": true },
-    { "id": "wax-polish", "name": "Wax Polish", "compared": true }
+    {
+      "id": "hard-wax-oil",
+      "name": "Hard Wax Oil",
+      "compared": true,
+      "whatItIs": "A blend of natural oils and waxes that soaks into the wood and hardens there, protecting it while keeping a natural look and feel.",
+      "bestFor": [
+        "Tabletops and countertops",
+        "Floors",
+        "Furniture",
+        "Cabinets"
+      ],
+      "pros": [
+        "Looks and feels like wood, not a plastic coating",
+        "Worn or scratched spots can be repaired on their own, without sanding the whole surface",
+        "Goes on with a cloth or pad; no brush marks",
+        "Some products are rated safe for food contact once fully cured"
+      ],
+      "cons": [
+        "Less stain resistant than polyurethane",
+        "Busy areas, like floor walkways, need a fresh coat every few years",
+        "Cleaning works best with soaps made for oiled wood",
+        "Interior use only; not made for outdoor wood",
+        "Must go on bare wood, not over an existing finish"
+      ],
+      "durability": {
+        "level": "Medium to high",
+        "note": "Sources disagree on how it compares with polyurethane overall; they agree it's much easier to repair."
+      },
+      "maintenance": {
+        "level": "Low to medium",
+        "note": "Spot-repair worn areas as needed; recoat high-traffic floors every few years."
+      },
+      "priceRange": {
+        "value": "About $54–$107 per can (0.39–1 liter, depending on brand)",
+        "sources": [
+          "https://rockler.com/osmo-polyx-oil-clear-satin-3043-0-75l",
+          "https://www.woodcraft.com/products/rubio-monocoat-oil-plus-2c",
+          "https://www.walmart.com/ip/Fiddes-Dark-Oak-Hard-Wax-Oil-1-Liter/5319598177"
+        ],
+        "verified": false
+      },
+      "pickerTags": [
+        "tabletops",
+        "floors",
+        "furniture",
+        "cabinets",
+        "food-contact"
+      ],
+      "recommendedFor": [
+        "tabletops",
+        "floors",
+        "furniture",
+        "cabinets"
+      ],
+      "sources": [
+        "https://www.wood-finishes-direct.com/product/hard-wax-oil",
+        "https://craftsmanhardware.com.au/all-products/fiddes-interior-hardwax-oil-dark-oak-interior-timber-protection",
+        "https://www.bobvila.com/articles/best-hardwood-floor-finish/",
+        "https://rubiomonocoatusa.com/blogs/blog/hardwax-oil-vs-polyurethane",
+        "https://www.builddirect.com/blogs/expert-advice-on-flooring/oil-vs-urethane-wood-floor-finish-which-one-is-right-for-you",
+        "https://archipro.co.nz/article/oil-hardwax-oil-or-polyurethane-vidaspace",
+        "https://help.rubiomonocoatusa.com/en-US/is-oil-plus-2c-safe-to-use-on-cutting-boards-806310"
+      ]
+    },
+    {
+      "id": "wax-polish",
+      "name": "Wax Polish",
+      "compared": true,
+      "whatItIs": "A paste wax, usually beeswax or carnauba, rubbed onto wood and buffed to a soft sheen, often over another finish.",
+      "bestFor": [
+        "Furniture",
+        "Antiques and restored pieces",
+        "Refreshing an existing finish"
+      ],
+      "pros": [
+        "Gives a soft, hand-rubbed sheen",
+        "Easy to apply and buff by hand",
+        "Tinted versions can warm up or even out color"
+      ],
+      "cons": [
+        "Only light protection against water and scratches",
+        "Wears off and needs reapplying",
+        "Not suitable for floors or kitchen work surfaces on its own"
+      ],
+      "durability": {
+        "level": "Low",
+        "note": "Wax wears easily, which is why it's usually used over another finish."
+      },
+      "maintenance": {
+        "level": "Medium",
+        "note": "Re-wax and buff from time to time."
+      },
+      "priceRange": {
+        "value": "About $30 for a 16 oz tin",
+        "sources": [
+          "https://www.walmart.com/ip/Briwax-Original-Furniture-Wax-16-Oz-Clear/751557038"
+        ],
+        "verified": false
+      },
+      "pickerTags": [
+        "furniture"
+      ],
+      "recommendedFor": [],
+      "sources": [
+        "https://www.homedepot.com/c/ab/types-of-wood-finishes/9ba683603be9fa5395fab90c31963a4",
+        "https://www.rockler.com/learn/understanding-oil-and-wax-finishes",
+        "https://www.woodsmith.com/article/a-guide-to-choosing-the-best-finish/"
+      ]
+    },
+    {
+      "id": "polyurethane",
+      "name": "Polyurethane",
+      "compared": false,
+      "whatItIs": "A synthetic varnish, oil-based or water-based, that forms a hard plastic-like film on top of the wood.",
+      "bestFor": [
+        "Floors",
+        "Tabletops",
+        "Cabinets",
+        "Furniture"
+      ],
+      "pros": [
+        "Hard, water-resistant film that resists heat, solvents and wear",
+        "Resists stains well",
+        "Comes in many sheens, from matte to high gloss",
+        "Inexpensive and sold almost everywhere"
+      ],
+      "cons": [
+        "Sits on top of the wood, so it can look and feel like plastic",
+        "Damage usually means sanding the whole surface back to bare wood before recoating",
+        "Brush marks, sags and dust can show if not applied carefully",
+        "Oil-based versions yellow over time and have a strong odor"
+      ],
+      "durability": {
+        "level": "High",
+        "note": "Rated among the toughest finishes by the general guides."
+      },
+      "maintenance": {
+        "level": "Low day to day, high to repair",
+        "note": "Little upkeep until it wears through; then the whole area is usually sanded and recoated."
+      },
+      "priceRange": {
+        "value": "About $15–$19 per quart",
+        "sources": [
+          "https://www.walmart.com/ip/17300097",
+          "https://www.homedepot.com/p/311622305",
+          "https://www.acehardware.com/p/13114"
+        ],
+        "verified": false
+      },
+      "pickerTags": [
+        "tabletops",
+        "floors",
+        "furniture",
+        "cabinets"
+      ],
+      "recommendedFor": [],
+      "sources": [
+        "https://www.homedepot.com/c/ab/types-of-wood-finishes/9ba683603be9fa5395fab90c31963a4",
+        "https://finewoodworking.com/2004/11/01/selecting-a-finish",
+        "https://www.bobvila.com/articles/best-hardwood-floor-finish/",
+        "https://www.builddirect.com/blogs/expert-advice-on-flooring/oil-vs-urethane-wood-floor-finish-which-one-is-right-for-you",
+        "https://rubiomonocoatusa.com/blogs/blog/hardwax-oil-vs-polyurethane",
+        "https://finewoodworking.com/2021/08/23/how-i-choose-the-finish-for-a-job"
+      ]
+    },
+    {
+      "id": "penetrating-oil",
+      "name": "Penetrating Oil (Tung, Linseed, Danish)",
+      "compared": false,
+      "whatItIs": "Oils such as tung or linseed, sometimes mixed with varnish as Danish oil, that soak into the wood instead of forming a film.",
+      "bestFor": [
+        "Furniture",
+        "Decorative pieces",
+        "Low-wear tabletops"
+      ],
+      "pros": [
+        "Natural, close-to-the-wood look",
+        "Easy to wipe on and easy to refresh",
+        "Inexpensive (especially boiled linseed oil)"
+      ],
+      "cons": [
+        "Soft and thin, so it gives only modest protection",
+        "Dents and scratches more easily than film finishes",
+        "Pure tung oil needs many coats",
+        "Danish oil and \"tung oil finish\" contain chemical driers and aren't for cutting boards"
+      ],
+      "durability": {
+        "level": "Low to medium",
+        "note": "Danish oil (an oil/varnish blend) protects a bit more than pure tung or linseed oil."
+      },
+      "maintenance": {
+        "level": "Medium",
+        "note": "Reapply periodically as the surface dulls."
+      },
+      "priceRange": {
+        "value": "About $8–$51 per quart (boiled linseed cheapest, pure tung most expensive)",
+        "sources": [
+          "https://www.walmart.com/ip/17208798",
+          "https://www.woodcraft.com/products/watco-danish-oil-solvent-based",
+          "https://www.zoro.com/old-masters-1-qt-100-pure-tung-oil-90004/i/G702451923/"
+        ],
+        "verified": false
+      },
+      "pickerTags": [
+        "furniture",
+        "tabletops"
+      ],
+      "recommendedFor": [],
+      "sources": [
+        "https://popularwoodworking.com/finishing/comparing-linseed-oil-and-tung-oil",
+        "https://www.rockler.com/learn/understanding-oil-and-wax-finishes",
+        "https://finewoodworking.com/2004/11/01/selecting-a-finish",
+        "https://learn.kregtool.com/learn/choose-food-safe-finish/"
+      ]
+    },
+    {
+      "id": "cutting-board-oil",
+      "name": "Cutting Board Oil and Board Butter",
+      "compared": false,
+      "whatItIs": "Food-grade mineral oil, often blended with beeswax as \"board butter,\" wiped onto boards and utensils and reapplied regularly.",
+      "bestFor": [
+        "Cutting boards",
+        "Butcher blocks",
+        "Wooden spoons and utensils"
+      ],
+      "pros": [
+        "Made for surfaces you cut and prepare food on",
+        "Cheap and easy to apply with a cloth",
+        "Easy to reapply whenever the board looks dry"
+      ],
+      "cons": [
+        "Washes out, so it needs reapplying often",
+        "Very little protection against water and stains compared with other finishes",
+        "Mineral oil alone can leave boards looking dry; a beeswax blend holds up better"
+      ],
+      "durability": {
+        "level": "Low",
+        "note": "It's a maintenance coat more than a protective film."
+      },
+      "maintenance": {
+        "level": "High",
+        "note": "Reapply regularly, especially after washing."
+      },
+      "priceRange": {
+        "value": "About $9–$13 for a 12 oz bottle",
+        "sources": [
+          "https://flooranddecor.com/wood-cleaner--wood-laminate-installation-materials/howard-butcher-block-conditioner-100031335.html",
+          "https://www.acehardware.com/p/1409085"
+        ],
+        "verified": false
+      },
+      "pickerTags": [
+        "food-contact"
+      ],
+      "recommendedFor": [
+        "food-contact"
+      ],
+      "sources": [
+        "https://www.finewoodworking.com/project-guides/woodworking-basics/food-safe-finishes",
+        "https://learn.kregtool.com/learn/choose-food-safe-finish/",
+        "https://popularwoodworking.com/finishing/butcher-block-finishes",
+        "https://help.rubiomonocoatusa.com/en-US/is-oil-plus-2c-safe-to-use-on-cutting-boards-806310",
+        "https://ardec.ca/en/p/1181/chopping-board-oil-3099"
+      ]
+    },
+    {
+      "id": "exterior-oil",
+      "name": "Exterior Wood Oil",
+      "compared": false,
+      "whatItIs": "A penetrating oil made for outdoor wood, usually with added UV and weather protection, that soaks in rather than forming a film.",
+      "bestFor": [
+        "Decks",
+        "Outdoor furniture",
+        "Fences and siding"
+      ],
+      "pros": [
+        "Natural look with no film to peel or flake",
+        "UV protection in many products",
+        "Easy to refresh: clean and re-oil, no heavy sanding"
+      ],
+      "cons": [
+        "Needs reapplying every two to three years, sometimes sooner",
+        "Less of a barrier than a film finish like spar varnish"
+      ],
+      "durability": {
+        "level": "Medium",
+        "note": "Weathers gradually rather than failing all at once."
+      },
+      "maintenance": {
+        "level": "Medium to high",
+        "note": "Plan to re-oil every two to three years."
+      },
+      "priceRange": {
+        "value": "About $43–$60 per gallon",
+        "sources": [
+          "https://www.walmart.com/ip/7085952490",
+          "https://www.walmart.com/ip/149115096"
+        ],
+        "verified": false
+      },
+      "pickerTags": [
+        "outdoor"
+      ],
+      "recommendedFor": [
+        "outdoor"
+      ],
+      "sources": [
+        "https://rockler.com/learn/finishing-outdoor-furniture",
+        "https://www.woodcraft.com/blogs/sanding-finishing/clear-outdoor-finishes",
+        "https://www.finehomebuilding.com/project-guides/decks/choosing-the-right-deck-finish"
+      ]
+    },
+    {
+      "id": "spar-varnish",
+      "name": "Spar (Marine) Varnish",
+      "compared": false,
+      "whatItIs": "A flexible outdoor varnish that forms a protective film and moves with the wood as temperature and moisture change.",
+      "bestFor": [
+        "Outdoor furniture",
+        "Doors and trim",
+        "Boat brightwork"
+      ],
+      "pros": [
+        "Strongest protective film for outdoor wood",
+        "Flexes as the wood expands and shrinks",
+        "Glossy, rich look"
+      ],
+      "cons": [
+        "Chips and flakes as it wears, and then needs sanding before recoating",
+        "High gloss can feel sticky or uncomfortable on seating",
+        "Only the better marine-grade products hold up well"
+      ],
+      "durability": {
+        "level": "High (while intact)",
+        "note": "Long-lasting until the film breaks down; then repairs are bigger."
+      },
+      "maintenance": {
+        "level": "Medium to high",
+        "note": "Touch up or refinish every few years; sand where it has flaked."
+      },
+      "priceRange": {
+        "value": "About $23–$32 per quart",
+        "sources": [
+          "https://www.walmart.com/ip/Minwax-Helmsman-Spar-Urethane-Indoor-Outdoor-Wood-Finish-Quart-Gloss/17253537",
+          "https://www.walmart.com/ip/17300104"
+        ],
+        "verified": false
+      },
+      "pickerTags": [
+        "outdoor"
+      ],
+      "recommendedFor": [],
+      "sources": [
+        "https://rockler.com/learn/finishing-outdoor-furniture",
+        "https://www.woodcraft.com/blogs/sanding-finishing/clear-outdoor-finishes",
+        "https://finewoodworking.com/2004/11/01/selecting-a-finish"
+      ]
+    },
+    {
+      "id": "lacquer",
+      "name": "Lacquer",
+      "compared": false,
+      "whatItIs": "A fast-drying film finish, usually sprayed, common on factory-made furniture and cabinets.",
+      "bestFor": [
+        "Furniture",
+        "Cabinets"
+      ],
+      "pros": [
+        "Dries very fast",
+        "Easy to repair, because new coats melt into the old ones",
+        "Smooth, clear, professional look"
+      ],
+      "cons": [
+        "More brittle and less durable than polyurethane",
+        "Strong fumes; best sprayed with good ventilation",
+        "Breaks down with repeated contact with body oils and sweat"
+      ],
+      "durability": {
+        "level": "Medium",
+        "note": "Tougher than shellac, less tough than polyurethane."
+      },
+      "maintenance": {
+        "level": "Low to medium",
+        "note": "Scratches can be blended in with a fresh coat."
+      },
+      "priceRange": {
+        "value": "About $27–$37 per quart (brushing lacquer)",
+        "sources": [
+          "https://www.walmart.com/ip/46652083",
+          "https://www.walmart.com/ip/Deft-Interior-Lacquer-Clear-Wood-Finish/27398054"
+        ],
+        "verified": false
+      },
+      "pickerTags": [
+        "furniture",
+        "cabinets"
+      ],
+      "recommendedFor": [],
+      "sources": [
+        "https://www.homedepot.com/c/ab/types-of-wood-finishes/9ba683603be9fa5395fab90c31963a4",
+        "https://finewoodworking.com/2004/11/01/selecting-a-finish",
+        "https://finewoodworking.com/2021/08/23/how-i-choose-the-finish-for-a-job"
+      ]
+    },
+    {
+      "id": "shellac",
+      "name": "Shellac",
+      "compared": false,
+      "whatItIs": "A traditional film finish made from a natural resin dissolved in alcohol.",
+      "bestFor": [
+        "Fine and antique furniture",
+        "Sealing wood before another finish"
+      ],
+      "pros": [
+        "Warm, classic look",
+        "Dries quickly and is easy to touch up",
+        "Works well as a sealer under other finishes"
+      ],
+      "cons": [
+        "Damaged by water, heat and alcohol",
+        "Not for tabletops or kitchen surfaces",
+        "Breaks down with repeated contact with body oils and sweat"
+      ],
+      "durability": {
+        "level": "Low",
+        "note": "Easily marked by spills and heat."
+      },
+      "maintenance": {
+        "level": "Medium",
+        "note": "Touch up marks as they happen."
+      },
+      "priceRange": {
+        "value": "About $28–$33 per quart",
+        "sources": [
+          "https://www.walmart.com/ip/442828463",
+          "https://www.zoro.com/zinsser-bulls-eye-clear-shellac-flat-quart-304h/i/G311897495/"
+        ],
+        "verified": false
+      },
+      "pickerTags": [
+        "furniture"
+      ],
+      "recommendedFor": [],
+      "sources": [
+        "https://www.homedepot.com/c/ab/types-of-wood-finishes/9ba683603be9fa5395fab90c31963a4",
+        "https://finewoodworking.com/2004/11/01/selecting-a-finish",
+        "https://popularwoodworking.com/finishing/how-to-choose-a-finish"
+      ]
+    }
   ]
 }
