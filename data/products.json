@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins, Watco) and Exterior Wood Oil (Fiddes, Rubio Monocoat, Osmo UV-Protection Oil Extra, Osmo Decking-Oil). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac (Fiddes Transparent Polish, Zinsser Bulls Eye Shellac, Liberon Easy French Polish) is added.",
+  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins, Watco) and Exterior Wood Oil (Fiddes, Rubio Monocoat, Osmo UV-Protection Oil Extra, Osmo Decking-Oil, Osmo Anti-Slip Decking Oil). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac (Fiddes Transparent Polish, Zinsser Bulls Eye Shellac, Liberon Easy French Polish) is added.",
   "categories": [
     {
       "id": "hard-wax-oil",
@@ -260,12 +260,16 @@
       ],
       "bestOverall": {
         "productId": "rubio-monocoat-hybrid-wood-protector",
-        "reason": "Rubio Monocoat Hybrid Wood Protector wins the most criteria: 2, against 1 for Fiddes and none for either Osmo oil.",
-        "summary": "Rubio Monocoat wins the most criteria (2 of the 3 where we could pick a winner): number of coats and tint options. Fiddes wins drying time, and neither Osmo oil wins any. 11 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data. Of the two Osmo oils, UV-Protection Oil is for vertical surfaces only, and Decking-Oil is the one made for decks.",
+        "reason": "Rubio Monocoat Hybrid Wood Protector wins the most criteria: 2, against 1 for Fiddes and none for any of the three Osmo oils.",
+        "summary": "Rubio Monocoat wins the most criteria (2 of the 3 where we could pick a winner): number of coats and tint options. Fiddes wins drying time, and none of the three Osmo oils wins any. 11 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data. Of the Osmo oils, UV-Protection Oil is for vertical surfaces only, Decking-Oil is the one made for decks, and Anti-Slip Decking Oil is a clear top coat that goes over a colored base coat, not a standalone finish.",
         "runnersUp": [
           {
             "label": "Fastest drying between coats",
             "productId": "fiddes-exterior-high-build-wood-oil"
+          },
+          {
+            "label": "Only one with an anti-slip additive (top coat only)",
+            "productId": "osmo-anti-slip-decking-oil"
           }
         ]
       },
@@ -273,19 +277,19 @@
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "We don't pick a winner. Fiddes is about $0.67–$0.81 per sq ft for its minimum 3 coats and Rubio about $0.58–$1.17 for its single application. Osmo UV-Protection Oil is about $0.64 for 2 coats and Osmo Decking-Oil about $0.49–$0.57 for 2 coats, both from retail prices seen in a search. Decking-Oil looks cheapest on these numbers, but only by about a cent against the low end of Rubio's range, and none of the prices is verified."
+          "explanation": "We don't pick a winner. Fiddes is about $0.67–$0.81 per sq ft for its minimum 3 coats and Rubio about $0.58–$1.17 for its single application. Osmo UV-Protection Oil is about $0.64 for 2 coats and Osmo Decking-Oil about $0.49–$0.57 for 2 coats, both from retail prices seen in a search. Osmo Anti-Slip Decking Oil is about $0.25–$0.28 for its one coat, but it is a top coat that must go over a base coat, so that is only part of the cost of a finished deck. None of the Osmo prices is verified."
         },
         "sandingGrit": {
           "winner": null,
-          "explanation": "The brands aren't comparable: Fiddes gives grits for preparing and between coats (120, then 320), Rubio only gives grits for removing an old finish, and the two Osmo oils give no grit. Osmo Decking-Oil says new hard or oily wood must weather for weeks first."
+          "explanation": "The brands aren't comparable: Fiddes gives grits for preparing and between coats (120, then 320), Rubio only gives grits for removing an old finish, and the three Osmo oils give no grit. Osmo Decking-Oil says new hard or oily wood must weather for weeks first, and Anti-Slip Decking Oil goes over a base coat that has already been applied."
         },
         "applicationOptions": {
           "winner": null,
-          "explanation": "All go on with a brush; Osmo also names a microfibre roller (UV-Protection Oil) and a cloth or a long-handled Decking Brush (Decking-Oil). Fiddes and both Osmo oils are ready to use. Rubio needs a cleaning step first and a 10% accelerator mix on horizontal surfaces. Osmo's UV-Protection Oil is for vertical surfaces only, while its Decking-Oil is made for decks. These are differences, not clearly better or worse, so we don't pick a winner."
+          "explanation": "All go on with a brush; Osmo also names a microfibre roller (UV-Protection Oil), a cloth or a long-handled Decking Brush (Decking-Oil) and the 150 mm Decking Brush (Anti-Slip Decking Oil). Fiddes and the three Osmo oils are ready to use. Rubio needs a cleaning step first and a 10% accelerator mix on horizontal surfaces. Osmo's UV-Protection Oil is for vertical surfaces only, Decking-Oil is made for decks, and Anti-Slip Decking Oil is a top coat for decks and stairs. These are differences, not clearly better or worse, so we don't pick a winner."
         },
         "dryTimeHours": {
           "winner": "fiddes-exterior-high-build-wood-oil",
-          "explanation": "Fiddes is quickest per coat: 4–6 hours between coats, against about 12 hours for both Osmo oils and 24 hours for Rubio. Fiddes needs at least 3 coats and Osmo 2, so Fiddes' lead shrinks over a whole job, especially if you wait overnight between coats."
+          "explanation": "Fiddes is quickest per coat: 4–6 hours between coats, against about 12 hours for all three Osmo oils and 24 hours for Rubio. Fiddes needs at least 3 coats and Osmo 2 (Anti-Slip Decking Oil is 1 top coat over a base coat), so Fiddes' lead shrinks over a whole job, especially if you wait overnight between coats."
         },
         "cureTimeDays": {
           "winner": null,
@@ -293,27 +297,27 @@
         },
         "coats": {
           "winner": "rubio-monocoat-hybrid-wood-protector",
-          "explanation": "Rubio is a single application. Both Osmo oils need 2 coats on raw wood (1 to renovate), and Fiddes at least 3 plus a yearly refinish. These are the makers' own instructions."
+          "explanation": "Rubio is a single application that works on its own. Osmo UV-Protection Oil and Decking-Oil need 2 coats on raw wood (1 to renovate), and Fiddes at least 3 plus a yearly refinish. Osmo Anti-Slip Decking Oil is 1 coat, but only on top of a base coat of pigmented oil, so a new deck needs at least 2 layers in total. These are the makers' own instructions."
         },
         "abrasionBetweenCoats": {
           "winner": null,
-          "explanation": "Fiddes says to sand lightly with 320 grit after the first coat. Both Osmo oils say to apply without sanding. Rubio is a one-layer system, so the question doesn't come up. We don't pick a winner."
+          "explanation": "Fiddes says to sand lightly with 320 grit after the first coat. The three Osmo oils say to apply without sanding. Rubio is a one-layer system, so the question doesn't come up. We don't pick a winner."
         },
         "coverage": {
           "winner": null,
-          "explanation": "The ranges overlap, so we don't pick a winner: Fiddes claims about 215–258 sq ft per litre per coat, Rubio 150–300 for its one application, Osmo Decking-Oil about 260 and Osmo UV-Protection Oil about 192 per coat."
+          "explanation": "The ranges overlap, so we don't pick a winner: Fiddes claims about 215–258 sq ft per litre per coat, Rubio 150–300 for its one application, Osmo Decking-Oil about 260, Osmo Anti-Slip Decking Oil about 258 and Osmo UV-Protection Oil about 192 per coat."
         },
         "sheenLevels": {
           "winner": null,
-          "explanation": "Fiddes gives a transparent satin finish, and both Osmo oils give a satin. Rubio's data sheet doesn't list sheen levels. There is no clear difference, so we don't pick a winner."
+          "explanation": "Fiddes gives a transparent satin finish, and all three Osmo oils give a satin. Rubio's data sheet doesn't list sheen levels. There is no clear difference, so we don't pick a winner."
         },
         "tintOptions": {
           "winner": "rubio-monocoat-hybrid-wood-protector",
-          "explanation": "Rubio offers 22 colors. Osmo Decking-Oil has 10 tones, one of them clear; Osmo's UV-Protection Oil is clear with a separate Tints range of 6 tones; Fiddes' oil is clear only. Rubio's clear Pure and Osmo's clear Decking-Oil give no UV protection, so the wood will still gray."
+          "explanation": "Rubio offers 22 colors. Osmo Decking-Oil has 10 tones, one of them clear; Osmo's UV-Protection Oil is clear with a separate Tints range of 6 tones; Fiddes' oil and Osmo's Anti-Slip Decking Oil are clear only. Rubio's clear Pure, Osmo's clear Decking-Oil and Osmo's Anti-Slip Decking Oil give little or no UV protection, so the wood will still gray unless a colored coat is under them."
         },
         "odor": {
           "winner": null,
-          "explanation": "Rubio says oily and lists 0 g/L VOC. Osmo says faint/mild and odorless after drying, with under 250 g/L VOC for Decking-Oil and under 400 for UV-Protection Oil. Fiddes doesn't describe odor for this oil. These aren't comparable descriptions, so we don't pick a winner."
+          "explanation": "Rubio says oily and lists 0 g/L VOC. Osmo says faint/mild and odorless after drying, with under 250 g/L VOC for Decking-Oil, under 400 for UV-Protection Oil and up to 500 for Anti-Slip Decking Oil. Fiddes doesn't describe odor for this oil. These aren't comparable descriptions, so we don't pick a winner."
         },
         "sandingScratches": {
           "winner": null,
@@ -332,7 +336,8 @@
         "fiddes-exterior-high-build-wood-oil",
         "rubio-monocoat-hybrid-wood-protector",
         "osmo-uv-protection-oil-extra",
-        "osmo-decking-oil"
+        "osmo-decking-oil",
+        "osmo-anti-slip-decking-oil"
       ]
     },
     {
@@ -1848,6 +1853,108 @@
           "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0702/2541/files/PI-Osmo_DeckingOil_USA.pdf",
           "verified": true
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "osmo-anti-slip-decking-oil": {
+      "brand": "Osmo",
+      "name": "Anti-Slip Decking Oil",
+      "productUrl": "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil",
+      "retrieved": "2026-12-07",
+      "note": "This is a clear top coat, not a standalone finish: Osmo says it goes over a pigmented oil (such as a colored Osmo Decking-Oil) and is not suitable for a single-product application, so its numbers cover the top coat only and the base coat is extra. Specs are from Osmo's international product page. Coverage and odor wording are from Osmo's international product sheet (Version 06/15, Shopify CDN) because the current page doesn't give them; that sheet differs from the page on small details (for example 20% against 18% wood moisture). No US Osmo sheet was found. Osmo's own US site redirects to osmo.de, so the product link is the international page.",
+      "specs": {
+        "cost": {
+          "value": "$53.99 per 0.75 L and $163.99 per 2.5 L (listed as unavailable) at Tools for Working Wood, seen in a search; about $0.25–$0.28 per sq ft for the one coat, not counting the base coat it has to go over. I could not open the page from here.",
+          "unit": null,
+          "source": "https://toolsforworkingwood.com/store/item/OS-ASDO.XX",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "No grit is given. It goes over an oiled base coat of pigmented oil. Wood must be clean, dry and frost-free (moisture 18% max). Old microporous finishes: clean thoroughly; old paints, varnishes and lacquers: remove completely.",
+          "unit": null,
+          "source": "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Osmo Flat Brush, applied thinly along the grain and spread well; for large decks, the 150 mm Osmo Decking Brush. Ready to use: do not thin, stir well. Made for decks and stairs, as a top coat over a pigmented oil.",
+          "unit": null,
+          "source": "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "About 12 hours (68–73°F, 50–65% humidity); longer when cool or humid",
+          "unit": null,
+          "source": "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "1 top coat over a base coat of pigmented oil (for example a colored Osmo Decking-Oil); 1 coat to renovate a clean surface. Osmo says it is not suitable as a single-product finish.",
+          "unit": null,
+          "source": "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": "No: \"No sanding necessary, just simply recoat\"",
+          "unit": null,
+          "source": "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil",
+          "verified": true
+        },
+        "coverage": {
+          "value": "About 258 sq ft per litre (24 m² per litre) for one coat, on smooth planed or cut wood; depends heavily on the wood's condition",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0595/0533/files/430.pdf",
+          "verified": false,
+          "sources": [
+            "https://toolsforworkingwood.com/store/item/OS-ASDO.XX"
+          ],
+          "note": "From Osmo's international product sheet (Version 06/15) on a Shopify CDN, matching the retailer listing; the current Osmo page doesn't state a coverage figure."
+        },
+        "sheenLevels": {
+          "value": "Satin",
+          "unit": null,
+          "source": "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "One tone only: 430 Clear. It gives only limited UV protection, so Osmo pairs it with a colored base coat.",
+          "unit": null,
+          "source": "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil",
+          "verified": true
+        },
+        "odor": {
+          "value": "Faint/mild; odorless after drying. VOC max 500 g/L (EU limit).",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0595/0533/files/430.pdf",
+          "verified": false,
+          "sources": [
+            "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil"
+          ],
+          "note": "The odor wording is from Osmo's international product sheet (Version 06/15); the VOC figure is on the current Osmo page."
         },
         "sandingScratches": {
           "value": null,
