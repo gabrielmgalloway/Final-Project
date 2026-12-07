@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil only. Osmo Polyx-Oil is NOT added yet: its data sheet could not be read (see CLAUDE.md status). verdicts and bestOverall are left empty on purpose until all three products have sourced values. A spec with value null means the manufacturer does not publish it. verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final.",
+  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil only: Fiddes, Rubio Monocoat and Osmo. verdicts and bestOverall are left empty on purpose until the team decides how to judge the subjective criteria. A spec with value null means the manufacturer does not publish it, EXCEPT Osmo cost, which is null only because no US price source was reachable yet (see that product's note). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final.",
   "categories": [
     {
       "id": "hard-wax-oil",
@@ -9,7 +9,7 @@
       "bestOverall": null,
       "showHwoBox": true,
       "verdicts": {},
-      "products": ["fiddes-hwo", "rubio-monocoat-oil-plus-2c"]
+      "products": ["fiddes-hwo", "osmo-polyx-oil", "rubio-monocoat-oil-plus-2c"]
     }
   ],
   "products": {
@@ -176,6 +176,100 @@
           "value": "Oily (component A); none (accelerator B). 0 g/L VOC.",
           "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
+          "verified": true
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "osmo-polyx-oil": {
+      "brand": "Osmo",
+      "name": "Polyx-Oil High Solid",
+      "productUrl": "https://int.osmo.com/finishes/interior-finishes/flooring/polyxr-oil-original",
+      "retrieved": "2026-12-07",
+      "note": "Specs are from Osmo's US product information sheet for Polyx-Oil High Solid 3031 (clear matte) and 3043 (clear satin), Version 07/18. That PDF is hosted on a Shopify CDN, and Osmo's own US site (osmousa.com) now redirects to osmo.de, so recheck every value against a current Osmo document before the final. productUrl is Osmo's official page for Polyx-Oil Original (the European version), the closest official product page we could reach; it is NOT the US High Solid product. cost is null only because no US price source was reachable.",
+      "specs": {
+        "cost": {
+          "value": null,
+          "unit": "USD",
+          "source": null,
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "Floors: 100–150 grit final sanding. Furniture: 180–240 grit.",
+          "unit": "grit",
+          "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Osmo Flat Brush, Flooring Brush or Microfibre Roller; apply thinly along the grain. Ready to use, do not thin; no primer needed. For the inside of cabinets, closets and drawers, the sheet recommends 1 thin coat with a cloth.",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "8–10 (at 73°F and 50% humidity; lower temperatures or high humidity make it longer)",
+          "unit": "hours",
+          "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": "days",
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "2 (apply a second coat the same way)",
+          "unit": "coats",
+          "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": "None needed: no primer or sanding between coats",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
+          "verified": true
+        },
+        "coverage": {
+          "value": "About 258 sq ft per litre per coat on smooth, sanded wood",
+          "unit": "sq ft per litre",
+          "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": "Clear matte (3031), Clear satin (3043)",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "None on this product: clear only",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
+          "verified": true
+        },
+        "odor": {
+          "value": "Faint or mild; odourless after drying. VOC under 450 g/L.",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
           "verified": true
         },
         "sandingScratches": {
