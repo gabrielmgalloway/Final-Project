@@ -8,15 +8,21 @@
 
 ## Current status
 
-- **Last updated:** 2026-12-06
+- **Last updated:** 2026-12-07 (Gavin's session added the "Gavin" bullets below)
+- **Built so far (Gavin, 12/7):**
+  - Step 2 (research) approved. Fiddes USA catalog read (64 items). Approved finish types for comparison: Hard Wax Oil, Wax Polish, Danish Oil, Shellac / French Polish, Exterior Wood Oil. Poly lines, dyes/stains and accessories are not compared. Matchups so far: Hard Wax Oil = Fiddes vs Osmo Polyx-Oil vs Rubio Monocoat Oil Plus 2C; Wax Polish = Fiddes Supreme Wax Polish vs Briwax (third competitor not chosen); the other three types' competitors are still suggestions only (Danish Oil: Watco, Rustins; Shellac: Zinsser Bulls Eye, Liberon; Exterior Oil: Osmo UV-Protection Oil plus one more).
+  - `data/products.json` DRAFT for Hard Wax Oil: Fiddes and Rubio Monocoat only, all 14 criteria, each value has a source URL or is `null` ("Not published"). Prices and per-sq-ft costs are `verified: false`. `verdicts` and `bestOverall` are empty on purpose. **Osmo Polyx-Oil is not added yet** (its data sheet could not be downloaded). Osmo sells a different Polyx-Oil in the US (3031/3043 High Solid) than its European Original; plan is to use the US one.
 - **Built so far (Gabriel's branch):**
   - Step 1 (setup): Gabriel's four page shells, folders, empty `data/site.json` + `data/finishes.json`, README skeleton. Gavin makes his own files (`compare.html`, `best-brands.html`, `products.json`, `criteria.json`, their JS) on his branch.
   - Step 3 (shared design pieces): `css/styles.css` (all §5 values as CSS variables), `js/data.js` (`GF.load`, helpers), `js/layout.js` (top bar, sidebar, mobile ☰ menu + "Finish types" dropdown, footer, and the components `GF.accordion`, `GF.winnerBadge`, `GF.placeholderCard`, `GF.hwoBox`). Page scripts start with `GF.ready.then(({site, finishes}) => ...)`. All visible text, including button/badge labels, comes from `site.json` (`labels`, `hwoBox`, `nav`, etc.).
   - Prep for Gavin (12/6): `site.json` filled with the wording the spec gives (nav, footer, box title, labels); disclosure, "How we pick winners" text and the hard wax oil box text are still empty and stay hidden until written. `finishes.json` has `hard-wax-oil` and `wax-polish` (ids and names only). New shared component `GF.specValue` shows "Not verified yet" / "Not published" labels and source links.
   - Test page: `test.html` + `js/test.js` + `data/test/`. See "Shared pieces and the test page" in §11. Kept on purpose.
 - **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
-- **Next:** Step 2 (research, needs approval), then step 4 pages (Home first).
+- **Next:** Gavin: add Osmo Polyx-Oil to `products.json` (needs its US data sheet), then write the Hard Wax Oil verdicts and Best Overall, then build `compare.html` and `best-brands.html` once Gavin says Gabriel's shared pieces are merged. Gabriel: Home, Which Finish?, Why Hard Wax Oil, About; add finish ids `danish-oil`, `shellac`, `exterior-oil` to `finishes.json` before those categories go into `products.json`.
 - **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
+  - Fiddes publishes little: its data sheet is a safety data sheet, so cure time, abrasion between coats and sanding scratches are `null` for Fiddes. Sanding scratches, ease of application and aesthetics are `null` for every product, because no manufacturer publishes them. Open question for the team: how to judge those three criteria, or exclude them from winner counts.
+  - Open question: whether to show that the Fiddes Hard Wax Oil safety data sheet classifies it as flammable and "may cause cancer" (H350, 30–60% naphtha). It is not one of the 14 criteria.
+  - Gavin's cloud research environment only allows the Fiddes, Rubio, Rustins and Osmo hosts; other competitor sites will need to be added when their pages are needed.
 
 ---
 
