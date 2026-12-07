@@ -1,0 +1,117 @@
+/* ==========================================================================
+   Grain & Finish — comparison page styles (compare.html).
+   Gavin's file. Uses the variables from styles.css, so colors, fonts and
+   spacing stay in one place. Change the look there, not here.
+   ========================================================================== */
+
+.compare-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-5);
+}
+.compare-picker label { font-weight: 700; color: var(--color-heading); }
+.compare-picker select {
+  min-height: 44px;
+  min-width: 14rem;
+  max-width: 100%;
+  padding: 0.5rem 0.9rem;
+  border: 2px solid var(--color-heading);
+  border-radius: var(--radius);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+}
+.compare-picker select:focus-visible { outline: var(--focus-ring); outline-offset: 2px; }
+
+.compare-section { margin-top: var(--space-6); }
+.compare-section > h2 { margin-bottom: var(--space-3); }
+
+/* Overview */
+.compare-uses { margin: 0 0 var(--space-4); padding-left: 1.2rem; }
+.compare-best {
+  padding: var(--space-4);
+  border: 2px solid var(--color-brass);
+  background: var(--color-surface);
+}
+.compare-best__label {
+  margin: 0 0 var(--space-1);
+  font-size: var(--font-size-small);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.compare-best__name { margin: 0 0 var(--space-2); font-family: var(--font-heading); font-size: var(--font-size-h3); color: var(--color-heading); }
+.compare-best p { margin-top: 0; }
+
+/* Quick comparison table: scrolls sideways when the screen is narrow. */
+.compare-table-wrap { overflow-x: auto; border: 1px solid var(--color-border); }
+.compare-table-wrap:focus-visible { outline: var(--focus-ring); outline-offset: 2px; }
+.compare-table { width: 100%; min-width: 44rem; border-collapse: collapse; }
+.compare-table caption { text-align: left; padding: var(--space-3); color: var(--color-muted); font-size: var(--font-size-small); }
+.compare-table th,
+.compare-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+}
+.compare-table thead th { border-bottom: 2px solid var(--color-heading); color: var(--color-heading); }
+.compare-table tbody th { width: 16%; color: var(--color-heading); }
+.compare-table .status-label { white-space: nowrap; }
+
+/* One dropdown per criterion */
+.criterion { border-bottom: 1px solid var(--color-border); }
+.criterion:first-child { border-top: 1px solid var(--color-border); }
+.criterion .accordion__title { flex: 1; justify-content: space-between; }
+.criterion__what { margin: 0 0 var(--space-2); color: var(--color-muted); font-size: var(--font-size-small); }
+.criterion__why { margin: 0 0 var(--space-3); }
+.criterion__values { margin: 0; }
+.criterion__values dt { margin-top: var(--space-3); font-weight: 700; color: var(--color-heading); }
+.criterion__values dd { margin: var(--space-1) 0 0; }
+
+.compare-best-overall .compare-best-overall__name { font-weight: 700; margin: 0 0 var(--space-2); }
+.compare-runners { margin: var(--space-3) 0 0; padding-left: 1.2rem; }
+
+/* Product links */
+.compare-products {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.compare-product { display: flex; flex-direction: column; gap: var(--space-2); }
+.compare-product h3 { margin: var(--space-2) 0 0; font-size: var(--font-size-h4); }
+.compare-product .btn { align-self: flex-start; }
+
+/* Customer review summary (shown only when a product has one) */
+.compare-review { margin-top: var(--space-4); }
+.compare-review h3 { font-size: var(--font-size-h4); }
+.compare-review__cols { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+
+.compare-empty { padding: var(--space-5); border: 1px solid var(--color-border); background: var(--color-surface); }
+
+@media (max-width: 600px) {
+  .compare-picker select { width: 100%; }
+}
+
+.criterion__title { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); }
+
+/* Quick verdict page (best-brands.html) */
+.verdict {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  margin-top: var(--space-4);
+}
+.verdict__body h2 { margin: var(--space-3) 0 var(--space-2); }
+.verdict__body h3 { margin: var(--space-4) 0 var(--space-2); font-size: var(--font-size-h4); }
+.verdict__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-4); }
+@media (min-width: 800px) {
+  .verdict { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-6); }
+}
