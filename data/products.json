@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins) and Exterior Wood Oil (Fiddes, Rubio Monocoat). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac / French Polish is not built yet.",
+  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins, Watco) and Exterior Wood Oil (Fiddes, Rubio Monocoat). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac (Fiddes Transparent Polish vs Zinsser Bulls Eye Shellac) is added. Liberon is not built.",
   "categories": [
     {
       "id": "hard-wax-oil",
@@ -178,56 +178,56 @@
         "Turned wood"
       ],
       "bestOverall": {
-        "productId": "fiddes-danish-oil",
-        "reason": "Fiddes Danish Oil wins the most criteria: 1, against none for the others.",
-        "summary": "Fiddes wins the most criteria (1 of the 1 where we could pick a winner). 13 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data.",
+        "productId": "watco-danish-oil",
+        "reason": "Watco Danish Oil wins the most criteria: 2, against 1 for Fiddes Danish Oil and none for Rustins.",
+        "summary": "Watco wins 2 of the 3 criteria where we could pick a winner (number of coats and tint options). Fiddes wins one (coverage), and sheen is a tie. 10 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data. Watco is for indoor use only and is not recommended for floors.",
         "runnersUp": []
       },
       "showHwoBox": false,
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "We can't compare cost yet, because Rustins has no US price we could source. Fiddes is $19.00 per 1 L (on sale from $40.00), about $0.22–$0.26 per sq ft for 3 coats."
+          "explanation": "We can't pick a winner on cost. Fiddes is $19.00 per 1 L on sale (regular $40.00). Watco is about $19–$26 per quart in the retailer listings we saw, which is about $21–$27 per litre. Rustins has no US price. None of these prices are verified, and Watco gives no coverage figure, so we can't work out a cost per sq ft."
         },
         "sandingGrit": {
           "winner": null,
-          "explanation": "Fiddes only gives a grit for renovating (150), and Rustins gives none, so there is nothing to compare."
+          "explanation": "Watco gives full steps (120, 150, 180, then 220). Fiddes only gives a grit for renovating (150), and Rustins gives none. More detail isn't a better product, so we pick no winner."
         },
         "applicationOptions": {
           "winner": null,
-          "explanation": "Both are wiped or brushed on and the surplus wiped off. We don't pick a winner."
+          "explanation": "All three are brushed or ragged on and the surplus wiped off. Watco says it is for indoor use only and is not recommended for floors; Fiddes and Rustins don't say either way. We don't pick a winner."
         },
         "dryTimeHours": {
-          "winner": "tie",
-          "explanation": "Both say 4–6 hours between coats."
+          "winner": null,
+          "explanation": "Fiddes and Rustins both say 4–6 hours between coats. Watco gives a touch-dry time of 6–8 hours and 72 hours before a polyurethane topcoat, and says more oil can go on after 15 minutes. These aren't the same measure, so we pick no winner."
         },
         "cureTimeDays": {
           "winner": null,
-          "explanation": "Neither maker publishes a cure time."
+          "explanation": "None of the three makers publishes a cure time."
         },
         "coats": {
-          "winner": "tie",
-          "explanation": "Both call for 3 coats on new interior wood. Fiddes asks for 4 on exterior wood."
+          "winner": "watco-danish-oil",
+          "explanation": "Watco says to apply one coat and add more only if needed. Fiddes and Rustins both call for 3 coats on new interior wood (Fiddes asks for 4 on exterior wood). These are the makers' own instructions."
         },
         "abrasionBetweenCoats": {
           "winner": null,
-          "explanation": "Neither maker says anything about sanding between coats."
+          "explanation": "None of the three makers says anything about sanding between coats."
         },
         "coverage": {
           "winner": "fiddes-danish-oil",
-          "explanation": "Fiddes claims 20–24 sq m per litre per coat, against about 14 for Rustins. These are the makers' own claims."
+          "explanation": "Fiddes claims 20–24 sq m per litre per coat and Rustins about 14. Watco gives no figure (its data sheet says coverage varies with the wood), so it can't be compared. These are the makers' own claims."
         },
         "sheenLevels": {
           "winner": "tie",
-          "explanation": "Both give a single low-sheen, satin-type finish."
+          "explanation": "Fiddes and Rustins both give a single low-sheen, satin-type finish. Watco doesn't state a sheen."
         },
         "tintOptions": {
-          "winner": "tie",
-          "explanation": "Both are sold clear only. Rustins adds that up to 30% of its Wood Dye can be mixed in."
+          "winner": "watco-danish-oil",
+          "explanation": "Watco comes in Natural and 8 colors. Fiddes is sold clear only, and so is Rustins (up to 30% of its Wood Dye can be mixed in)."
         },
         "odor": {
           "winner": null,
-          "explanation": "Fiddes' safety data sheet says \"characteristic\". Rustins' data sheet doesn't describe odor, so there is nothing to compare."
+          "explanation": "Fiddes' safety data sheet says \"characteristic\" and Watco's says \"solvent like\". Rustins' data sheet doesn't describe the odor. These aren't comparable descriptions, so we pick no winner."
         },
         "sandingScratches": {
           "winner": null,
@@ -244,7 +244,8 @@
       },
       "products": [
         "fiddes-danish-oil",
-        "rustins-danish-oil"
+        "rustins-danish-oil",
+        "watco-danish-oil"
       ]
     },
     {
@@ -330,6 +331,85 @@
       "products": [
         "fiddes-exterior-high-build-wood-oil",
         "rubio-monocoat-hybrid-wood-protector"
+      ]
+    },
+    {
+      "id": "shellac",
+      "name": "Shellac",
+      "intro": "Shellac is a natural resin dissolved in alcohol. You brush or pad it on, it dries in minutes, and it builds a warm, glossy film. French polish is the traditional way of applying it with a pad called a rubber. It is used mostly on furniture and as a sealer, and it is easily damaged by water, heat and alcohol.",
+      "commonUses": [
+        "Fine and antique furniture",
+        "Sealing wood before another finish",
+        "Trim, doors and cabinets"
+      ],
+      "bestOverall": {
+        "productId": "zinsser-bulls-eye-shellac",
+        "reason": "Zinsser Bulls Eye Shellac wins the most criteria: 1, against none for Fiddes Transparent Polish.",
+        "summary": "Zinsser Bulls Eye Shellac wins the most criteria (1 of the 1 where we could pick a winner), on coverage. Two criteria are ties. 11 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data. Fiddes Transparent Polish is a traditional French polish for brush or pad work, while Bulls Eye is a ready-to-use shellac, so the right one also depends on how you plan to apply it.",
+        "runnersUp": []
+      },
+      "showHwoBox": false,
+      "verdicts": {
+        "cost": {
+          "winner": null,
+          "explanation": "We can't pick a winner on cost. Fiddes is $19.00 a litre on sale (about $0.22 per sq ft per coat). Bulls Eye is about $26–$34 a quart in the retailer listings we saw, or about $0.17–$0.34 per sq ft per coat. The ranges overlap, the Fiddes price is a sale price, and none of the prices are verified."
+        },
+        "sandingGrit": {
+          "winner": null,
+          "explanation": "Bulls Eye gives grit steps (220 or finer between coats; 80–100 on old bare wood). Fiddes gives none on this product's page, so there is nothing to compare."
+        },
+        "applicationOptions": {
+          "winner": "tie",
+          "explanation": "Both go on with a brush or pad, and Fiddes also names the traditional rubber. Bulls Eye also comes as a spray can and can be wiped on with a cloth, and Fiddes says sprayable polishes are available on request. Bulls Eye is ready to use; Fiddes is thinned with spirit. We call it a tie."
+        },
+        "dryTimeHours": {
+          "winner": "tie",
+          "explanation": "Fiddes says 20–30 minutes and Bulls Eye says 30 minutes to the touch (recoat in under an hour). Fiddes doesn't say which stage its figure is for, so this is a tie."
+        },
+        "cureTimeDays": {
+          "winner": null,
+          "explanation": "Bulls Eye says 24 hours. Fiddes doesn't publish a cure time for this product, so there is nothing to compare."
+        },
+        "coats": {
+          "winner": null,
+          "explanation": "Fiddes says two coats on hardwood and up to three on softwood. Bulls Eye says one or more light coats, with no fixed number. A range isn't a count, so we pick no winner."
+        },
+        "abrasionBetweenCoats": {
+          "winner": null,
+          "explanation": "Bulls Eye says to sand lightly with 220 grit or finer between coats. Fiddes says nothing about it for this product."
+        },
+        "coverage": {
+          "winner": "zinsser-bulls-eye-shellac",
+          "explanation": "Bulls Eye claims about 106–159 sq ft per litre, against about 86 sq ft per litre (8 sq m) for Fiddes. These are the makers' own claims, measured under their own conditions."
+        },
+        "sheenLevels": {
+          "winner": null,
+          "explanation": "Bulls Eye is one mid-tone sheen. Fiddes doesn't state a sheen for this product."
+        },
+        "tintOptions": {
+          "winner": null,
+          "explanation": "Bulls Eye comes in Clear and Amber and can be tinted. Fiddes Transparent Polish keeps a slight amber tint and can carry Fiddes dyes or pigments; Fiddes sells other shellac shades as separate products. We compare product to product, so we pick no winner."
+        },
+        "odor": {
+          "winner": null,
+          "explanation": "Neither maker describes the smell on the pages we read, so there is nothing to compare."
+        },
+        "sandingScratches": {
+          "winner": null,
+          "explanation": "Neither maker publishes this, so there is nothing to compare."
+        },
+        "easeOfApplication": {
+          "winner": null,
+          "explanation": "Neither maker publishes this, so there is nothing to compare."
+        },
+        "aesthetics": {
+          "winner": null,
+          "explanation": "Neither maker publishes this, so there is nothing to compare."
+        }
+      },
+      "products": [
+        "fiddes-transparent-polish",
+        "zinsser-bulls-eye-shellac"
       ]
     }
   ],
@@ -1154,6 +1234,299 @@
           "value": "Oily. 0 g/L VOC.",
           "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
+          "verified": true
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "fiddes-transparent-polish": {
+      "brand": "Fiddes",
+      "name": "Transparent Polish",
+      "productUrl": "https://fiddesusa.com/shop/wood-finishes/shellac-polish/transparent-polish/",
+      "retrieved": "2026-12-07",
+      "note": "The closest Fiddes match to a clear brush-on shellac. Fiddes sells several other shellac polishes (Button, White, Garnet, Dark Red, Heavy French, Table Top) that are not compared here.",
+      "specs": {
+        "cost": {
+          "value": "$19.00 per 1 L (on sale from $47.70) and $5.00 per 250 ml (on sale from $14.70); about $0.22 per sq ft per coat for the 1 L, at the stated coverage",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/shellac-polish/transparent-polish/",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "applicationOptions": {
+          "value": "Brush or rubber (pad). Thin with Finishing Spirit or methylated spirits. Made to go over Fiddes stains, dyes or Shellac Sealer; the page says to finish with Fiddes Supreme Wax Polish or Mellow Wax Polish.",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/shellac-polish/transparent-polish/",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "20–30 minutes (the page doesn't say whether this is touch-dry or ready to recoat)",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/shellac-polish/transparent-polish/",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "Two coats on hardwood; at most three on softwood or other porous wood",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/shellac-polish/transparent-polish/",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": "8 sq m per litre (about 86 sq ft), depending on the wood and how it is applied",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/shellac-polish/transparent-polish/",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "tintOptions": {
+          "value": "Keeps a slight amber tint once dry. It can also be mixed with Fiddes spirit dyes or pigment powders, which it then binds. Fiddes sells its other shellac shades (Button, White, Garnet, Dark Red) as separate products.",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/shellac-polish/transparent-polish/",
+          "verified": true
+        },
+        "odor": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "zinsser-bulls-eye-shellac": {
+      "brand": "Zinsser",
+      "name": "Bulls Eye Shellac (Clear)",
+      "productUrl": "https://www.rustoleum.com/product-catalog/consumer-brands/zinsser/woodcare/bulls-eye-shellac",
+      "retrieved": "2026-12-07",
+      "note": "Specs are from the Bulls Eye Shellac technical data sheet (BEY-06, Rev. 031124). The data sheet covers Clear and Amber.",
+      "specs": {
+        "cost": {
+          "value": "About $26–$34 per quart in retailer listings seen in a search (one listing: $25.99); about $0.17–$0.34 per sq ft per coat, from those prices and the stated coverage. I could not open the retailer pages from here.",
+          "unit": null,
+          "source": "https://www.farmandfleet.com/products/892621-zinsser-1-qt-bulls-eye-clear-shellac.html",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "220 grit or finer between coats. Bare wood left exposed for more than 4 weeks: 80–100 grit first.",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/89B5353A7B30459EBEC01FC29B810610.pdf",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Brush, pad or lint-free cloth; ready to use (do not thin). The 12 oz spray can comes in Clear only. Not recommended as a sealer under polyurethane (Zinsser points to its SealCoat instead).",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/89B5353A7B30459EBEC01FC29B810610.pdf",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "Dry to the touch in 30 minutes; recoat in less than 1 hour (at 70°F and 50% humidity)",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/89B5353A7B30459EBEC01FC29B810610.pdf",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": "24 hours (about 1 day), at 70°F and 50% humidity",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/89B5353A7B30459EBEC01FC29B810610.pdf",
+          "verified": true
+        },
+        "coats": {
+          "value": "1 or more light coats for woodwork; 2 full coats to seal odors",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/89B5353A7B30459EBEC01FC29B810610.pdf",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": "Yes: let each coat dry, then sand with 220 grit or finer before the next",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/89B5353A7B30459EBEC01FC29B810610.pdf",
+          "verified": true
+        },
+        "coverage": {
+          "value": "100–150 sq ft per quart (about 106–159 sq ft per litre), depending on method and how porous the wood is",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/89B5353A7B30459EBEC01FC29B810610.pdf",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": "One level: mid-tone (mid-gloss) sheen",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/89B5353A7B30459EBEC01FC29B810610.pdf",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "Clear and Amber. Can be tinted with up to 1.5 oz (44 ml) of universal colorant per quart.",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/89B5353A7B30459EBEC01FC29B810610.pdf",
+          "verified": true
+        },
+        "odor": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "watco-danish-oil": {
+      "brand": "Watco",
+      "name": "Danish Oil",
+      "productUrl": "https://www.rustoleum.com/product-catalog/consumer-brands/watco/danish-oil",
+      "retrieved": "2026-12-07",
+      "note": "Specs are from the standard Watco Danish Oil data sheet (WAT-02, Rev. 050620). Watco also sells a 350 VOC version (WAT-06) with a 2-hour touch time and a 5–10 minute soak, which is not compared. The data sheet says coverage \"varies with type and porosity of wood\", so there is no coverage figure.",
+      "specs": {
+        "cost": {
+          "value": "About $19–$26 per quart (Natural) in retailer listings seen in a search: $25.99, $21.00 and $19.50. The data sheet gives no coverage figure, so there is no cost per sq ft. I could not open the retailer pages from here.",
+          "unit": null,
+          "source": null,
+          "sources": [
+            "https://www.rockler.com/watco-danish-oil-finish",
+            "https://www.highlandwoodworking.com/watco-danish-oil-quart-1.aspx",
+            "https://thepaintstore.com/products/watco-danish-oil-quart"
+          ],
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "Start with 120 grit, then 150, 180 and 220",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Brush or clean lint-free rag, applied liberally; let it soak in for 15 minutes, then wipe off all the excess with the grain. Mix or shake well first. Indoor use only; not recommended for floors. A Rust-Oleum polyurethane can go over it after 72 hours.",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true,
+          "sources": [
+            "https://www.rustoleum.com/product-catalog/consumer-brands/watco/danish-oil"
+          ]
+        },
+        "dryTimeHours": {
+          "value": "Touch-dry in 6–8 hours; handle after 10 hours; 72 hours before a polyurethane topcoat (at 70–80°F and 50% humidity). More oil goes on after 15 minutes of soaking in.",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "One coat; add more only if needed",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sheenLevels": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "tintOptions": {
+          "value": "Natural plus 8 colors: Golden Oak, Cherry, Black Walnut, Fruit Wood, Light Walnut, Red Mahogany, Dark Walnut and Medium Walnut (Red Mahogany is not made in the gallon size)",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true,
+          "sources": [
+            "https://www.rustoleum.com/product-catalog/consumer-brands/watco/danish-oil"
+          ]
+        },
+        "odor": {
+          "value": "\"Solvent like\" per the safety data sheet (Natural, pint)",
+          "unit": null,
+          "source": "https://www.rustoleum.com/MSDS/ENGLISH/65751.PDF",
           "verified": true
         },
         "sandingScratches": {
