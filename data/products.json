@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins) and Exterior Wood Oil (Fiddes, Rubio Monocoat). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac (Fiddes Transparent Polish vs Zinsser Bulls Eye Shellac) is added. Liberon is not built, and the Watco Danish Oil comparison is still not built.",
+  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins, Watco) and Exterior Wood Oil (Fiddes, Rubio Monocoat). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac (Fiddes Transparent Polish vs Zinsser Bulls Eye Shellac) is added. Liberon is not built.",
   "categories": [
     {
       "id": "hard-wax-oil",
@@ -178,56 +178,56 @@
         "Turned wood"
       ],
       "bestOverall": {
-        "productId": "fiddes-danish-oil",
-        "reason": "Fiddes Danish Oil wins the most criteria: 1, against none for the others.",
-        "summary": "Fiddes wins the most criteria (1 of the 1 where we could pick a winner). 13 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data.",
+        "productId": "watco-danish-oil",
+        "reason": "Watco Danish Oil wins the most criteria: 2, against 1 for Fiddes Danish Oil and none for Rustins.",
+        "summary": "Watco wins 2 of the 3 criteria where we could pick a winner (number of coats and tint options). Fiddes wins one (coverage), and sheen is a tie. 10 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data. Watco is for indoor use only and is not recommended for floors.",
         "runnersUp": []
       },
       "showHwoBox": false,
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "We can't compare cost yet, because Rustins has no US price we could source. Fiddes is $19.00 per 1 L (on sale from $40.00), about $0.22–$0.26 per sq ft for 3 coats."
+          "explanation": "We can't pick a winner on cost. Fiddes is $19.00 per 1 L on sale (regular $40.00). Watco is about $19–$26 per quart in the retailer listings we saw, which is about $21–$27 per litre. Rustins has no US price. None of these prices are verified, and Watco gives no coverage figure, so we can't work out a cost per sq ft."
         },
         "sandingGrit": {
           "winner": null,
-          "explanation": "Fiddes only gives a grit for renovating (150), and Rustins gives none, so there is nothing to compare."
+          "explanation": "Watco gives full steps (120, 150, 180, then 220). Fiddes only gives a grit for renovating (150), and Rustins gives none. More detail isn't a better product, so we pick no winner."
         },
         "applicationOptions": {
           "winner": null,
-          "explanation": "Both are wiped or brushed on and the surplus wiped off. We don't pick a winner."
+          "explanation": "All three are brushed or ragged on and the surplus wiped off. Watco says it is for indoor use only and is not recommended for floors; Fiddes and Rustins don't say either way. We don't pick a winner."
         },
         "dryTimeHours": {
-          "winner": "tie",
-          "explanation": "Both say 4–6 hours between coats."
+          "winner": null,
+          "explanation": "Fiddes and Rustins both say 4–6 hours between coats. Watco gives a touch-dry time of 6–8 hours and 72 hours before a polyurethane topcoat, and says more oil can go on after 15 minutes. These aren't the same measure, so we pick no winner."
         },
         "cureTimeDays": {
           "winner": null,
-          "explanation": "Neither maker publishes a cure time."
+          "explanation": "None of the three makers publishes a cure time."
         },
         "coats": {
-          "winner": "tie",
-          "explanation": "Both call for 3 coats on new interior wood. Fiddes asks for 4 on exterior wood."
+          "winner": "watco-danish-oil",
+          "explanation": "Watco says to apply one coat and add more only if needed. Fiddes and Rustins both call for 3 coats on new interior wood (Fiddes asks for 4 on exterior wood). These are the makers' own instructions."
         },
         "abrasionBetweenCoats": {
           "winner": null,
-          "explanation": "Neither maker says anything about sanding between coats."
+          "explanation": "None of the three makers says anything about sanding between coats."
         },
         "coverage": {
           "winner": "fiddes-danish-oil",
-          "explanation": "Fiddes claims 20–24 sq m per litre per coat, against about 14 for Rustins. These are the makers' own claims."
+          "explanation": "Fiddes claims 20–24 sq m per litre per coat and Rustins about 14. Watco gives no figure (its data sheet says coverage varies with the wood), so it can't be compared. These are the makers' own claims."
         },
         "sheenLevels": {
           "winner": "tie",
-          "explanation": "Both give a single low-sheen, satin-type finish."
+          "explanation": "Fiddes and Rustins both give a single low-sheen, satin-type finish. Watco doesn't state a sheen."
         },
         "tintOptions": {
-          "winner": "tie",
-          "explanation": "Both are sold clear only. Rustins adds that up to 30% of its Wood Dye can be mixed in."
+          "winner": "watco-danish-oil",
+          "explanation": "Watco comes in Natural and 8 colors. Fiddes is sold clear only, and so is Rustins (up to 30% of its Wood Dye can be mixed in)."
         },
         "odor": {
           "winner": null,
-          "explanation": "Fiddes' safety data sheet says \"characteristic\". Rustins' data sheet doesn't describe odor, so there is nothing to compare."
+          "explanation": "Fiddes' safety data sheet says \"characteristic\" and Watco's says \"solvent like\". Rustins' data sheet doesn't describe the odor. These aren't comparable descriptions, so we pick no winner."
         },
         "sandingScratches": {
           "winner": null,
@@ -244,7 +244,8 @@
       },
       "products": [
         "fiddes-danish-oil",
-        "rustins-danish-oil"
+        "rustins-danish-oil",
+        "watco-danish-oil"
       ]
     },
     {
@@ -1422,6 +1423,111 @@
           "unit": null,
           "source": null,
           "verified": false
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "watco-danish-oil": {
+      "brand": "Watco",
+      "name": "Danish Oil",
+      "productUrl": "https://www.rustoleum.com/product-catalog/consumer-brands/watco/danish-oil",
+      "retrieved": "2026-12-07",
+      "note": "Specs are from the standard Watco Danish Oil data sheet (WAT-02, Rev. 050620). Watco also sells a 350 VOC version (WAT-06) with a 2-hour touch time and a 5–10 minute soak, which is not compared. The data sheet says coverage \"varies with type and porosity of wood\", so there is no coverage figure.",
+      "specs": {
+        "cost": {
+          "value": "About $19–$26 per quart (Natural) in retailer listings seen in a search: $25.99, $21.00 and $19.50. The data sheet gives no coverage figure, so there is no cost per sq ft. I could not open the retailer pages from here.",
+          "unit": null,
+          "source": null,
+          "sources": [
+            "https://www.rockler.com/watco-danish-oil-finish",
+            "https://www.highlandwoodworking.com/watco-danish-oil-quart-1.aspx",
+            "https://thepaintstore.com/products/watco-danish-oil-quart"
+          ],
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "Start with 120 grit, then 150, 180 and 220",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Brush or clean lint-free rag, applied liberally; let it soak in for 15 minutes, then wipe off all the excess with the grain. Mix or shake well first. Indoor use only; not recommended for floors. A Rust-Oleum polyurethane can go over it after 72 hours.",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true,
+          "sources": [
+            "https://www.rustoleum.com/product-catalog/consumer-brands/watco/danish-oil"
+          ]
+        },
+        "dryTimeHours": {
+          "value": "Touch-dry in 6–8 hours; handle after 10 hours; 72 hours before a polyurethane topcoat (at 70–80°F and 50% humidity). More oil goes on after 15 minutes of soaking in.",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "One coat; add more only if needed",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sheenLevels": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "tintOptions": {
+          "value": "Natural plus 8 colors: Golden Oak, Cherry, Black Walnut, Fruit Wood, Light Walnut, Red Mahogany, Dark Walnut and Medium Walnut (Red Mahogany is not made in the gallon size)",
+          "unit": null,
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true,
+          "sources": [
+            "https://www.rustoleum.com/product-catalog/consumer-brands/watco/danish-oil"
+          ]
+        },
+        "odor": {
+          "value": "\"Solvent like\" per the safety data sheet (Natural, pint)",
+          "unit": null,
+          "source": "https://www.rustoleum.com/MSDS/ENGLISH/65751.PDF",
+          "verified": true
         },
         "sandingScratches": {
           "value": null,
