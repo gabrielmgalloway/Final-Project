@@ -9,7 +9,15 @@
     "tableHeading": "Quick comparison",
     "tableCaption": "Key specs for each brand, side by side",
     "tableSpecHeader": "Spec",
-    "tableCriteria": ["cost", "dryTimeHours", "cureTimeDays", "coats", "coverage", "sheenLevels", "tintOptions"],
+    "tableCriteria": [
+      "cost",
+      "dryTimeHours",
+      "cureTimeDays",
+      "coats",
+      "coverage",
+      "sheenLevels",
+      "tintOptions"
+    ],
     "criteriaHeading": "Criterion by criterion",
     "criteriaIntro": "Open any criterion to see who wins and why, what each brand says, and where each number came from.",
     "noVerdict": "No winner yet",
@@ -23,5 +31,15 @@
     "reviewsCons": "Complaints",
     "reviewsSources": "Sources",
     "noData": "We haven't built the {finish} comparison yet. Check back soon."
+  },
+  "bestBrands": {
+    "titleTemplate": "Best {finish} Finish & Stain Brand | Grain & Finish",
+    "pickerLabel": "Finish type",
+    "pickLabel": "Our pick",
+    "whyHeading": "Why it wins",
+    "productLink": "Visit the {brand} page",
+    "fullComparison": "See full comparison →",
+    "noData": "We haven't picked a best {finish} brand yet. Check back soon.",
+    "noVerdict": "We haven't picked a best {finish} brand yet. See the full comparison to see where each product stands."
   }
 }
