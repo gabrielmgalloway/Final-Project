@@ -8,7 +8,7 @@
 
 ## Current status
 
-- **Last updated:** 2026-12-06
+- **Last updated:** 2026-12-07
 - **Built so far (merged to `main` 12/6):**
   - Step 1 (setup): Gabriel's four page shells, folders, empty `data/site.json` + `data/finishes.json`, README skeleton. Gavin makes his own files (`compare.html`, `best-brands.html`, `products.json`, `criteria.json`, their JS) on his branch.
   - Step 3 (shared design pieces): `css/styles.css` (all §5 values as CSS variables), `js/data.js` (`GF.load`, helpers), `js/layout.js` (top bar, sidebar, mobile ☰ menu + "Finish types" dropdown, footer, and the components `GF.accordion`, `GF.winnerBadge`, `GF.placeholderCard`, `GF.hwoBox`). Page scripts start with `GF.ready.then(({site, finishes}) => ...)`. All visible text, including button/badge labels, comes from `site.json` (`labels`, `hwoBox`, `nav`, etc.).
@@ -20,8 +20,8 @@
   - **Research split (Gabriel, 12/6):** Gabriel is doing the finish-type research for the Which Finish page (step 2, second half), including polyurethane. **Gavin's Claude Code: skip that part**; research only the Fiddes USA product lines and their competitors.
   - Gabriel's finish-type list is in `research/finish-types.md` (9 finish types). **Gabriel approved it 12/6; waiting for Gavin.** Gavin: read it and tell Gabriel if you approve or disagree.
   - **`data/finishes.json` is filled (12/6)** with all 9 finish types, without waiting for Gavin (Gabriel's call; adjust later if needed). Each has what it is, best for, pros/cons, durability, maintenance, price range (retailer snapshots, `"verified": false`), picker tags, the picker options it's recommended for, and sources. Only `hard-wax-oil` and `wax-polish` are `"compared": true`; if Gavin adds a product line for another type, set it to true.
-  - **Which Finish? page built (12/6, on Gabriel's branch):** `which-finish.html` + `js/which-finish.js`, text in `site.json` "whichFinish". Passed its "Done when" checks. `?for=<tag>` preselects an option. The hard wax oil vs. poly box paragraph (`site.json` `hwoBox.body`) is a Claude draft awaiting Gabriel's approval; Gavin's comparison page uses the same box.
-  - **Why Hard Wax Oil page built (12/6, on Gabriel's branch):** `why-hard-wax-oil.html` + `js/why-hard-wax-oil.js`, text in `site.json` "whyHwo", every section with sources. The table's price row reads `finishes.json`. All page text is a Claude draft awaiting Gabriel's approval. `whyHwo.table.showEdge` turns the table's "Edge" column on/off (Gabriel to decide).
+  - **Which Finish? page built (merged to `main` 12/6):** `which-finish.html` + `js/which-finish.js`, text in `site.json` "whichFinish". Passed its "Done when" checks. `?for=<tag>` preselects an option. The hard wax oil vs. poly box paragraph (`site.json` `hwoBox.body`) is a Claude draft awaiting Gabriel's approval; Gavin's comparison page uses the same box.
+  - **Why Hard Wax Oil page built (merged to `main` 12/7):** `why-hard-wax-oil.html` + `js/why-hard-wax-oil.js`, text in `site.json` "whyHwo", every section with sources. The table's price row reads `finishes.json`. All page text is a Claude draft awaiting Gabriel's approval. `whyHwo.table.showEdge` is `false` (Gabriel, 12/7: Edge column off).
   - **"Buy Fiddes Hard Wax Oil" button** reads the Fiddes product's `productUrl` from `products.json` (category `hard-wax-oil`, brand `Fiddes`) and stays hidden until that exists. No Fiddes USA website was found in search; Gavin's research or Tom needs to supply the URL.
   - Gabriel: next is the About page.
   - Gavin: step 4 on his branch (`criteria.json`, Hard Wax Oil `products.json` → comparison page). Tell Gabriel the finish id of any new product line so he can add it to `finishes.json`.
@@ -443,6 +443,7 @@ Stop after each step so the owner can check it in the browser before moving on.
 
 ### Decided
 
+- **12/7:** "Stain" is fine in visible text when it means spills marking the wood ("stain resistance", "resists stains"). The "finish, not stain" rule (§3) is about calling a product a stain.
 - **12/6:** Best Overall = most category wins; ties go to Fiddes, otherwise to the cheaper product. Full rule in §7.
 - **12/6:** Fiddes product links look the same as competitor links (same button style).
 - **12/6:** Finish type ids are the finish name in lowercase with hyphens (`hard-wax-oil`, `wax-polish`). The `id` in `data/finishes.json` and the category `id` in `data/products.json` must match exactly, because the sidebar links to `compare.html?finish=<id>`.
