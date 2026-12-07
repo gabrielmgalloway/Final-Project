@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil only: Fiddes, Rubio Monocoat and Osmo. Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT Osmo cost, which has a note: no US price source was reachable yet. verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null.",
+  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins) and Exterior Wood Oil (Fiddes, Rubio Monocoat). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac / French Polish is not built yet.",
   "categories": [
     {
       "id": "hard-wax-oil",
@@ -85,6 +85,251 @@
         "fiddes-hwo",
         "osmo-polyx-oil",
         "rubio-monocoat-oil-plus-2c"
+      ]
+    },
+    {
+      "id": "wax-polish",
+      "name": "Wax Polish",
+      "intro": "Wax polish is a wax finish you wipe or brush on and then buff to the sheen you want. It is used on bare or sealed wood, mostly furniture, doors and cabinet work.",
+      "commonUses": [
+        "Furniture",
+        "Doors",
+        "Cabinet work",
+        "Panelling"
+      ],
+      "bestOverall": {
+        "productId": "fiddes-supreme-wax-polish",
+        "reason": "Fiddes Supreme Wax Polish wins the most criteria: 2, against none for the others.",
+        "summary": "Fiddes wins the most criteria (2 of the 2 where we could pick a winner). 12 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data.",
+        "runnersUp": []
+      },
+      "showHwoBox": false,
+      "verdicts": {
+        "cost": {
+          "winner": null,
+          "explanation": "We can't compare cost yet, because Briwax has no US price we could source. Fiddes costs $17.50 for 400 ml, or about $0.25 per sq ft per coat at its stated coverage."
+        },
+        "sandingGrit": {
+          "winner": null,
+          "explanation": "Fiddes gives grit steps (120, then 180–220). Briwax only says the wood should be smooth, clean and dry, so there is nothing to compare."
+        },
+        "applicationOptions": {
+          "winner": null,
+          "explanation": "Both go on with a cloth and are buffed off. Fiddes also lists a brush or sponge; Briwax's page mentions 0000 steel wool. Briwax's data sheet adds that it isn't recommended for dining tables, kitchen worktops or wet areas; Fiddes says nothing either way. We don't pick a winner."
+        },
+        "dryTimeHours": {
+          "winner": "fiddes-supreme-wax-polish",
+          "explanation": "Fiddes says to buff after about 3 minutes. Briwax says to wait 10 minutes before buffing, and 15–20 minutes before a second coat."
+        },
+        "cureTimeDays": {
+          "winner": null,
+          "explanation": "Neither maker publishes a cure time, so there is nothing to compare."
+        },
+        "coats": {
+          "winner": "fiddes-supreme-wax-polish",
+          "explanation": "Fiddes needs 1 coat, with more only to deepen the color and sheen. Briwax says 2 are usually enough."
+        },
+        "abrasionBetweenCoats": {
+          "winner": null,
+          "explanation": "Neither maker says anything about sanding between coats."
+        },
+        "coverage": {
+          "winner": null,
+          "explanation": "Briwax's data sheet gives no coverage figure. Fiddes claims 172 sq ft per litre, so there is nothing to compare."
+        },
+        "sheenLevels": {
+          "winner": null,
+          "explanation": "Briwax gives a satin sheen. Fiddes lists no fixed levels and says you buff to the sheen you want. We can't call either one better."
+        },
+        "tintOptions": {
+          "winner": null,
+          "explanation": "Fiddes has clear plus 7 shades. Briwax's product page lists 16 shades, but its own data sheet says only Clear and Black. Because its pages disagree, we don't pick a winner."
+        },
+        "odor": {
+          "winner": null,
+          "explanation": "Fiddes calls its wax virtually odour free and toluene-free. Briwax doesn't describe odor, so there is nothing to compare."
+        },
+        "sandingScratches": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        },
+        "easeOfApplication": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        },
+        "aesthetics": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        }
+      },
+      "products": [
+        "fiddes-supreme-wax-polish",
+        "briwax-wax-polish"
+      ]
+    },
+    {
+      "id": "penetrating-oil",
+      "name": "Penetrating Oil (Danish Oil)",
+      "intro": "Danish oil is a penetrating blend of oil and resin that soaks into bare wood and leaves a low-sheen, natural look instead of a thick film. This page compares Danish oils.",
+      "commonUses": [
+        "Furniture",
+        "Doors and joinery",
+        "Worktops",
+        "Turned wood"
+      ],
+      "bestOverall": {
+        "productId": "fiddes-danish-oil",
+        "reason": "Fiddes Danish Oil wins the most criteria: 1, against none for the others.",
+        "summary": "Fiddes wins the most criteria (1 of the 1 where we could pick a winner). 13 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data.",
+        "runnersUp": []
+      },
+      "showHwoBox": false,
+      "verdicts": {
+        "cost": {
+          "winner": null,
+          "explanation": "We can't compare cost yet, because Rustins has no US price we could source. Fiddes is $19.00 per 1 L (on sale from $40.00), about $0.22–$0.26 per sq ft for 3 coats."
+        },
+        "sandingGrit": {
+          "winner": null,
+          "explanation": "Fiddes only gives a grit for renovating (150), and Rustins gives none, so there is nothing to compare."
+        },
+        "applicationOptions": {
+          "winner": null,
+          "explanation": "Both are wiped or brushed on and the surplus wiped off. We don't pick a winner."
+        },
+        "dryTimeHours": {
+          "winner": "tie",
+          "explanation": "Both say 4–6 hours between coats."
+        },
+        "cureTimeDays": {
+          "winner": null,
+          "explanation": "Neither maker publishes a cure time."
+        },
+        "coats": {
+          "winner": "tie",
+          "explanation": "Both call for 3 coats on new interior wood. Fiddes asks for 4 on exterior wood."
+        },
+        "abrasionBetweenCoats": {
+          "winner": null,
+          "explanation": "Neither maker says anything about sanding between coats."
+        },
+        "coverage": {
+          "winner": "fiddes-danish-oil",
+          "explanation": "Fiddes claims 20–24 sq m per litre per coat, against about 14 for Rustins. These are the makers' own claims."
+        },
+        "sheenLevels": {
+          "winner": "tie",
+          "explanation": "Both give a single low-sheen, satin-type finish."
+        },
+        "tintOptions": {
+          "winner": "tie",
+          "explanation": "Both are sold clear only. Rustins adds that up to 30% of its Wood Dye can be mixed in."
+        },
+        "odor": {
+          "winner": null,
+          "explanation": "Fiddes' safety data sheet says \"characteristic\". Rustins' data sheet doesn't describe odor, so there is nothing to compare."
+        },
+        "sandingScratches": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        },
+        "easeOfApplication": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        },
+        "aesthetics": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        }
+      },
+      "products": [
+        "fiddes-danish-oil",
+        "rustins-danish-oil"
+      ]
+    },
+    {
+      "id": "exterior-oil",
+      "name": "Exterior Wood Oil",
+      "intro": "Exterior wood oil is a penetrating finish for outdoor wood such as doors, decks, siding and garden furniture. It is made to protect against weather and sun without forming a film that peels.",
+      "commonUses": [
+        "Decks",
+        "Doors and joinery",
+        "Siding and fencing",
+        "Garden furniture"
+      ],
+      "bestOverall": {
+        "productId": "rubio-monocoat-hybrid-wood-protector",
+        "reason": "Rubio Monocoat Hybrid Wood Protector wins the most criteria: 2, against 1 for Fiddes.",
+        "summary": "Rubio Monocoat wins the most criteria (2 of the 3 where we could pick a winner). 11 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data.",
+        "runnersUp": [
+          {
+            "label": "Fastest drying between coats",
+            "productId": "fiddes-exterior-high-build-wood-oil"
+          }
+        ]
+      },
+      "showHwoBox": false,
+      "verdicts": {
+        "cost": {
+          "winner": null,
+          "explanation": "The ranges overlap, so we don't pick a winner. Fiddes is about $0.67–$0.81 per sq ft for its minimum 3 coats; Rubio is about $0.58–$1.17 per sq ft for its single application."
+        },
+        "sandingGrit": {
+          "winner": null,
+          "explanation": "The two aren't comparable: Fiddes gives grits for preparing and between coats (120, then 320), while Rubio only gives grits for removing an old finish."
+        },
+        "applicationOptions": {
+          "winner": null,
+          "explanation": "Both go on with a brush. Rubio needs a cleaning step first and a 10% accelerator mix on horizontal surfaces, with a 4–6 hour working time. Fiddes is ready to use. That's a difference, but not clearly better or worse, so we don't pick a winner."
+        },
+        "dryTimeHours": {
+          "winner": "fiddes-exterior-high-build-wood-oil",
+          "explanation": "Fiddes is quicker per coat: 4–6 hours between coats, against 24 hours for Rubio. Fiddes needs at least 3 coats, so overnight waits between coats would erase most of that lead."
+        },
+        "cureTimeDays": {
+          "winner": null,
+          "explanation": "Only Rubio publishes a cure time (7 days), so there is nothing to compare."
+        },
+        "coats": {
+          "winner": "rubio-monocoat-hybrid-wood-protector",
+          "explanation": "Rubio is a single application. Fiddes calls for at least 3 coats and a yearly refinish."
+        },
+        "abrasionBetweenCoats": {
+          "winner": null,
+          "explanation": "Fiddes says to sand lightly with 320 grit after the first coat. Rubio is a one-layer system, so the question doesn't come up. We don't pick a winner."
+        },
+        "coverage": {
+          "winner": null,
+          "explanation": "The ranges overlap: Fiddes claims about 215–258 sq ft per litre per coat, Rubio 150–300 for its one application. We don't pick a winner."
+        },
+        "sheenLevels": {
+          "winner": null,
+          "explanation": "Fiddes gives a transparent satin finish. Rubio's data sheet doesn't list sheen levels, so there is nothing to compare."
+        },
+        "tintOptions": {
+          "winner": "rubio-monocoat-hybrid-wood-protector",
+          "explanation": "Rubio offers 22 colors; Fiddes' oil is clear only. Rubio's clear Pure gives no UV protection, so the wood will still gray."
+        },
+        "odor": {
+          "winner": null,
+          "explanation": "Rubio says oily and lists 0 g/L VOC. Fiddes doesn't describe odor for this oil, so there is nothing to compare."
+        },
+        "sandingScratches": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        },
+        "easeOfApplication": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        },
+        "aesthetics": {
+          "winner": null,
+          "explanation": "No manufacturer publishes this, and we have not tested the products ourselves, so we don't pick a winner. We'll add a verdict only if a cited review or test supports one."
+        }
+      },
+      "products": [
+        "fiddes-exterior-high-build-wood-oil",
+        "rubio-monocoat-hybrid-wood-protector"
       ]
     }
   ],
@@ -347,6 +592,568 @@
           "value": "Faint or mild; odourless after drying. VOC under 450 g/L.",
           "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
+          "verified": true
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "fiddes-supreme-wax-polish": {
+      "brand": "Fiddes",
+      "name": "Supreme Wax Polish",
+      "productUrl": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+      "retrieved": "2026-12-07",
+      "specs": {
+        "cost": {
+          "value": "$17.50 per 400 ml and $98.50 per 5 L; about $0.25 per sq ft per coat for the 400 ml (about $0.11 for the 5 L), at the stated coverage",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "Sand in stages: 120 grit, then 180–220 grit",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Cloth, brush or sponge, applied along the grain; remove excess right away with a clean cloth",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "3 minutes at room temperature, then buff",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "1 coat (more coats deepen the color and raise the sheen)",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": "172 sq ft per litre, depending on the wood and how it is applied",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": "No fixed levels listed; you buff to the sheen you want",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "Clear plus 7 shades: Light, Stripped Pine, Jacobean, Rugger Brown, Forest Brown, Cherry Brown, Antique Brown",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "verified": true
+        },
+        "odor": {
+          "value": "\"Virtually odour free\" (Fiddes' claim); toluene-free and low aromatic",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "verified": true
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "briwax-wax-polish": {
+      "brand": "Briwax",
+      "name": "Wax Polish",
+      "productUrl": "https://www.rustins.ltd/briwax/our-products/waxes/briwax-wax-polish",
+      "retrieved": "2026-12-07",
+      "note": "Briwax is made in the UK by Rustins. Rustins lists the older Briwax Original as discontinued, so this is the current product. Its site says online ordering is unavailable, so there is no US price.",
+      "specs": {
+        "cost": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false,
+          "note": "US price not sourced yet"
+        },
+        "sandingGrit": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "applicationOptions": {
+          "value": "Lint-free cloth worked into the grain (the product page also mentions 0000 steel wool). Not recommended for dining tables, kitchen worktops, or anywhere it will touch water.",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "Leave 10 minutes before buffing; re-apply after 15–20 minutes if needed (depends on temperature and humidity)",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "2 usually enough; more can be added to build the sheen",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sheenLevels": {
+          "value": "Satin (long-lasting satin sheen)",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "The product page lists 16 shades (Clear, Antique Brown, Antique Mahogany, Antique Pine, Black, Dark Oak, Honey, Jacobean, Medium Brown, Old Pine, Rustic Pine, Spanish Mahogany, Teak, Tudor Oak, Walnut, Red Mahogany); the September 2025 data sheet says only Clear and Black",
+          "unit": null,
+          "source": "https://www.rustins.ltd/briwax/our-products/waxes/briwax-wax-polish",
+          "verified": true
+        },
+        "odor": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "fiddes-danish-oil": {
+      "brand": "Fiddes",
+      "name": "Danish Oil",
+      "productUrl": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+      "retrieved": "2026-12-07",
+      "specs": {
+        "cost": {
+          "value": "$19.00 per 1 L (on sale from $40.00); about $0.07–$0.09 per sq ft per coat, or about $0.22–$0.26 for 3 coats",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "150 grit when renovating; no grit is given for new wood",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Good-quality bristle or synthetic brush, applied thinly along the grain; wipe off any surplus with a cloth straight away. Ready to use: no thinning, no primer.",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "4–6 hours between coats (overnight preferred)",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "3 coats on new interior wood; 4 coats on exterior wood",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": "20–24 sq m per litre per coat (about 215–258 sq ft), depending on the wood",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": "Low sheen",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "Clear only",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+          "verified": true
+        },
+        "odor": {
+          "value": "\"Characteristic\" per the safety data sheet; the page says to ventilate extremely well",
+          "unit": null,
+          "source": "https://fiddesusa.com/app/uploads/2016/11/Fiddes-Danish-Oil-MSDS-1.pdf",
+          "verified": true
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "rustins-danish-oil": {
+      "brand": "Rustins",
+      "name": "Danish Oil",
+      "productUrl": "https://www.rustins.ltd/rustins/our-products/indoor/danish-oil",
+      "retrieved": "2026-12-07",
+      "note": "Rustins is a UK maker. Its site says online ordering is unavailable, so there is no US price.",
+      "specs": {
+        "cost": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false,
+          "note": "US price not sourced yet"
+        },
+        "sandingGrit": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "applicationOptions": {
+          "value": "Apply liberally with a clean rag or brush, then wipe off the surplus after a few minutes",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1135-PDS-Danish%20Oil%20PDS%20Feb%2020.pdf",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "4–6 hours, depending on temperature and humidity; re-coat once the previous coat is dry",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1135-PDS-Danish%20Oil%20PDS%20Feb%2020.pdf",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "3 coats on bare wood",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1135-PDS-Danish%20Oil%20PDS%20Feb%2020.pdf",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": "About 14 sq m per litre per coat (about 150 sq ft), depending on how absorbent the wood is",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1135-PDS-Danish%20Oil%20PDS%20Feb%2020.pdf",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": "Satin (low lustre)",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1135-PDS-Danish%20Oil%20PDS%20Feb%2020.pdf",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "Clear only; up to 30% Rustins Wood Dye can be mixed in to tint it",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1135-PDS-Danish%20Oil%20PDS%20Feb%2020.pdf",
+          "verified": true
+        },
+        "odor": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "fiddes-exterior-high-build-wood-oil": {
+      "brand": "Fiddes",
+      "name": "Exterior High Build Wood Oil",
+      "productUrl": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+      "retrieved": "2026-12-07",
+      "specs": {
+        "cost": {
+          "value": "$145.00 per 2.5 L; about $0.22–$0.27 per sq ft per coat, or about $0.67–$0.81 for the minimum 3 coats",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "120 grit to prepare; then sand lightly with 320 grit after the first coat",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Good-quality bristle or synthetic brush, applied evenly and thoroughly along the grain. Wood must be dry and treated with a preservative. No primer, no thinning.",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "4–6 hours between coats (overnight preferred)",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "Minimum 3 coats; refinish annually",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": "Yes: sand lightly with 320 grit after the first coat",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+          "verified": true
+        },
+        "coverage": {
+          "value": "20–24 sq m per litre per coat (about 215–258 sq ft), depending on the wood",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": "Transparent satin",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "Clear only (contains UV filters)",
+          "unit": null,
+          "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
+          "verified": true
+        },
+        "odor": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "rubio-monocoat-hybrid-wood-protector": {
+      "brand": "Rubio Monocoat",
+      "name": "Hybrid Wood Protector",
+      "productUrl": "https://www.rubiomonocoatusa.com/products/hybrid-wood-protector",
+      "retrieved": "2026-12-07",
+      "specs": {
+        "cost": {
+          "value": "$174.99 per 1 L of oil (colors); the data sheet lists the Part B accelerator as a separate product. About $0.58–$1.17 per sq ft.",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/products/hybrid-wood-protector",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "No final grit is given. To remove an old finish, work up through grits, for example 40, 80, 100, 120 (decks: 40, 60, 80 at most).",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Firm bristle paint brush. Clean the wood with Exterior Wood Cleaner first. Mix in 10% Part B accelerator for horizontal surfaces (not needed on vertical siding and fencing); pot life is 4–6 hours. Wipe off excess with a lint-free cloth.",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": "24 hours",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
+          "verified": true
+        },
+        "cureTimeDays": {
+          "value": "7 days",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
+          "verified": true
+        },
+        "coats": {
+          "value": "1 application (colors and protects in a single layer)",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
+          "verified": true
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": "150–300 sq ft per litre; softwoods need more product",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
+          "verified": true
+        },
+        "sheenLevels": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "tintOptions": {
+          "value": "22 colors. Pure is clear and gives no UV protection, so the wood will gray in sun.",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
+          "verified": true
+        },
+        "odor": {
+          "value": "Oily. 0 g/L VOC.",
+          "unit": null,
+          "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
           "verified": true
         },
         "sandingScratches": {
