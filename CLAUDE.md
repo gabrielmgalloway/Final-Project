@@ -41,7 +41,9 @@
   - Fiddes publishes little: its data sheet is a safety data sheet, so cure time, abrasion between coats and sanding scratches are `null` for Fiddes. Sanding scratches, ease of application and aesthetics are `null` for every product, because no manufacturer publishes them. Open question for the team: how to judge those three criteria, or exclude them from winner counts.
   - Open question: whether to show that the Fiddes Hard Wax Oil safety data sheet classifies it as flammable and "may cause cancer" (H350, 30–60% naphtha). It is not one of the 14 criteria.
   - `compare.html` needs from Gabriel (shared files, not edited by Gavin): fill `howWePickWinners.body` in `site.json` (the footer link stays hidden until then) and note that `finishes.json` calls Danish oil `penetrating-oil`, so any later Danish Oil comparison must use that id. An empty verdict has no shared label; the page uses its own "No winner yet" text from `comparison-pages.json`.
-  - Gavin's cloud research environment only allows the Fiddes, Rubio, Rustins and Osmo hosts; other competitor sites will need to be added when their pages are needed.
+  - Gavin's cloud research environment only allows the Fiddes, Rubio, Rustins, Osmo, Rust-Oleum (`www.rustoleum.com`, for Zinsser and Watco) and `gabrielmgalloway.github.io` hosts; other competitor and retailer sites are blocked until added.
+  - **Bug on the live site (found 12/7, Gabriel's page):** `why-hard-wax-oil.html` scrolls sideways at 768 and 1280px. The comparison table (`.why-table`) is about 981px wide with no scrolling wrapper, so it runs past the content column (the page is 1004px wide at 768px and 1301px at 1280px). 375px is fine. Likely fix: wrap the table in a scrolling container like `.compare-table-wrap` in `css/compare.css`, or lower its min-width. Gabriel's files, so Gavin's Claude Code did not change it.
+  - **GitHub Pages is live (12/7)** at `https://gabrielmgalloway.github.io/Final-Project/`. All six pages loaded with no console errors or failed requests at 375/768/1280, except the overflow above. The real-phone check is still to do.
 
 ---
 
