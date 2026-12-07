@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins, Watco) and Exterior Wood Oil (Fiddes, Rubio Monocoat). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac (Fiddes Transparent Polish vs Zinsser Bulls Eye Shellac) is added. Liberon is not built.",
+  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins, Watco) and Exterior Wood Oil (Fiddes, Rubio Monocoat, Osmo). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac (Fiddes Transparent Polish vs Zinsser Bulls Eye Shellac) is added. Liberon is not built, and Osmo's decking oil is not compared.",
   "categories": [
     {
       "id": "hard-wax-oil",
@@ -260,8 +260,8 @@
       ],
       "bestOverall": {
         "productId": "rubio-monocoat-hybrid-wood-protector",
-        "reason": "Rubio Monocoat Hybrid Wood Protector wins the most criteria: 2, against 1 for Fiddes.",
-        "summary": "Rubio Monocoat wins the most criteria (2 of the 3 where we could pick a winner). 11 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data.",
+        "reason": "Rubio Monocoat Hybrid Wood Protector wins the most criteria: 2, against 1 for Fiddes and none for Osmo.",
+        "summary": "Rubio Monocoat wins the most criteria (2 of the 3 where we could pick a winner): number of coats and tint options. Fiddes wins drying time and Osmo wins none. 11 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data. Osmo's oil is for vertical surfaces only, not decking.",
         "runnersUp": [
           {
             "label": "Fastest drying between coats",
@@ -273,19 +273,19 @@
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "The ranges overlap, so we don't pick a winner. Fiddes is about $0.67–$0.81 per sq ft for its minimum 3 coats; Rubio is about $0.58–$1.17 per sq ft for its single application."
+          "explanation": "We don't pick a winner. Fiddes is about $0.67–$0.81 per sq ft for its minimum 3 coats; Rubio is about $0.58–$1.17 for its single application; Osmo is about $0.64 for 2 coats, from a 0.75 L retail price. The ranges overlap, and none of these prices is verified."
         },
         "sandingGrit": {
           "winner": null,
-          "explanation": "The two aren't comparable: Fiddes gives grits for preparing and between coats (120, then 320), while Rubio only gives grits for removing an old finish."
+          "explanation": "The three aren't comparable: Fiddes gives grits for preparing and between coats (120, then 320), Rubio only gives grits for removing an old finish, and Osmo gives none."
         },
         "applicationOptions": {
           "winner": null,
-          "explanation": "Both go on with a brush. Rubio needs a cleaning step first and a 10% accelerator mix on horizontal surfaces, with a 4–6 hour working time. Fiddes is ready to use. That's a difference, but not clearly better or worse, so we don't pick a winner."
+          "explanation": "All three go on with a brush; Osmo also names a microfibre roller. Fiddes and Osmo are ready to use. Rubio needs a cleaning step first and a 10% accelerator mix on horizontal surfaces. Osmo says to use this oil on vertical surfaces only, not decking. These are differences, not clearly better or worse, so we don't pick a winner."
         },
         "dryTimeHours": {
           "winner": "fiddes-exterior-high-build-wood-oil",
-          "explanation": "Fiddes is quicker per coat: 4–6 hours between coats, against 24 hours for Rubio. Fiddes needs at least 3 coats, so overnight waits between coats would erase most of that lead."
+          "explanation": "Fiddes is quickest per coat: 4–6 hours between coats, against about 12 hours for Osmo and 24 hours for Rubio. Fiddes needs at least 3 coats and Osmo 2, so Fiddes' lead shrinks over a whole job, especially if you wait overnight between coats."
         },
         "cureTimeDays": {
           "winner": null,
@@ -293,27 +293,27 @@
         },
         "coats": {
           "winner": "rubio-monocoat-hybrid-wood-protector",
-          "explanation": "Rubio is a single application. Fiddes calls for at least 3 coats and a yearly refinish."
+          "explanation": "Rubio is a single application. Osmo needs 2 coats on raw wood (1 to renovate), and Fiddes at least 3 plus a yearly refinish. These are the makers' own instructions."
         },
         "abrasionBetweenCoats": {
           "winner": null,
-          "explanation": "Fiddes says to sand lightly with 320 grit after the first coat. Rubio is a one-layer system, so the question doesn't come up. We don't pick a winner."
+          "explanation": "Fiddes says to sand lightly with 320 grit after the first coat. Osmo says to apply without sanding. Rubio is a one-layer system, so the question doesn't come up. We don't pick a winner."
         },
         "coverage": {
           "winner": null,
-          "explanation": "The ranges overlap: Fiddes claims about 215–258 sq ft per litre per coat, Rubio 150–300 for its one application. We don't pick a winner."
+          "explanation": "The ranges overlap, so we don't pick a winner: Fiddes claims about 215–258 sq ft per litre per coat, Rubio 150–300 for its one application, and Osmo about 192 per coat."
         },
         "sheenLevels": {
           "winner": null,
-          "explanation": "Fiddes gives a transparent satin finish. Rubio's data sheet doesn't list sheen levels, so there is nothing to compare."
+          "explanation": "Fiddes gives a transparent satin finish and Osmo a satin (its international page adds a matt). Rubio's data sheet doesn't list sheen levels. There is no clear difference, so we don't pick a winner."
         },
         "tintOptions": {
           "winner": "rubio-monocoat-hybrid-wood-protector",
-          "explanation": "Rubio offers 22 colors; Fiddes' oil is clear only. Rubio's clear Pure gives no UV protection, so the wood will still gray."
+          "explanation": "Rubio offers 22 colors. Osmo has a clear oil plus a separate Tints range of 6 transparent tones, and Fiddes' oil is clear only. Rubio's clear Pure gives no UV protection, so the wood will still gray."
         },
         "odor": {
           "winner": null,
-          "explanation": "Rubio says oily and lists 0 g/L VOC. Fiddes doesn't describe odor for this oil, so there is nothing to compare."
+          "explanation": "Rubio says oily and lists 0 g/L VOC. Osmo says faint/mild, odorless after drying, with under 400 g/L VOC. Fiddes doesn't describe odor for this oil. These aren't comparable descriptions, so we don't pick a winner."
         },
         "sandingScratches": {
           "winner": null,
@@ -330,7 +330,8 @@
       },
       "products": [
         "fiddes-exterior-high-build-wood-oil",
-        "rubio-monocoat-hybrid-wood-protector"
+        "rubio-monocoat-hybrid-wood-protector",
+        "osmo-uv-protection-oil-extra"
       ]
     },
     {
@@ -1527,6 +1528,119 @@
           "value": "\"Solvent like\" per the safety data sheet (Natural, pint)",
           "unit": null,
           "source": "https://www.rustoleum.com/MSDS/ENGLISH/65751.PDF",
+          "verified": true
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "osmo-uv-protection-oil-extra": {
+      "brand": "Osmo",
+      "name": "UV-Protection Oil Extra (420 Clear)",
+      "productUrl": "https://int.osmo.com/finishes/exterior-finishes/wood-finishes-for-privacy-screens-fencing-and-pergolas/uv-protection-oil-extra",
+      "retrieved": "2026-12-07",
+      "note": "Specs are from Osmo's US product sheet (Version 07/18) on a Shopify CDN, plus its international product page. Osmo's own US site now redirects to osmo.de, so the product link is the international page and the sheet should be rechecked against a current Osmo document. Osmo's decking product (Decking Oil) is not compared.",
+      "specs": {
+        "cost": {
+          "value": "$45.99 per 0.75 L in a Rockler listing seen in a search (about $61 per litre); I found no US price for the 2.5 L can. About $0.32 per sq ft per coat, or about $0.64 for the 2 coats needed for full UV protection, at the stated coverage. I could not open the retailer page from here.",
+          "unit": null,
+          "source": "https://www.rockler.com/osmo-uv-protection-oil-0-75l-clear-satin-extra-with-biocides-420",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "No grit is given. Remove old varnish and clean old finishes first; recoating needs no sanding.",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0856/4286/files/420_UV-Protection_Oil_Extra_ProdInfo_USA.pdf",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "Osmo Flat Brush or Osmo Microfibre Roller, applied thinly along the grain. Ready to use: do not thin, stir well. Wood must be clean, dry and frost-free (moisture 20% max). Osmo recommends it for vertical surfaces only (doors, windows, siding, fences, pergolas), not decking.",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0856/4286/files/420_UV-Protection_Oil_Extra_ProdInfo_USA.pdf",
+          "verified": true,
+          "sources": [
+            "https://int.osmo.com/finishes/exterior-finishes/wood-finishes-for-privacy-screens-fencing-and-pergolas/uv-protection-oil-extra"
+          ]
+        },
+        "dryTimeHours": {
+          "value": "About 12 hours between coats (dry to the touch after about 6 hours)",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0856/4286/files/420_UV-Protection_Oil_Extra_ProdInfo_USA.pdf",
+          "verified": true,
+          "sources": [
+            "https://int.osmo.com/finishes/exterior-finishes/wood-finishes-for-privacy-screens-fencing-and-pergolas/uv-protection-oil-extra"
+          ]
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": "2 coats on raw wood (needed for UV protection factor 12); 1 coat to renovate a clean surface",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0856/4286/files/420_UV-Protection_Oil_Extra_ProdInfo_USA.pdf",
+          "verified": true,
+          "sources": [
+            "https://int.osmo.com/finishes/exterior-finishes/wood-finishes-for-privacy-screens-fencing-and-pergolas/uv-protection-oil-extra"
+          ]
+        },
+        "abrasionBetweenCoats": {
+          "value": "No: the sheet says to apply without sanding",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0856/4286/files/420_UV-Protection_Oil_Extra_ProdInfo_USA.pdf",
+          "verified": true
+        },
+        "coverage": {
+          "value": "About 192 sq ft per litre per coat (2.5 L covers about 480 sq ft with one coat); varies with the wood. The sheet's header says \"480 ft² / 1 l\", which doesn't match its own text; Osmo's page gives 18 sq m per litre, which agrees with the text.",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0856/4286/files/420_UV-Protection_Oil_Extra_ProdInfo_USA.pdf",
+          "verified": true,
+          "sources": [
+            "https://int.osmo.com/finishes/exterior-finishes/wood-finishes-for-privacy-screens-fencing-and-pergolas/uv-protection-oil-extra"
+          ]
+        },
+        "sheenLevels": {
+          "value": "Satin (420 Clear). Osmo's international page also lists a Clear Matt (1420).",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0856/4286/files/420_UV-Protection_Oil_Extra_ProdInfo_USA.pdf",
+          "verified": true,
+          "sources": [
+            "https://int.osmo.com/finishes/exterior-finishes/wood-finishes-for-privacy-screens-fencing-and-pergolas/uv-protection-oil-extra"
+          ]
+        },
+        "tintOptions": {
+          "value": "420 is Clear only. The separate UV-Protection Oil Tints range (US sheet) has 6 transparent tones: Spruce, Oak, Larch, Douglas Fir, Cedar and Natural. Osmo's international page lists 8 tints plus 2 clears for the Extra line.",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0856/4286/files/420_UV-Protection_Oil_Extra_ProdInfo_USA.pdf",
+          "verified": true,
+          "sources": [
+            "https://cdn.shopify.com/s/files/1/0856/4286/files/UV-Protection_Oil_Tints_ProdInfo_USA.pdf",
+            "https://int.osmo.com/finishes/exterior-finishes/wood-finishes-for-privacy-screens-fencing-and-pergolas/uv-protection-oil-extra"
+          ]
+        },
+        "odor": {
+          "value": "Faint/mild; odorless after drying. VOC under 400 g/L.",
+          "unit": null,
+          "source": "https://cdn.shopify.com/s/files/1/0856/4286/files/420_UV-Protection_Oil_Extra_ProdInfo_USA.pdf",
           "verified": true
         },
         "sandingScratches": {
