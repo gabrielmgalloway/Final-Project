@@ -1,5 +1,5 @@
 {
-  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins, Watco) and Exterior Wood Oil (Fiddes, Rubio Monocoat, Osmo UV-Protection Oil Extra, Osmo Decking-Oil, Osmo Anti-Slip Decking Oil). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac (Fiddes Transparent Polish, Zinsser Bulls Eye Shellac, Liberon Easy French Polish) is added.",
+  "_note": "DRAFT 2026-12-07 (Gavin). Hard Wax Oil (Fiddes, Rubio Monocoat, Osmo), Wax Polish (Fiddes, Briwax), Penetrating Oil / Danish Oil (Fiddes, Rustins, Watco) and Exterior Wood Oil (Fiddes, Rubio Monocoat, Osmo UV-Protection Oil Extra, Osmo Decking-Oil, Osmo Anti-Slip Decking Oil). Verdicts are drafted by Claude from the sourced values only; the team should review every one. Best Overall follows the 12/6 rule in CLAUDE.md section 7 (most criteria won; ties go to Fiddes, otherwise the cheaper product). winner null = no winner could be picked from the data. A spec with value null means the manufacturer does not publish it, EXCEPT a spec with a note (for example Osmo, Briwax and Rustins cost: no US price sourced yet). verified:true = copied from the cited manufacturer page or data sheet; verified:false = a price snapshot or a figure worked out from published numbers, so recheck it before the final. Values include their own units, so unit is null. Shellac (Fiddes Transparent Polish, Zinsser Bulls Eye Shellac, Liberon Easy French Polish, Liberon Button, Garnet, Black and Special Pale polishes) is added.",
   "categories": [
     {
       "id": "hard-wax-oil",
@@ -351,73 +351,77 @@
       ],
       "bestOverall": {
         "productId": "fiddes-transparent-polish",
-        "reason": "No brand wins any criterion we could compare, so the three tie at zero wins. Under the site's tie rule, a tie that includes Fiddes goes to Fiddes.",
-        "summary": "No brand wins a criterion we could compare, so this is a three-way tie, and the site's tie rule gives Best Overall to Fiddes. That is a tie-break, not a lead: Fiddes and Bulls Eye tie on drying time, Liberon is the slowest of the three, and 13 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared. Fiddes Transparent Polish is a traditional French polish for brush or pad work, while Bulls Eye is a ready-to-use shellac.",
+        "reason": "No product wins any criterion we could compare, so all seven tie at zero wins. Under the site's tie rule, a tie that includes Fiddes goes to Fiddes.",
+        "summary": "No product wins a criterion we could compare, so this is a tie across all seven products, and the site's tie rule gives Best Overall to Fiddes. That is a tie-break, not a lead: Fiddes and Bulls Eye tie on drying time, Liberon Easy French Polish is slower than both, and 13 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared. Liberon's four traditional polishes (Button, Garnet, Black, Special Pale) are shade variants that publish almost no specs, so they can't win on this data. Fiddes Transparent Polish is a traditional French polish for brush or pad work, while Bulls Eye is a ready-to-use shellac.",
         "runnersUp": []
       },
       "showHwoBox": false,
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "We can't pick a winner on cost. Fiddes is $19.00 a litre on sale (regular $47.70). Bulls Eye is about $26–$34 a quart in the retailer listings we saw. Liberon is $39.99 in one Rockler listing whose size we couldn't confirm. None of these prices is verified, so we can't work out a fair cost per sq ft."
+          "explanation": "We can't pick a winner on cost. Fiddes is $19.00 a litre on sale (regular $47.70). Bulls Eye is about $26–$34 a quart in the retailer listings we saw. Liberon Easy French Polish is $39.99 in one Rockler listing whose size we couldn't confirm. For Liberon's four traditional polishes we found no US price, only UK prices of about £8.49–£18.90 for 250 ml. None of these prices is verified, so we can't work out a fair cost per sq ft."
         },
         "sandingGrit": {
           "winner": null,
-          "explanation": "Bulls Eye gives grit steps (220 or finer between coats; 80–100 on old bare wood). Liberon says extra-fine paper and gives no number, and Fiddes gives none on this product's page. There is nothing to compare."
+          "explanation": "Bulls Eye gives grit steps (220 or finer between coats; 80–100 on old bare wood). All five Liberon polishes say extra-fine paper and give no number, and Fiddes gives none on this product's page. There is nothing to compare."
         },
         "applicationOptions": {
           "winner": null,
-          "explanation": "Fiddes names brush or rubber (pad). Bulls Eye is brush, pad or cloth, and also comes as a spray can. Liberon is a brush or lint-free cloth and is best on small to medium pieces. These are differences, not clearly better or worse, so we don't pick a winner."
+          "explanation": "Fiddes names brush or rubber (pad). Bulls Eye is brush, pad or cloth, and also comes as a spray can. Liberon Easy French Polish is a brush or lint-free cloth and is best on small to medium pieces, while Liberon's four traditional polishes (Button, Garnet, Black, Special Pale) are for a French polishing mop or rubber only, which takes more skill. These are differences, not clearly better or worse, so we don't pick a winner."
         },
         "dryTimeHours": {
           "winner": "tie",
-          "explanation": "Fiddes says 20–30 minutes and Bulls Eye says 30 minutes to the touch (recoat in under an hour), so those two tie. Fiddes doesn't say which stage its figure is for. Liberon is much slower, at 3–4 hours between coats. This is a tie between Fiddes and Bulls Eye, not a win for either."
+          "explanation": "Fiddes says 20–30 minutes and Bulls Eye says 30 minutes to the touch (recoat in under an hour), so those two tie. Fiddes doesn't say which stage its figure is for. Liberon Easy French Polish is much slower, at 3–4 hours between coats, and Liberon's four traditional polishes publish no drying time. This is a tie between Fiddes and Bulls Eye, not a win for either."
         },
         "cureTimeDays": {
           "winner": null,
-          "explanation": "Bulls Eye says 24 hours. Fiddes and Liberon don't publish a cure time (Liberon only says to wait 7 days before burnishing for a higher gloss), so there is nothing to compare."
+          "explanation": "Bulls Eye says 24 hours. Fiddes and the Liberon polishes don't publish a cure time (Liberon Easy French Polish only says to wait 7 days before burnishing for a higher gloss), so there is nothing to compare."
         },
         "coats": {
           "winner": null,
-          "explanation": "Fiddes says two coats on hardwood and up to three on softwood. Bulls Eye says one or more light coats, with no fixed number. Liberon says 3–4. A range isn't a count, so we pick no winner."
+          "explanation": "Fiddes says two coats on hardwood and up to three on softwood. Bulls Eye says one or more light coats, with no fixed number. Liberon Easy French Polish says 3–4, and Liberon's four traditional polishes give no number. A range isn't a count, so we pick no winner."
         },
         "abrasionBetweenCoats": {
           "winner": null,
-          "explanation": "Bulls Eye says to sand lightly with 220 grit or finer between coats, and Liberon says to rub down with 0000 steel wool. Fiddes says nothing about it for this product, so there is nothing to compare."
+          "explanation": "Bulls Eye says to sand lightly with 220 grit or finer between coats, and Liberon Easy French Polish says to rub down with 0000 steel wool. Fiddes and Liberon's four traditional polishes say nothing about it, so there is nothing to compare."
         },
         "coverage": {
           "winner": null,
-          "explanation": "The ranges overlap, so we don't pick a winner. Bulls Eye claims about 106–159 sq ft per litre, Liberon about 86–129, and Fiddes about 86 (8 sq m). These are the makers' own claims, measured under their own conditions."
+          "explanation": "The ranges overlap, so we don't pick a winner. Bulls Eye claims about 106–159 sq ft per litre, Liberon Easy French Polish about 86–129, and Fiddes about 86 (8 sq m). Liberon's four traditional polishes publish no coverage. These are the makers' own claims, measured under their own conditions."
         },
         "sheenLevels": {
           "winner": null,
-          "explanation": "Bulls Eye is one mid-tone sheen. Fiddes doesn't state a sheen for this product."
+          "explanation": "Bulls Eye is one mid-tone sheen. Fiddes and the Liberon polishes don't state a sheen on the pages we read, so there is nothing to compare."
         },
         "tintOptions": {
           "winner": null,
-          "explanation": "Bulls Eye comes in Clear and Amber and can be tinted. Fiddes Transparent Polish keeps a slight amber tint and can carry Fiddes dyes or pigments. Liberon's Easy French Polish is clear only. Both Fiddes and Liberon sell other shellac shades as separate products. We compare product to product, so we pick no winner."
+          "explanation": "Bulls Eye comes in Clear and Amber and can be tinted. Fiddes Transparent Polish keeps a slight amber tint and can carry Fiddes dyes or pigments. Liberon sells five shades, each as its own product: Easy French Polish (clear), Special Pale (colorless), Button (golden brown), Garnet (dark brown) and Black. We compare product to product, and Fiddes also sells other shellac shades as separate products, so we pick no winner."
         },
         "odor": {
           "winner": null,
-          "explanation": "Neither Fiddes nor Liberon publishes an odor description on the pages we read, and Bulls Eye doesn't describe its own smell either, so there is nothing to compare."
+          "explanation": "None of the makers publishes an odor description on the pages we read, so there is nothing to compare."
         },
         "sandingScratches": {
           "winner": null,
-          "explanation": "Neither maker publishes this, so there is nothing to compare."
+          "explanation": "No maker publishes this, so there is nothing to compare."
         },
         "easeOfApplication": {
           "winner": null,
-          "explanation": "Neither maker publishes this, so there is nothing to compare."
+          "explanation": "No maker publishes this, so there is nothing to compare."
         },
         "aesthetics": {
           "winner": null,
-          "explanation": "Neither maker publishes this, so there is nothing to compare."
+          "explanation": "No maker publishes this, so there is nothing to compare."
         }
       },
       "products": [
         "fiddes-transparent-polish",
         "zinsser-bulls-eye-shellac",
-        "liberon-easy-french-polish"
+        "liberon-easy-french-polish",
+        "liberon-button-polish",
+        "liberon-garnet-polish",
+        "liberon-black-polish",
+        "liberon-special-pale-french-polish"
       ]
     }
   ],
@@ -1676,7 +1680,7 @@
       "name": "Easy French Polish (Clear)",
       "productUrl": "https://liberon.co.uk/product/easy-french-polish/",
       "retrieved": "2026-12-07",
-      "note": "Liberon is a UK maker; specs are from its UK product page (liberon.co.uk). Rockler lists it in the US. The page links to a safety data sheet on a third-party site that was not read, so odor is not published here. Liberon's other shellac polishes are not compared.",
+      "note": "Liberon is a UK maker; specs are from its UK product page (liberon.co.uk). Rockler lists it in the US. The page links to a safety data sheet on a third-party site that was not read, so odor is not published here. Liberon's four traditional French polishes (Button, Garnet, Black, Special Pale) are compared as separate products.",
       "specs": {
         "cost": {
           "value": "$39.99 in a Rockler listing seen in a search. The listing's size wasn't shown, so there is no cost per sq ft. I could not open the page from here.",
@@ -1733,7 +1737,7 @@
           "verified": false
         },
         "tintOptions": {
-          "value": "Clear only. Liberon's other shellac polishes (Button, Garnet, Black, Special Pale) are separate products.",
+          "value": "Clear only. Liberon's other shellac polishes (Button, Garnet, Black, Special Pale) are separate products, compared here on their own.",
           "unit": null,
           "source": "https://liberon.co.uk/product/easy-french-polish/",
           "verified": true,
@@ -1955,6 +1959,391 @@
             "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil"
           ],
           "note": "The odor wording is from Osmo's international product sheet (Version 06/15); the VOC figure is on the current Osmo page."
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "liberon-button-polish": {
+      "brand": "Liberon",
+      "name": "Button Polish",
+      "productUrl": "https://liberon.co.uk/product/button-polish/",
+      "retrieved": "2026-12-07",
+      "note": "Sold in 250 ml. Liberon is a UK maker; specs are from its UK product page (liberon.co.uk), which gives no drying time, number of coats, coverage or sheen for this polish. It is one of Liberon's traditional French polishes, sold as a separate shade from Easy French Polish. The page calls it a French polish and doesn't state what it is made of. I found no US price, and the page links to a safety data sheet on a third-party site that was not read, so odor is not published here.",
+      "specs": {
+        "cost": {
+          "value": "No US price found. UK retailers list 250 ml at about £8.49 (Homecare Essentials) to £18.90 (B&Q, sold by a marketplace seller), seen in a search; I could not open the pages from here, so there is no cost per sq ft.",
+          "unit": null,
+          "source": "https://homecareessentials.co.uk/categories/woodcare-products/wood-finishes/french-polishes/product/liberon-button-polish-250ml",
+          "sources": [
+            "https://www.diy.com/departments/liberon-014654-button-polish-250ml-libbup250/5022640006629_BQ.prd"
+          ],
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "Sand with extra-fine abrasive paper (no grit number is given) and remove dust with a tack cloth; fill open-grained woods with a suitable grain filler",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/button-polish/",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "French polishing mop or French polishing rubber (pad), following traditional French polishing technique. Clean tools with methylated spirit. Best applied in a warm, dust-free place.",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/button-polish/",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sheenLevels": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "tintOptions": {
+          "value": "One shade: golden brown. Liberon says it warms new or pale-looking wood and covers blemishes and marks.",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/button-polish/",
+          "verified": true
+        },
+        "odor": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "liberon-garnet-polish": {
+      "brand": "Liberon",
+      "name": "Garnet Polish",
+      "productUrl": "https://liberon.co.uk/product/garnet-polish/",
+      "retrieved": "2026-12-07",
+      "note": "Sold in 250 ml. Liberon is a UK maker; specs are from its UK product page (liberon.co.uk), which gives no drying time, number of coats, coverage or sheen for this polish. It is one of Liberon's traditional French polishes, sold as a separate shade from Easy French Polish. The page calls it a French polish and doesn't state what it is made of. I found no US price, and the page links to a safety data sheet on a third-party site that was not read, so odor is not published here.",
+      "specs": {
+        "cost": {
+          "value": "No US price found. UK retailers list 250 ml at about £8.50 (Homecare Essentials) to £13.99 (Town Tools), seen in a search; I could not open the pages from here, so there is no cost per sq ft.",
+          "unit": null,
+          "source": "https://homecareessentials.co.uk/categories/woodcare-products/wood-finishes/french-polishes/product/liberon-garnet-polish-250ml",
+          "sources": [
+            "https://towntools.co.uk/products/liberon-garnet-polish-250ml"
+          ],
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "Sand with extra-fine abrasive paper (no grit number is given) and remove dust with a tack cloth; fill open-grained woods with a suitable grain filler",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/garnet-polish/",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "French polishing mop or French polishing rubber (pad), following traditional French polishing technique. Clean tools with methylated spirit. Best applied in a warm, dust-free place.",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/garnet-polish/",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sheenLevels": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "tintOptions": {
+          "value": "One shade: dark brown. Liberon says it darkens wood to an aged effect and completely obscures the grain.",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/garnet-polish/",
+          "verified": true
+        },
+        "odor": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "liberon-black-polish": {
+      "brand": "Liberon",
+      "name": "Black Polish",
+      "productUrl": "https://liberon.co.uk/product/black-polish/",
+      "retrieved": "2026-12-07",
+      "note": "Sold in 250 ml. Liberon is a UK maker; specs are from its UK product page (liberon.co.uk), which gives no drying time, number of coats, coverage or sheen for this polish. It is one of Liberon's traditional French polishes, sold as a separate shade from Easy French Polish. The page calls it a French polish and doesn't state what it is made of. I found no US price, and the page links to a safety data sheet on a third-party site that was not read, so odor is not published here.",
+      "specs": {
+        "cost": {
+          "value": "No US price found. UK retailers list 250 ml at about £12.99 (Antiques World) to £13.11 (B&Q, sold by a marketplace seller), seen in a search; I could not open the pages from here, so there is no cost per sq ft.",
+          "unit": null,
+          "source": "https://antiquesworld.co.uk/antique-furniture/liberon-black-polish/",
+          "sources": [
+            "https://www.diy.com/departments/liberon-126831-black-polish-250ml-libbp250n/3282391063834_BQ.prd"
+          ],
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "Sand with extra-fine abrasive paper (no grit number is given) and remove dust with a tack cloth; fill open-grained woods with a suitable grain filler",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/black-polish/",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "French polishing mop or French polishing rubber (pad), following traditional French polishing technique. Clean tools with methylated spirit. Best applied in a warm, dust-free place.",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/black-polish/",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sheenLevels": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "tintOptions": {
+          "value": "One shade: black, used for ebonising. Liberon says it stops the grain of the wood showing through.",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/black-polish/",
+          "verified": true
+        },
+        "odor": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "easeOfApplication": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "aesthetics": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        }
+      },
+      "reviewSummary": null
+    },
+    "liberon-special-pale-french-polish": {
+      "brand": "Liberon",
+      "name": "Special Pale French Polish",
+      "productUrl": "https://liberon.co.uk/product/special-pale-french-polish/",
+      "retrieved": "2026-12-07",
+      "note": "Sold in 250 ml, 1 L and 5 L. Liberon is a UK maker; specs are from its UK product page (liberon.co.uk), which gives no drying time, number of coats, coverage or sheen for this polish. It is one of Liberon's traditional French polishes, sold as a separate shade from Easy French Polish. The page calls it a French polish and doesn't state what it is made of. I found no US price, and the page links to a safety data sheet on a third-party site that was not read, so odor is not published here.",
+      "specs": {
+        "cost": {
+          "value": "No US price found. A UK B&Q marketplace listing shows £15.25 for 250 ml, seen in a search; I could not open the page from here, so there is no cost per sq ft.",
+          "unit": null,
+          "source": "https://www.diy.com/departments/liberon-014646-special-pale-french-polish-250ml-libfp250/5022640006483_BQ.prd",
+          "verified": false
+        },
+        "sandingGrit": {
+          "value": "Sand with extra-fine abrasive paper (no grit number is given) and remove dust with a tack cloth; fill open-grained woods with a suitable grain filler",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/special-pale-french-polish/",
+          "verified": true
+        },
+        "applicationOptions": {
+          "value": "French polishing mop or French polishing rubber (pad), following traditional French polishing technique. Clean tools with methylated spirit. Best applied in a warm, dust-free place.",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/special-pale-french-polish/",
+          "verified": true
+        },
+        "dryTimeHours": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "coverage": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "sheenLevels": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
+        },
+        "tintOptions": {
+          "value": "One shade: colorless. Liberon says it gives a warm, natural effect, brings out the grain and is ideal for preserving the color on marquetry.",
+          "unit": null,
+          "source": "https://liberon.co.uk/product/special-pale-french-polish/",
+          "verified": true
+        },
+        "odor": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false
         },
         "sandingScratches": {
           "value": null,
