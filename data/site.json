@@ -1,7 +1,7 @@
 {
   "siteName": "Grain & Finish",
   "tagline": "Honest comparisons of premium wood finishes.",
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "nav": [
     {
       "label": "Home",
@@ -282,6 +282,28 @@
       "buyLabel": "Buy Fiddes Hard Wax Oil →",
       "buyCategory": "hard-wax-oil",
       "buyBrand": "Fiddes"
+    }
+  },
+  "about": {
+    "heading": "About Grain & Finish",
+    "who": {
+      "heading": "Who made this site and why",
+      "paragraphs": [
+        "Grain & Finish was made by Gabriel Galloway and Gavin Sandner.",
+        "It's for people who finish wood themselves, from careful DIYers to working handymen, and want a second opinion before they buy. We compare premium wood finishes side by side, explain which type of finish suits which project, and say plainly when one product is better than another."
+      ]
+    },
+    "connection": {
+      "heading": "Our connection to Fiddes USA"
+    },
+    "data": {
+      "heading": "Where our information comes from",
+      "paragraphs": [
+        "Every spec, price and claim on this site comes from a public source: the manufacturer's product page or technical data sheet, a retailer listing, or an established woodworking publication. Each value links to its source.",
+        "We're still checking values against their sources. Until a value has been checked, it carries a \"Not verified yet\" label. When a manufacturer doesn't publish a figure, we say \"Not published\" instead of guessing.",
+        "Prices change often and differ between stores, so treat them as a guide and check the current price before you buy."
+      ],
+      "allSourcesLabel": "All sources used on this site ({count})"
     }
   }
 }
