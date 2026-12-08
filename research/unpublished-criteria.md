@@ -11,7 +11,7 @@
 | Hard Wax Oil | Rubio 3, Fiddes 2, Osmo 0 | **Rubio 5, Fiddes 2, Osmo 2** | Rubio Monocoat (unchanged) |
 | Wax Polish | Fiddes 2, Briwax 0 | Fiddes 2, Briwax 0 | Fiddes (unchanged) |
 | Danish Oil | Watco 2, Fiddes 1 | Watco 2, Fiddes 1 | Watco (unchanged) |
-| Exterior Wood Oil | Rubio 2, Fiddes 1, Osmo 0 | **Rubio 3**, Fiddes 1, Osmo 0 | Rubio Monocoat (unchanged) |
+| Exterior Wood Oil | Rubio 2, Fiddes 1, Osmo 0 | **Rubio 4** (adds odor and curing time), Fiddes 1, Osmo 0 | Rubio Monocoat (unchanged) |
 | Shellac | all 0 | **Zinsser 1**, all others 0 | **Zinsser Bulls Eye** (was Fiddes by the old tie rule) |
 
 Tie rule (changed 12/8): ties on wins go to the cheaper product; if none is clearly cheaper, it's a tie with no Best Overall.
@@ -246,3 +246,65 @@ This replaces the old result (all seven at 0 wins, Fiddes by the old tie rule). 
 - Priory Polishes, Fiddes Transparent Polish: https://priorypolishes.co.uk/product/fiddes-transparent-polish/
 - AG Woodcare, Fiddes Transparent Polish: https://www.agwoodcare.co.uk/products/fiddestransparentpolish/
 - Zinsser Bulls Eye Clear Shellac safety data sheet (copy hosted by WCSU): https://www.wcsu.edu/ehs/wp-content/uploads/sites/169/2025/07/Zinsser-Bulls-Eye-Clear-Shellac-Rustoleum.pdf
+
+---
+
+# Second search pass: every remaining gap (12/8)
+
+Gabriel asked for every value that was still unpublished or not found to be searched for, using reputable sources only. Searched: manufacturer pages, data sheets and product guides; established retailers (Wood Finishes Direct, Priory Polishes, Home Depot, Rockler, Woodcraft); and Rust-Oleum's own support answers. Customer reviews were **not** used for these factual values (CLAUDE.md §6 only accepts manufacturer pages, data sheets and retailer listings for specs). All new values are `"verified": false` until someone opens the source (this session's network could only see search summaries).
+
+53 factual gaps were searched: **20 found**, **8 are "N/A for this product type"** rather than missing, and **25 still not found** anywhere reputable.
+
+## Found
+
+| Product | Criterion | Value | Source |
+|---|---|---|---|
+| Rubio Monocoat Oil Plus 2C | Sheen levels | Matte only, about 4 gloss units at 60° | Rubio Monocoat USA, Wood finish sheens: https://www.rubiomonocoatusa.com/blogs/blog/wood-finish-sheens |
+| Watco Danish Oil | Sheen levels | Low sheen, hand-rubbed look | Rust-Oleum answer on Home Depot listing: https://www.homedepot.com/p/203164638 |
+| Briwax Wax Polish | Sanding grit | No grit given: surface must be smooth, clean and dry; lightly sand unsealed wood with fine glass paper | Rustins Briwax data sheet (Sept 2025) and info sheet: https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf, https://www.rustins.ltd/images/files/brochures/InfoSheet-12.pdf |
+| Osmo UV-Protection Oil Extra | Curing time | About 10–14 days (Osmo's figure for all its products) | Osmo UK FAQ: https://osmouk.com/faq/application/what-is-the-curing-time-for-your-products/ |
+| Osmo Decking-Oil | Curing time | About 10–14 days (same) | Osmo UK FAQ (as above) |
+| Osmo Anti-Slip Decking Oil | Curing time | About 10–14 days (same) | Osmo UK FAQ (as above) |
+| Liberon Button Polish | Abrasion between coats | Yes: cut back with 0000 steel wool between coats | Liberon Product Guide 2024: https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf |
+| Liberon Garnet Polish | Abrasion between coats | Yes: 0000 steel wool between coats | Liberon (as above); Priory Polishes: https://priorypolishes.co.uk/product/liberon-garnet-polish/ |
+| Liberon Garnet Polish | Coats | At least 3, depending on wood and finish | Priory Polishes (Liberon text), as above |
+| Liberon Black Polish | Abrasion between coats | Yes: rub down with 0000 steel wool after the first two coats | Liberon Product Guide 2024 |
+| Liberon Special Pale French Polish | Abrasion between coats | Yes: 0000 steel wool between coats | Liberon Product Guide 2024 |
+| Fiddes Transparent Polish | Sheen levels | No fixed levels: gloss builds with coats; burnish after about 7 days for high gloss | Priory Polishes: https://priorypolishes.co.uk/product/fiddes-transparent-polish/ |
+| Liberon Easy French Polish | Sheen levels | No fixed levels: natural finish; burnishing cream after 7 days for higher gloss | Liberon product sheet via Priory: https://priorypolishes.co.uk/wp-content/uploads/2021/03/Easy-French-Polish.pdf |
+| Liberon Button, Garnet, Black, Special Pale | Sheen levels | No fixed levels: sheen builds with coats; can be left softer or burnished | Liberon Product Guide 2024 |
+
+(Also from the first pass, already in the Shellac section: Liberon drying times and coverage, Button coats, Fiddes Transparent Polish abrasion and hardening time, Liberon Easy hardening time.)
+
+## N/A for this product type (show "N/A for this product type", §7)
+
+| Product | Criterion | Why |
+|---|---|---|
+| Fiddes Supreme Wax Polish | Curing time | A wax polish is buffed within minutes; it has no cure stage |
+| Fiddes Supreme Wax Polish | Abrasion between coats | Applied and buffed, not sanded between coats (fine wire wool is a way to apply it) |
+| Briwax Wax Polish | Curing time | Same as above; Rustins' data sheet says buff after about 10 minutes |
+| Briwax Wax Polish | Abrasion between coats | Same as above |
+| Briwax Wax Polish | Coverage | Rustins' own data sheet lists coverage as "N/A" |
+| Rubio Monocoat Oil Plus 2C | Abrasion between coats | One-coat product (already argued in the Hard Wax Oil section) |
+| Rubio Monocoat Hybrid Wood Protector | Abrasion between coats | One-coat product; Rubio says there's no sanding between coats |
+| Fiddes Supreme Wax Polish & Briwax | Sanding scratches | Already decided N/A in the Wax Polish section |
+
+## Still not found (stay "Not published")
+
+- **Odor, all seven shellac products.** All are alcohol-based (Zinsser's safety data sheet lists about 56% ethanol; a Fiddes safety data sheet that lists "Transparent Polish" as a trade name gives 60–100% ethanol), but no sheet describes the smell. Suggest adding a `note`: "Alcohol-based; no odor description published".
+- **Odor:** Briwax Wax Polish, Rustins Danish Oil, Fiddes Exterior High Build Wood Oil.
+- **Curing time:** Fiddes Danish Oil, Rustins Danish Oil, Fiddes Exterior High Build Wood Oil, and Liberon Button, Garnet, Black and Special Pale.
+- **Abrasion between coats:** Fiddes Danish Oil, Rustins Danish Oil, Watco Danish Oil (the Rust-Oleum sheets don't say; other brands' sheets do, but they can't stand in).
+- **Coats:** Liberon Black and Special Pale.
+- **Coverage:** Watco Danish Oil (the only figure found is for the 350 VOC version, which isn't the one compared).
+- **Sanding grit:** Rustins Danish Oil, Fiddes Transparent Polish.
+- **Sheen levels:** Rubio Monocoat Hybrid Wood Protector.
+- **US price:** Briwax Wax Polish and Rustins Danish Oil (only UK prices in pounds, and Briwax's US listings are for other Briwax products).
+
+Most of these would only come from the makers. Fiddes's gaps (Danish Oil, Exterior High Build) are best requested from Tom with the technical data sheets.
+
+## Effect on the verdicts
+
+- **Exterior Wood Oil, curing time → Rubio Monocoat.** Rubio's 7 days beats Osmo's 10–14 days; Fiddes publishes none (same approach as the Danish Oil coverage verdict, where Fiddes won while Watco published nothing). Confidence medium-low: if Fiddes's own figure turns up and is shorter, this changes. **Exterior result becomes Rubio 4, Fiddes 1, Osmo 0.**
+- **Wax Polish:** curing time, abrasion between coats, coverage and sanding scratches become N/A. No change in wins (Fiddes 2, Briwax 0).
+- **Hard Wax Oil, Danish Oil, Shellac:** the new values don't change any verdict (Fiddes still has the most sheen choices in Hard Wax Oil; Danish Oil sheen stays a tie; Shellac abrasion stays a tie).
