@@ -77,7 +77,7 @@
           el("th", { scope: "row", text: row.label }),
           el("td", { "data-label": cols[1] }, [hwoCell]),
           el("td", { "data-label": cols[2] }, [polyCell]),
-          table.showEdge === false ? null : el("td", { "data-label": cols[3] }, [edgeBadge(row.edge, table)])
+          table.showEdge === false ? null : el("td", { "data-label": cols[3], className: "why-table__edge" }, [edgeBadge(row.edge, table)])
         ]);
       });
       return el("table", { className: "why-table" }, [

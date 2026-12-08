@@ -694,7 +694,7 @@ small { color: var(--color-muted); font-size: var(--font-size-small); }
   border-bottom: 2px solid var(--color-heading);
 }
 .why-table tbody th { font-weight: 700; color: var(--color-heading); width: 20%; }
-.why-table td:last-child { width: 1%; white-space: nowrap; }
+.why-table td.why-table__edge { width: 1%; white-space: nowrap; }
 
 @media (max-width: 700px) {
   .why-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
