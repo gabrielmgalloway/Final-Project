@@ -279,7 +279,7 @@ Every product is rated on these 14 criteria plus Best Overall. If a criterion do
 13. Ease of application
 14. Aesthetics
 
-★ **Best Overall:** a summary verdict. **Decided 12/6 (Gabriel):** Best Overall goes to the product that **wins the most categories**. If two or more products tie on category wins: **Fiddes wins if it's one of them; otherwise the cheaper one wins** (the winner of the Cost criterion). Criteria marked "tie" or "n/a" don't count as a win for anyone.
+★ **Best Overall:** a summary verdict. **Decided 12/6 (Gabriel):** Best Overall goes to the product that **wins the most categories**. If two or more products tie on category wins: **the cheaper one wins** (the winner of the Cost criterion); **if Cost has no winner, the result is a tie** and no Best Overall is named. *(Changed 12/8 by Gabriel; before that, ties went to Fiddes.)* Criteria marked "tie" or "n/a" don't count as a win for anyone.
 
 ---
 
@@ -469,7 +469,8 @@ Stop after each step so the owner can check it in the browser before moving on.
 ### Decided
 
 - **12/7:** "Stain" is fine in visible text when it means spills marking the wood ("stain resistance", "resists stains"). The "finish, not stain" rule (§3) is about calling a product a stain.
-- **12/6:** Best Overall = most category wins; ties go to Fiddes, otherwise to the cheaper product. Full rule in §7.
+- **12/8:** Best Overall tie rule changed: ties now go to the **cheaper product**; if no product is clearly cheaper, it's a tie with no Best Overall. Fiddes no longer gets ties. Full rule in §7. **Gavin's Claude Code: re-apply this to every category's `bestOverall` in `products.json`; it changes Shellac, where all seven products tie at zero wins and Cost has no winner.**
+- **12/6:** Best Overall = most category wins (tie rule since changed, see 12/8).
 - **12/6:** Fiddes product links look the same as competitor links (same button style).
 - **12/6:** Finish type ids are the finish name in lowercase with hyphens (`hard-wax-oil`, `wax-polish`). The `id` in `data/finishes.json` and the category `id` in `data/products.json` must match exactly, because the sidebar links to `compare.html?finish=<id>`.
 - **12/6:** In `products.json`, a spec the manufacturer doesn't publish has `"value": null`; the page shows "Not published". Use `GF.specValue()` from `js/layout.js` to show any spec value with its status label and source link.
