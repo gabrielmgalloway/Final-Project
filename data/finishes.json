@@ -169,7 +169,7 @@
     {
       "id": "penetrating-oil",
       "name": "Penetrating Oil (Tung, Linseed, Danish)",
-      "compared": false,
+      "compared": true,
       "whatItIs": "Oils such as tung or linseed, sometimes mixed with varnish as Danish oil, that soak into the wood instead of forming a film.",
       "bestFor": [
         "Furniture",
@@ -269,7 +269,7 @@
     {
       "id": "exterior-oil",
       "name": "Exterior Wood Oil",
-      "compared": false,
+      "compared": true,
       "whatItIs": "A penetrating oil made for outdoor wood, usually with added UV and weather protection, that soaks in rather than forming a film.",
       "bestFor": [
         "Decks",
@@ -408,7 +408,7 @@
     {
       "id": "shellac",
       "name": "Shellac",
-      "compared": false,
+      "compared": true,
       "whatItIs": "A traditional film finish made from a natural resin dissolved in alcohol.",
       "bestFor": [
         "Fine and antique furniture",
