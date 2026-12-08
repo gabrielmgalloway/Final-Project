@@ -12,7 +12,9 @@
 | Wax Polish | Fiddes 2, Briwax 0 | Fiddes 2, Briwax 0 | Fiddes (unchanged) |
 | Danish Oil | Watco 2, Fiddes 1 | Watco 2, Fiddes 1 | Watco (unchanged) |
 | Exterior Wood Oil | Rubio 2, Fiddes 1, Osmo 0 | **Rubio 3**, Fiddes 1, Osmo 0 | Rubio Monocoat (unchanged) |
-| Shellac | all 0 | all 0 | Fiddes, by the tie rule only (unchanged) |
+| Shellac | all 0 | **Zinsser 1**, all others 0 | **Zinsser Bulls Eye** (was Fiddes by the old tie rule) |
+
+Tie rule (changed 12/8): ties on wins go to the cheaper product; if none is clearly cheaper, it's a tie with no Best Overall.
 
 For Wax Polish, Danish Oil, Exterior Wood Oil and Shellac, online evidence is much thinner than for hard wax oil: few independent tests, and almost no reviews of the Fiddes, Rustins, Liberon or Osmo exterior products. Where evidence was missing or split, the verdict stays "no winner" rather than guessing.
 
@@ -176,16 +178,47 @@ Result: **Rubio 3 (coats, tint options, odor), Fiddes 1 (drying time), Osmo 0; B
 
 # Shellac (Fiddes Transparent Polish, Zinsser Bulls Eye, five Liberon polishes)
 
-| Criterion | Decision |
-|---|---|
-| Ease of application | **No winner** among the brush-on products; the four traditional Liberon polishes are clearly hardest |
-| Aesthetics, odor, sanding scratches | **No winner** (no usable evidence) |
+**Redone 12/8** after Gabriel asked for the missing Shellac *data*, not only the subjective criteria. Most new values come from retailer listings, Liberon's product guide and product instruction sheets, so they should go in as `"verified": false` with the source shown.
 
-- **Ease of application:** Fiddes Transparent Polish, Zinsser Bulls Eye and Liberon Easy French Polish all go on with a brush or cloth. Liberon Button, Garnet, Black and Special Pale need a French polishing mop or rubber and the traditional technique, which is a skilled method (makers' own instructions). That makes those four clearly harder, but no single product is clearly easiest, so no winner.
-- The reviews found for Zinsser are of **Bulls Eye French Polish**, a different Zinsser product, so they aren't counted. Fiddes Transparent Polish has one starred review with no text. Liberon has a single forum mention (lighter in color than Zinsser's SealCoat).
-- **Odor:** all are alcohol-based, and no source compares them.
+## New values to add to `products.json`
 
-Result: unchanged, **every product at 0 wins; Fiddes Best Overall by the tie rule only.** The question of whether the quick verdict page should call this "Winner" still stands.
+| Product | Criterion | Value | Source |
+|---|---|---|---|
+| Fiddes Transparent Polish | Abrasion between coats | Yes: flatten with P320–400 grit between coats | Priory Polishes |
+| Fiddes Transparent Polish | Curing time | About 7 days before burnishing to a high gloss | Priory Polishes |
+| Fiddes Transparent Polish | Coats (note) | A UK retailer says at least 3, up to 6; Fiddes USA says 2 on hardwood (keep Fiddes USA's figure, add the note) | AG Woodcare |
+| Liberon Easy French Polish | Curing time | At least 7 days before burnishing | Liberon product sheet (via Priory Polishes) |
+| Liberon Button Polish | Drying time | About 30 minutes; recoat after 30 minutes | Wood Finishes Direct |
+| Liberon Button Polish | Coats | 3–10 coats | Wood Finishes Direct |
+| Liberon Button Polish | Coverage | Up to 8 sq m per litre (about 86 sq ft) | Wood Finishes Direct |
+| Liberon Black Polish | Drying time | About 30 minutes | Wood Finishes Direct |
+| Liberon Black Polish | Coverage | Up to 8 sq m per litre (about 86 sq ft) | Wood Finishes Direct |
+| Liberon Special Pale French Polish | Drying time | 10–20 minutes | Liberon instruction sheet (via Manualzz) |
+| Liberon Special Pale French Polish | Coverage | 500 ml covers about 2–3 sq m (about 43–65 sq ft per litre) | Liberon instruction sheet (via Manualzz) |
+| Liberon Garnet Polish | Drying time | About 1 hour to touch dry (Liberon's figure for its French polish range) | Liberon Product Guide 2024 |
+
+Note: Liberon's own guide gives about 1 hour to touch dry for the whole French polish range, while retailers give 30 minutes for Button and Black and the Special Pale sheet gives 10–20 minutes. Show each product's own figure with its source.
+
+**Still not found (stay "Not published"):** odor for every shellac product. All are alcohol-based (Zinsser's safety data sheet lists about 56% ethanol), but no sheet found describes the smell, and the Liberon safety data sheets couldn't be read from here. Sanding grit (prep) for Fiddes. Sheen levels for Fiddes and the Liberon polishes: they build gloss with more coats and burnishing rather than coming in fixed levels.
+
+## Verdicts
+
+| Criterion | Before | Decision | Confidence |
+|---|---|---|---|
+| Number of coats | No winner | **Zinsser Bulls Eye**: "1 or more light coats" for woodwork, against 2+ for Fiddes, 3–4 for Liberon Easy and 3–10 for Liberon Button | Medium |
+| Drying time | Tie (Fiddes, Zinsser) | **Tie**: Fiddes (20–30 min), Zinsser (30 min), Liberon Button and Black (30 min) and Special Pale (10–20 min) are all about 30 minutes or less, from different kinds of sources | Medium |
+| Coverage | No winner | **No winner**: Zinsser (106–159 sq ft per litre) overlaps Liberon Easy (86–129) | Medium |
+| Abrasion between coats | No winner | **Tie**: Fiddes, Zinsser and Liberon Easy all call for a light sanding or steel wool between coats | Medium |
+| Curing time | No winner | **No winner**: Zinsser's 24 hours and the 7-day figures for Fiddes and Liberon Easy measure different things (Zinsser's is its cure time; the others are the wait before burnishing) | Medium |
+| Cost | No winner | **No winner**: Fiddes is cheapest only at its sale price ($19 per litre; regular $47.70). At regular prices Zinsser (about $27–$36 per litre) is cheaper. Liberon has no usable US price | Medium |
+| Ease of application | No winner | **No winner** among the brush-on products; the four traditional Liberon polishes (mop or rubber only) are clearly hardest | Medium |
+| Odor, aesthetics, sanding scratches | No winner | **No winner** (no usable evidence) | — |
+
+## Result
+
+**Zinsser Bulls Eye 1 win (coats); every other product 0. Best Overall: Zinsser Bulls Eye Shellac**, a competitor, on a single criterion and partial data.
+
+This replaces the old result (all seven at 0 wins, Fiddes by the old tie rule). Even without the coats win, the new 12/8 tie rule would not have given it to Fiddes: with all seven tied and no Cost winner, the result would be a tie with no Best Overall.
 
 ---
 
@@ -205,3 +238,11 @@ Result: unchanged, **every product at 0 wins; Fiddes Best Overall by the tie rul
 - Ardec, Osmo exterior product cheat sheet: https://ardec.ca/media/catalog/documents/Exterior_Product_Cheat_Sheet.pdf
 - Fine Woodworking, Bulls Eye French Polish review (a different Zinsser product; not counted): https://www.finewoodworking.com/2005/02/01/bulls-eye-french-polish-review
 - Priory Polishes, Fiddes Transparent Polish: https://priorypolishes.co.uk/product/fiddes-transparent-polish/
+- Wood Finishes Direct, Liberon Button Polish: https://www.wood-finishes-direct.com/product/liberon-button-polish
+- Wood Finishes Direct, Liberon Black Polish: https://www.wood-finishes-direct.com/product/liberon-black-polish
+- Liberon, Product Guide 2024: https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf
+- Manualzz, Liberon Special Pale French Polish instructions: https://manualzz.com/doc/77194612/liberon-special-pale-french-polish-instructions
+- Priory Polishes, Liberon Easy French Polish product sheet: https://priorypolishes.co.uk/wp-content/uploads/2021/03/Easy-French-Polish.pdf
+- Priory Polishes, Fiddes Transparent Polish: https://priorypolishes.co.uk/product/fiddes-transparent-polish/
+- AG Woodcare, Fiddes Transparent Polish: https://www.agwoodcare.co.uk/products/fiddestransparentpolish/
+- Zinsser Bulls Eye Clear Shellac safety data sheet (copy hosted by WCSU): https://www.wcsu.edu/ehs/wp-content/uploads/sites/169/2025/07/Zinsser-Bulls-Eye-Clear-Shellac-Rustoleum.pdf
