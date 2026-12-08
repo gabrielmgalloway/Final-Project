@@ -1,8 +1,20 @@
-# Decisions for criteria the makers don't publish — Hard Wax Oil
+# Decisions for criteria the makers don't publish
 
 **Status:** decided by Claude Code in Gabriel's session, 2026-12-08, at Gabriel's request ("search customer reviews, comparison sites and other reviews, weigh them, and make a decision"). **Gabriel to approve.** Not yet applied: the verdicts live in `data/products.json`, which is Gavin's file. **Gavin's Claude Code: apply these to `products.json` once Gabriel approves**, keeping your own wording style, and redo `bestOverall` with the 12/6 rule.
 
-**Scope so far:** Hard Wax Oil only (Fiddes Hard Wax Oil, Osmo Polyx-Oil High Solid, Rubio Monocoat Oil Plus 2C). Wax Polish, Danish Oil, Exterior Wood Oil and Shellac come next, with the same method.
+**Scope:** all five compared finish types: Hard Wax Oil, Wax Polish, Danish Oil (`penetrating-oil`), Exterior Wood Oil and Shellac. Same method for each.
+
+## Summary of results
+
+| Finish type | Before | After these decisions | Best Overall |
+|---|---|---|---|
+| Hard Wax Oil | Rubio 3, Fiddes 2, Osmo 0 | **Rubio 5, Fiddes 2, Osmo 2** | Rubio Monocoat (unchanged) |
+| Wax Polish | Fiddes 2, Briwax 0 | Fiddes 2, Briwax 0 | Fiddes (unchanged) |
+| Danish Oil | Watco 2, Fiddes 1 | Watco 2, Fiddes 1 | Watco (unchanged) |
+| Exterior Wood Oil | Rubio 2, Fiddes 1, Osmo 0 | **Rubio 3**, Fiddes 1, Osmo 0 | Rubio Monocoat (unchanged) |
+| Shellac | all 0 | all 0 | Fiddes, by the tie rule only (unchanged) |
+
+For Wax Polish, Danish Oil, Exterior Wood Oil and Shellac, online evidence is much thinner than for hard wax oil: few independent tests, and almost no reviews of the Fiddes, Rustins, Liberon or Osmo exterior products. Where evidence was missing or split, the verdict stays "no winner" rather than guessing.
 
 ## How the evidence was weighed
 
@@ -14,6 +26,10 @@
 A criterion gets a winner only when one product is **clearly ahead** on the evidence. Otherwise it's a tie (which counts for no one under the 12/6 rule). Where a value comes from a review or retailer rather than the maker, it should be `"verified": false` with its source.
 
 **Limit:** this session's network could not open the test articles themselves, only search-engine summaries of them. Each finding below should be checked against the full article before the final (12/14).
+
+---
+
+# Hard Wax Oil
 
 ## Decisions
 
@@ -97,3 +113,94 @@ Ties (count for no one): ease of application, aesthetics. No winner: cost, sandi
 - Osmo UK, curing time FAQ: https://osmouk.com/faq/application/what-is-the-curing-time-for-your-products/
 - Craftsman Hardware, Fiddes hard wax oil listing (cure in 7 days): https://craftsmanhardware.com.au/fiddes-interior-hardwax-oil-tinted-light-oak-interior-timber-oil
 - Rockler, Osmo Polyx-Oil 3043 0.75 L: https://rockler.com/osmo-polyx-oil-clear-satin-3043-0-75l
+
+
+---
+
+# Wax Polish (Fiddes Supreme Wax Polish vs Briwax Wax Polish)
+
+| Criterion | Decision | Confidence |
+|---|---|---|
+| Ease of application | **Tie** | Medium |
+| Aesthetics | **No winner** (evidence conflicts) | — |
+| Odor | **No winner yet**; likely Fiddes, pending one check (below) | — |
+| Sanding scratches | **N/A for this product type** | High |
+| Cost | **No winner** (no US price for the compared Briwax) | — |
+
+- **Ease of application, tie:** Fine Woodworking's wax test found both hard to apply in a thin layer and both very fast-drying.
+- **Aesthetics, no winner:** search summaries of the same Fine Woodworking test disagree on whether Briwax gave the lowest or one of the highest shines. Restorate (retailer) says Fiddes gives a higher sheen; others describe Briwax's soft satin luster. Too contradictory to call; read the full article before the final.
+- **Odor, no winner yet:** Fine Woodworking called Briwax Original "the strongest smelling wax", from its toluene; Fiddes says Supreme is "virtually odour free" and toluene-free, and Restorate agrees. **But the product Gavin compared is Rustins' current "Briwax Wax Polish"**, which retailers call a "new formula" with reduced hazards, and it isn't clear whether it still contains toluene. Check Rustins' data sheet for it (https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf). If it contains toluene, **Fiddes wins odor**.
+- **Sanding scratches, N/A:** wax polish is usually applied over an existing finish or for refreshing, not as the first coat on freshly sanded wood, so sanding scratches aren't a property of the wax. Show "N/A for this product type" (§7).
+- **Cost, no winner:** the US Briwax prices found (about $30 per 16 oz at Walmart) are for Briwax Original or Toluene Free, not the compared product.
+
+Result: unchanged, **Fiddes 2, Briwax 0; Best Overall Fiddes.**
+
+---
+
+# Danish Oil (Fiddes, Rustins, Watco)
+
+| Criterion | Decision |
+|---|---|
+| Ease of application | **No winner** (no evidence on Fiddes or Rustins) |
+| Aesthetics | **No winner** (no evidence on Fiddes or Rustins) |
+| Sanding scratches | **No winner** (no evidence for any) |
+| Odor | **No winner** |
+| Curing time | **No winner**, but add Watco's value |
+
+- **Watco:** Home Depot reviewers call it easy and "foolproof"; one guide calls it the most forgiving penetrating oil. Against it: several reviews say the smell is strong and lingers (one forum user still smelled it after two weeks), and waiting too long to wipe off the second coat leaves it gummy.
+- **Fiddes and Rustins Danish Oil:** no independent reviews or tests found. Rustins is described only as fast-drying with a satin finish.
+- **Why no winners:** with nothing on two of the three products, Watco isn't shown to be *ahead*, only reviewed. Odor: Watco's lingering smell vs Fiddes's "ventilate extremely well" vs nothing for Rustins.
+- **Curing time value to add:** Watco cures fully in about 3 days (Rust-Oleum product support, via Home Depot Q&A; `verified: false`). Fiddes and Rustins still publish none, so no winner.
+
+Result: unchanged, **Watco 2, Fiddes 1; Best Overall Watco.**
+
+---
+
+# Exterior Wood Oil (Fiddes, Rubio Hybrid Wood Protector, three Osmo oils)
+
+| Criterion | Decision | Confidence |
+|---|---|---|
+| Odor | **Rubio Monocoat** | Medium |
+| Ease of application | **No winner** | — |
+| Aesthetics | **No winner** | — |
+| Sanding scratches | **No winner** | — |
+
+- **Odor, Rubio:** Rubio's data sheet gives 0 g/L VOC, and a Festool forum user describes it as "almost stink free". Osmo's three oils are "faint or mild" but 250–500 g/L VOC by their own sheets. Fiddes publishes nothing. 0 g/L is the lowest possible, so no product can beat it.
+- **Ease of application, no winner:** Fiddes Exterior High Build is "thinner… quicker and easier to apply" (Decorators Forum review, 4.6/5), but needs at least three coats with sanding between. Rubio is one application, but needs a cleaner first and an accelerator mixed in; Amazon reviewers call it easy. Osmo: manufacturer material only. Advantages point in different directions.
+- **Aesthetics, no winner:** one blog calls Rubio Hybrid "the most beautiful exterior wood finish"; one Amazon reviewer found it "extremely yellow". Nothing independent on Fiddes or Osmo's looks.
+
+Result: **Rubio 3 (coats, tint options, odor), Fiddes 1 (drying time), Osmo 0; Best Overall Rubio Monocoat (unchanged).**
+
+---
+
+# Shellac (Fiddes Transparent Polish, Zinsser Bulls Eye, five Liberon polishes)
+
+| Criterion | Decision |
+|---|---|
+| Ease of application | **No winner** among the brush-on products; the four traditional Liberon polishes are clearly hardest |
+| Aesthetics, odor, sanding scratches | **No winner** (no usable evidence) |
+
+- **Ease of application:** Fiddes Transparent Polish, Zinsser Bulls Eye and Liberon Easy French Polish all go on with a brush or cloth. Liberon Button, Garnet, Black and Special Pale need a French polishing mop or rubber and the traditional technique, which is a skilled method (makers' own instructions). That makes those four clearly harder, but no single product is clearly easiest, so no winner.
+- The reviews found for Zinsser are of **Bulls Eye French Polish**, a different Zinsser product, so they aren't counted. Fiddes Transparent Polish has one starred review with no text. Liberon has a single forum mention (lighter in color than Zinsser's SealCoat).
+- **Odor:** all are alcohol-based, and no source compares them.
+
+Result: unchanged, **every product at 0 wins; Fiddes Best Overall by the tie rule only.** The question of whether the quick verdict page should call this "Winner" still stands.
+
+---
+
+## More sources (Wax Polish, Danish Oil, Exterior Wood Oil, Shellac)
+- Fine Woodworking, Which Waxes Work Best?: https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best
+- Restorate, Wax Polishes – Which Should I Use?: https://restorate.co.uk/blogs/product-spotlight/wax-polishes-which-should-i-use
+- Rustins, Briwax Toluene Free (lower-odour version of Briwax Original): https://www.rustins.ltd/briwax/our-products/oils/briwax-toluene-free
+- OnBuy, "New Formula" Briwax Wax Polish listing: https://www.onbuy.com/gb/p/new-formula-briwax-wax-polish-medium-brown-p7-400g~p219960700/
+- Walmart, Briwax Original 16 oz listing: https://www.walmart.com/ip/Briwax-Original-Furniture-Wax-16-Oz-Clear/751557038
+- Home Depot, Watco Danish Oil customer reviews: https://www.homedepot.com/p/reviews/Watco-1-Pint-Danish-Oil-in-Natural-265503/203164644/1
+- Scroll Saw Village, Watco Danish Oil cure time: https://www.scrollsawvillage.com/forums/topic/45823-watco-danish-oil-cure-time
+- Composite Paint, Watco review: https://compositepaint.com/brands/watco/
+- Festool Owners Group, Rubio Hybrid Wood Protector: https://festoolownersgroup.com/threads/rubio-hybrid-wood-protector.68462/
+- Amazon, Rubio Monocoat Hybrid Wood Protector reviews: https://www.amazon.com/Rubio-Monocoat-Hybrid-Protector-Chocolate/dp/B0B4PGMM5R
+- Big Living Little Footprint, Rubio Hybrid Wood Protector review: https://www.biglivinglittlefootprint.com/rubio-monocoat-hybrid-wood-protector-review/
+- Decorators Forum, Fiddes High Build Wood Oil review: https://www.thedecoratorsforum.com/?p=1019784
+- Ardec, Osmo exterior product cheat sheet: https://ardec.ca/media/catalog/documents/Exterior_Product_Cheat_Sheet.pdf
+- Fine Woodworking, Bulls Eye French Polish review (a different Zinsser product; not counted): https://www.finewoodworking.com/2005/02/01/bulls-eye-french-polish-review
+- Priory Polishes, Fiddes Transparent Polish: https://priorypolishes.co.uk/product/fiddes-transparent-polish/
