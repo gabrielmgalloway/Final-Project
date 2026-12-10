@@ -13,6 +13,7 @@
     { "id": "odor", "name": "Odor", "explanation": "How strong the smell is while you work, and how it is described." },
     { "id": "sandingScratches", "name": "Sanding scratches", "explanation": "How well the finish hides or shows the sanding scratches left in the wood." },
     { "id": "easeOfApplication", "name": "Ease of application", "explanation": "How simple it is for a do-it-yourselfer to get a good result." },
-    { "id": "aesthetics", "name": "Aesthetics", "explanation": "How the finished wood looks: color, depth and sheen." }
+    { "id": "aesthetics", "name": "Aesthetics", "explanation": "How the finished wood looks: color, depth and sheen." },
+    { "id": "durability", "name": "Durability", "explanation": "Resistance to water, stains, solvents and scratches, judged from independent tests." }
   ]
 }

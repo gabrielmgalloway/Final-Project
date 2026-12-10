@@ -49,6 +49,13 @@
       document.title = GF.fill(text.titleTemplate, { finish: finish.name });
       content.appendChild(el("h1", { text: finish.name }));
 
+      if (category && best && best.tie && !product) {
+        content.appendChild(el("h2", { text: text.tieHeading }));
+        content.appendChild(el("p", { text: best.summary || best.reason }));
+        content.appendChild(GF.link("compare.html?finish=" + encodeURIComponent(finish.id), text.fullComparison, { className: "btn" }));
+        return;
+      }
+
       if (!category || !product) {
         var message = category ? text.noVerdict : text.noData;
         content.appendChild(el("p", { className: "compare-empty", text: GF.fill(message, { finish: finish.name }) }));

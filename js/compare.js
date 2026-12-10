@@ -36,14 +36,32 @@
 
     // A spec value with its status label. A spec can carry a "note" instead of
     // a value when we just haven't found the number yet (not the same as
-    // "Not published", which means the maker doesn't give it).
+    // "Not published", which means the maker doesn't give it). A spec with
+    // "na": true is shown as "N/A for this product type". A spec can also carry
+    // a "caveat" ({ text, source }): an independent finding shown under the value.
+    function sourceLinks(spec) {
+      var urls = [].concat(spec.sources || [], spec.source || []);
+      return urls.map(function (url, i) {
+        return GF.link(url, urls.length > 1 ? GF.fill(labels.sourceNumbered, { n: i + 1 }) : labels.source, { className: "spec-value__source" });
+      });
+    }
+
     function specView(spec, hideSource) {
       spec = spec || {};
-      if ((spec.value === null || spec.value === undefined || spec.value === "") && spec.note) {
-        return el("span", { className: "status-label", text: spec.note });
+      var main;
+      if (spec.na) {
+        main = el("span", { className: "spec-value" }, [el("span", { className: "status-label", text: labels.notApplicable })].concat(hideSource ? [] : sourceLinks(spec)));
+      } else if ((spec.value === null || spec.value === undefined || spec.value === "") && spec.note) {
+        main = el("span", { className: "status-label", text: spec.note });
+      } else {
+        var shown = hideSource ? Object.assign({}, spec, { source: null, sources: null }) : spec;
+        main = GF.specValue({ spec: shown, labels: labels });
       }
-      var shown = hideSource ? Object.assign({}, spec, { source: null, sources: null }) : spec;
-      return GF.specValue({ spec: shown, labels: labels });
+      if (hideSource || !spec.caveat || !spec.caveat.text) return main;
+      return el("span", { className: "spec-view" }, [
+        main,
+        el("span", { className: "spec-caveat" }, [spec.caveat.text + " ", spec.caveat.source ? GF.link(spec.caveat.source, labels.source, { className: "spec-value__source" }) : null])
+      ]);
     }
 
     function verdictBadge(winner, byId) {
@@ -81,9 +99,9 @@
       if (best) {
         parts.push(el("div", { className: "compare-best" }, [
           el("p", { className: "compare-best__label", text: text.bestOverallLabel }),
-          el("p", { className: "compare-best__name", text: displayName(best.product) }),
+          el("p", { className: "compare-best__name", text: best.product ? displayName(best.product) : text.tieName }),
           el("p", { text: best.reason }),
-          GF.link(best.product.productUrl, GF.fill(text.productLink, { brand: best.product.brand }), { className: "btn" })
+          best.product ? GF.link(best.product.productUrl, GF.fill(text.productLink, { brand: best.product.brand }), { className: "btn" }) : null
         ]));
       }
       return section("overview-heading", text.overviewHeading, parts);
@@ -150,7 +168,7 @@
         headingLevel: 2,
         title: text.bestOverallHeading,
         content: [
-          el("p", { className: "compare-best-overall__name", text: displayName(best.product) }),
+          el("p", { className: "compare-best-overall__name", text: best.product ? displayName(best.product) : text.tieName }),
           el("p", { text: best.summary || best.reason }),
           runners.length ? el("h3", { text: text.runnersUpHeading }) : null,
           runners.length ? el("ul", { className: "compare-runners" }, runners) : null
@@ -222,9 +240,12 @@
       }).filter(Boolean);
 
       var bestData = category.bestOverall;
+      // A tie (bestOverall.tie, no productId) is shown as "no single winner" with its reason.
       var best = bestData && byId[bestData.productId]
         ? { product: byId[bestData.productId], reason: bestData.reason, summary: bestData.summary, runnersUp: bestData.runnersUp }
-        : null;
+        : (bestData && bestData.tie
+          ? { product: null, reason: bestData.reason, summary: bestData.summary, runnersUp: bestData.runnersUp }
+          : null);
 
       if (category.intro) content.appendChild(el("p", { className: "compare-intro", text: category.intro }));
       content.appendChild(overview(category, best, byId));

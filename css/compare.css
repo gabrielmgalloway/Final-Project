@@ -71,6 +71,8 @@
 .criterion__values { margin: 0; }
 .criterion__values dt { margin-top: var(--space-3); font-weight: 700; color: var(--color-heading); }
 .criterion__values dd { margin: var(--space-1) 0 0; }
+.spec-view { display: block; }
+.spec-caveat { display: block; margin-top: var(--space-1); font-size: var(--font-size-small); color: var(--color-muted); }
 
 .compare-best-overall .compare-best-overall__name { font-weight: 700; margin: 0 0 var(--space-2); }
 .compare-runners { margin: var(--space-3) 0 0; padding-left: 1.2rem; }
