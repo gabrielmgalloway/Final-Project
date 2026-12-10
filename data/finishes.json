@@ -15,14 +15,14 @@
       "pros": [
         "Looks and feels like wood, not a plastic coating",
         "Worn or scratched spots can be repaired on their own, without sanding the whole surface",
-        "Goes on with a cloth or pad; no brush marks",
+        "Goes on in one or two thin coats with a brush, roller, pad or cloth, usually with no sanding between coats",
         "Some products are rated safe for food contact once fully cured"
       ],
       "cons": [
         "Less stain resistant than polyurethane",
         "Busy areas, like floor walkways, need a fresh coat every few years",
         "Cleaning works best with soaps made for oiled wood",
-        "Interior use only; not made for outdoor wood",
+        "Most are made for interior wood only; outdoor wood needs an exterior oil",
         "Must go on bare wood, not over an existing finish"
       ],
       "durability": {
@@ -34,11 +34,11 @@
         "note": "Spot-repair worn areas as needed; recoat high-traffic floors every few years."
       },
       "priceRange": {
-        "value": "About $54–$107 per can (0.39–1 liter, depending on brand)",
+        "value": "About $59–$186 per liter, depending on brand (Fiddes is lowest, Rubio Monocoat highest)",
         "sources": [
-          "https://rockler.com/osmo-polyx-oil-clear-satin-3043-0-75l",
-          "https://www.woodcraft.com/products/rubio-monocoat-oil-plus-2c",
-          "https://www.walmart.com/ip/Fiddes-Dark-Oak-Hard-Wax-Oil-1-Liter/5319598177"
+          "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+          "https://www.rockler.com/osmo-polyx-oil-clear-satin-3043-0-75l",
+          "https://www.rubiomonocoatusa.com/products/oil-plus-2c-1-3l"
         ],
         "verified": false
       },
@@ -62,7 +62,10 @@
         "https://rubiomonocoatusa.com/blogs/blog/hardwax-oil-vs-polyurethane",
         "https://www.builddirect.com/blogs/expert-advice-on-flooring/oil-vs-urethane-wood-floor-finish-which-one-is-right-for-you",
         "https://archipro.co.nz/article/oil-hardwax-oil-or-polyurethane-vidaspace",
-        "https://help.rubiomonocoatusa.com/en-US/is-oil-plus-2c-safe-to-use-on-cutting-boards-806310"
+        "https://help.rubiomonocoatusa.com/en-US/is-oil-plus-2c-safe-to-use-on-cutting-boards-806310",
+        "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
+        "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
+        "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/"
       ]
     },
     {

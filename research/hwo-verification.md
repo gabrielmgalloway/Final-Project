@@ -79,3 +79,45 @@ From `research/unpublished-criteria.md` (Hard Wax Oil section and the second sea
 
 - Fiddes Hard Wax Oil technical data sheet: cure time, sanding between coats, VOC/odor, recommended prep grit.
 - Confirm the Fiddes USA price ($59.25 per 1 L) and product page.
+
+---
+
+## Results: Gabriel's part (12/10)
+
+Checked in Gabriel's session with direct access to the sites (environment `final-project`). Each source below was opened and read in full, not just searched.
+
+### Gaps
+
+| Brand | Criterion | Result | Source |
+|---|---|---|---|
+| Fiddes | Curing time | **Lead rejected: Ask Tom.** Both Craftsman Hardware listings now return "page not found", and the Fiddes USA page gives no cure time. | https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/ |
+| Fiddes | Abrasion between coats | **None when brushed as instructed.** Australian Wood Review found rolled coats needed denibbing, but brushing "gave a very smooth result which did not require denibbing". Fiddes's own instructions say to apply the second coat "as first coat" with no sanding step. | https://www.woodreview.com.au/tools-and-equipment/fiddes-hard-wax-oil ; Fiddes USA page |
+| Osmo | Curing time | **Confirmed:** "approx. 10-14 days" for Polyx-Oils and all other Osmo products. | https://osmouk.com/faq/application/what-is-the-curing-time-for-your-products/ |
+| Osmo | Cost | **Price changed:** $57.99 per 0.75 L (Clear Satin 3043), checked 12/10. That is about $77 per liter, or about $0.30 per sq ft per coat at Osmo's ~258 sq ft per liter. Gavin: use this in `products.json`. | https://www.rockler.com/osmo-polyx-oil-clear-satin-3043-0-75l |
+| Rubio Monocoat | Sheen levels | **Confirmed:** "a beautiful matte sheen (about 4 units measured at a 60-degree angle)". | https://www.rubiomonocoatusa.com/blogs/blog/wood-finish-sheens |
+| Rubio Monocoat | Abrasion between coats | **N/A confirmed:** one-coat system (Australian Wood Review: "Absolutely does not require a second coat"). | AWR test |
+| Rubio Monocoat | Cost (Gavin's row) | Rubio's own page shows $241.99 for the 1.3 L set (colors) and $189.99 (Pure), matching `products.json`, checked 12/10. | https://www.rubiomonocoatusa.com/products/oil-plus-2c-1-3l |
+| Fiddes | Odor / VOC | Australian Wood Review calls the smell "pleasant" / "non-offensive"; Wood Finishes Direct lists it as "Very High VOC". No VOC figure from Fiddes: **Ask Tom.** | AWR; https://www.wood-finishes-direct.com/product/hard-wax-oil |
+| Fiddes | Cost (Gavin's row) | Couldn't confirm $59.25 per 1 L: the Fiddes USA page loads per-size prices by script (static page shows $3.00–$139.50). Gavin: check in a browser. | Fiddes USA page |
+| All three | Sanding scratches, ease, aesthetics | See the 12/10 check in `research/unpublished-criteria.md`. | — |
+
+### Gabriel's pages: what changed
+
+| Where | Was | Now | Why |
+|---|---|---|---|
+| `finishes.json` hard wax oil pro | "Goes on with a cloth or pad; no brush marks" | "Goes on in one or two thin coats with a brush, roller, pad or cloth, usually with no sanding between coats" | Fiddes instructs brushing, and Fine Woodworking found Fiddes left brush streaks |
+| `finishes.json` hard wax oil con | "Interior use only; not made for outdoor wood" | "Most are made for interior wood only; outdoor wood needs an exterior oil" | Osmo makes an outdoor version (Fine Woodworking) |
+| `finishes.json` price range | "About $54–$107 per can (0.39–1 liter)" | "About $59–$186 per liter, depending on brand" | Old figures used a $106.95 Walmart Fiddes listing; now uses Fiddes USA, Rockler (Osmo $57.99/0.75 L) and Rubio's own page ($189.99–$241.99/1.3 L). Stays "Not verified yet" until Gavin confirms the Fiddes $59.25. |
+| `site.json` Why page, "What it is" | "…a thin layer of protection that still lets the wood breathe" | "…a thin layer of protection" | No reputable source found for "breathe" |
+| `site.json` Why page, "Repair just the worn spot" | "cleaned and touched up with a little more oil" | "lightly sanded and re-oiled on their own" | Fiddes's own renovation instructions: "lightly sand area with 150 grit… and re-apply" |
+| `site.json` Why page, "Easy to apply" | "…wiped or buffed on… no brush marks to worry about" | "Most go on with a cloth, pad or roller in one or two thin coats, usually with no sanding between coats" | Same as the first row |
+| `site.json` Why page table, "Applying it" | "Wiped on, 1–2 thin coats, no sanding between" | "Wiped, rolled or brushed on in 1–2 thin coats, usually no sanding between" | Fiddes is brushed |
+| `site.json` Why page table, "Sheen choices" | "Mostly matte to satin" | "Mostly matte to satin; some brands offer semi-gloss" | Fiddes sells a semi-gloss |
+| `site.json` hard wax oil vs. poly box | "…with a cloth and a little more oil" | "…with a light sanding and a little more oil" | Fiddes renovation instructions |
+
+Supported as written (no change): the Home teaser; "Looks and feels like wood" (Fine Woodworking; Osmo UK); "Won't crack, peel or flake" (Fiddes USA: "will not peel or flake"); "Some products are rated safe for food contact" (Rubio: "Food Contact Compliant Certified"); "Must go on bare wood" (Fiddes USA: "free from any previous finish").
+
+**Not checked (sites not allowed in the environment):** Bob Vila, BuildDirect, ArchiPro, Workshop Companion, AG Woodcare, Canadian Woodworking, Home Depot, Woodcraft, Walmart. The claims citing them (mostly polyurethane's stain resistance and everyday care) are also supported by sources that were checked (Fine Woodworking, Flooring Around), so nothing was changed; these links can be replaced or checked by hand.
+
+### Rubio sources to open by hand
+None. With a plain request (no browser disguise), all four Rubio pages opened: the sheen blog, "What is hardwax oil", "Hardwax oil vs polyurethane", the cutting-board help page, and the Oil Plus 2C product page.

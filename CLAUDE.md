@@ -43,6 +43,7 @@
   - All four of Gabriel's pages are built. Remaining for Gabriel: approve Claude's draft text, add Tom's disclosure wording when it arrives, README (Habit 3).
   - Gavin: step 4 on his branch. Done so far: Hard Wax Oil `products.json` draft (Fiddes, Osmo, Rubio Monocoat). Next: Gavin reviews `compare.html`, `best-brands.html` and the draft verdicts, then merges Gavin's branch into `main` (step 5); find a US price and a better product link for Osmo; find US prices for Osmo, Briwax, Rustins, Zinsser and Watco (the Osmo exterior and decking, Zinsser, Watco and Liberon prices are only search snapshots). Tell Gabriel the finish id of any new product line so he can add it to `finishes.json`.
 - **12/8 (Gabriel's session):** `penetrating-oil`, `exterior-oil` and `shellac` set to `"compared": true` in `finishes.json`; "How we pick winners" footer text written in `site.json`; the Why Hard Wax Oil "Safe around the home once cured" benefit removed (it conflicted with the Fiddes safety data sheet). **Research decisions for the criteria makers don't publish are in `research/unpublished-criteria.md` (all five finish types done 12/8; Hard Wax Oil and Exterior Wood Oil gain wins for Rubio, and **Shellac's Best Overall changes to Zinsser Bulls Eye** after the Shellac data was researched and the tie rule changed). Gavin's Claude Code: apply them to `products.json` once Gabriel approves.**
+- **12/10 (Gabriel's session, on Gabriel's branch, not merged yet):** Hard Wax Oil verification, Gabriel's half. Results in `research/hwo-verification.md` ("Results: Gabriel's part") and the "12/10 check" table in `research/unpublished-criteria.md`. Four independent tests read in full; Hard Wax Oil decisions revised (still Rubio 5, Fiddes 2, Osmo 2). Unsupported hard wax oil claims on Gabriel's pages fixed (brush marks, "interior only", "breathe", spot repair wording, price range). New environment `final-project` lets sessions open the manufacturer, retailer and test sites. **Gavin: Osmo's Rockler price is now $57.99 per 0.75 L.** Still for Tom: Fiddes cure time, VOC figure, technical data sheet.
 - **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
   - Fiddes publishes little: its data sheet is a safety data sheet, so cure time, abrasion between coats and sanding scratches are `null` for Fiddes. Sanding scratches, ease of application and aesthetics are `null` for every product, because no manufacturer publishes them. Open question for the team: how to judge those three criteria, or exclude them from winner counts.
   - Open question: whether to show that the Fiddes Hard Wax Oil safety data sheet classifies it as flammable and "may cause cancer" (H350, 30–60% naphtha). It is not one of the 14 criteria.
@@ -262,7 +263,7 @@ Claude Code researches **every product line Fiddes USA sells** (starting from th
 
 ## 7. Review criteria (from the team's research)
 
-Every product is rated on these 14 criteria plus Best Overall. If a criterion doesn't apply, show "N/A for this product type"; don't hide the row.
+Every product is rated on these 15 criteria plus Best Overall. If a criterion doesn't apply, show "N/A for this product type"; don't hide the row.
 
 1. Cost (price + price per sq ft)
 2. Sanding grit level
@@ -278,6 +279,7 @@ Every product is rated on these 14 criteria plus Best Overall. If a criterion do
 12. Sanding scratches
 13. Ease of application
 14. Aesthetics
+15. Durability (resistance to water, stains, solvents and scratches, judged from independent tests) *(added 12/10 by Gabriel)*
 
 ★ **Best Overall:** a summary verdict. **Decided 12/6 (Gabriel):** Best Overall goes to the product that **wins the most categories**. If two or more products tie on category wins: **the cheaper one wins** (the winner of the Cost criterion); **if Cost has no winner, the result is a tie** and no Best Overall is named. *(Changed 12/8 by Gabriel; before that, ties went to Fiddes.)* Criteria marked "tie" or "n/a" don't count as a win for anyone.
 
@@ -306,7 +308,7 @@ Every product is rated on these 14 criteria plus Best Overall. If a criterion do
 ├── data/
 │   ├── site.json             ← site name, nav links, home text, footer text, disclosure, "how we pick winners", lastUpdated
 │   ├── finishes.json         ← every finish type (incl. poly): what it is, best for, pros/cons, durability, price range, picker tags, compared yes/no
-│   ├── criteria.json         ← the 14 criteria: id, name, short explanation
+│   ├── criteria.json         ← the 15 criteria: id, name, short explanation
 │   └── products.json         ← comparison categories, products, spec values, verdicts, links
 └── images/
     ├── placeholders/         ← placeholder-<brand>-<product>.jpg
@@ -468,6 +470,8 @@ Stop after each step so the owner can check it in the browser before moving on.
 
 ### Decided
 
+- **12/10:** **Durability added as criterion 15** (§7): resistance to water, stains, solvents and scratches, judged from independent tests, since makers don't publish comparable figures. Applies to all five comparisons. **Gavin's Claude Code: add `durability` to `criteria.json` and a `durability` verdict to every category in `products.json`, using `research/unpublished-criteria.md`.**
+- **12/10:** Hard Wax Oil aesthetics goes to Fiddes as a judgment call (§6); the verdict text says the tests disagreed.
 - **12/7:** "Stain" is fine in visible text when it means spills marking the wood ("stain resistance", "resists stains"). The "finish, not stain" rule (§3) is about calling a product a stain.
 - **12/8:** Best Overall tie rule changed: ties now go to the **cheaper product**; if no product is clearly cheaper, it's a tie with no Best Overall. Fiddes no longer gets ties. Full rule in §7. **Gavin's Claude Code: re-apply this to every category's `bestOverall` in `products.json`; it changes Shellac, where all seven products tie at zero wins and Cost has no winner.**
 - **12/6:** Best Overall = most category wins (tie rule since changed, see 12/8).

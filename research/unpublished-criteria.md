@@ -8,8 +8,8 @@
 
 | Finish type | Before | After these decisions | Best Overall |
 |---|---|---|---|
-| Hard Wax Oil | Rubio 3, Fiddes 2, Osmo 0 | **Rubio 5, Fiddes 2, Osmo 2** | Rubio Monocoat (unchanged) |
-| Wax Polish | Fiddes 2, Briwax 0 | Fiddes 2, Briwax 0 | Fiddes (unchanged) |
+| Hard Wax Oil | Rubio 3, Fiddes 2, Osmo 0 | **Rubio 5, Fiddes 3, Osmo 2** (rechecked 12/10; aesthetics to Fiddes as a judgment call) | Rubio Monocoat (unchanged) |
+| Wax Polish | Fiddes 2, Briwax 0 | **Fiddes 3**, Briwax 0 (12/10 correction: ease of application) | Fiddes (unchanged) |
 | Danish Oil | Watco 2, Fiddes 1 | Watco 2, Fiddes 1 | Watco (unchanged) |
 | Exterior Wood Oil | Rubio 2, Fiddes 1, Osmo 0 | **Rubio 4** (adds odor and curing time), Fiddes 1, Osmo 0 | Rubio Monocoat (unchanged) |
 | Shellac | all 0 | **Zinsser 1**, all others 0 | **Zinsser Bulls Eye** (was Fiddes by the old tie rule) |
@@ -46,6 +46,36 @@ A criterion gets a winner only when one product is **clearly ahead** on the evid
 | Cost | No winner (no Osmo price) | **Still no winner**: ranges overlap once Osmo is priced | Medium |
 
 Unchanged: drying time (Fiddes), coats (Rubio), coverage (Rubio), sheen levels (Fiddes), tint options (Rubio), sanding grit and application options (no winner, Gavin's call).
+
+### 12/10 check against the full articles (Gabriel's session)
+
+All four tests were read in full this time (Australian Wood Review's test and its separate Fiddes review, Fine Woodworking, Peak Oak, and both Flooring Around articles). Weighting: **Australian Wood Review and Fine Woodworking count most** (independent magazines, method published); **Peak Oak** is a flooring retailer's own test (medium); **Flooring Around** gives scores with no method details and reads like general marketing (low). Note: Fine Woodworking and Australian Wood Review tested Osmo Polyx-Oil Original (3032/3043), while `products.json` uses the US High Solid version.
+
+| Criterion | 12/8 decision | 12/10 decision | Why |
+|---|---|---|---|
+| Ease of application | Tie: Fiddes and Osmo | **Osmo** (low–medium) | Fine Woodworking named Osmo its pick, "relatively affordable and very easy to apply", and found Fiddes's brushing "easy to leave streaks… and drips", even with a pad. Australian Wood Review found Fiddes easy, but didn't rank it above Osmo. Rubio: "easy to mix" (AWR) but "not worth the trouble" (FWW). |
+| Aesthetics | Tie: Fiddes and Rubio | **Fiddes** (Gabriel's call, 12/10: a judgment call under §6, where Fiddes gets the benefit of the doubt) | Peak Oak judged Fiddes "one of the smoothest and best colour" finishes and AWR found it "nearly as good" as the most even ones. The tests were split, though, and the verdict text must say so. Each has strong independent support: Osmo tied for top sheen, clarity and depth (FWW); Fiddes "one of the smoothest and best colour" (Peak Oak) and "nearly as good" as the most even finishes (AWR); Rubio "exceptional" when buffed (AWR). Against: Fiddes looks like a thin film finish (FWW); Osmo "streaky" (Peak Oak); Rubio too yellow on light woods (FWW). |
+| Sanding scratches | Osmo | **Osmo, holds** (low) | AWR: Fiddes "sanding scratches prominent" at its recommended 150 grit, "no more than other products sanded to 150", including Rubio (120–150). Osmo calls for 240, the finest, which AWR recommends for all. The difference comes from each maker's instructions. |
+| Odor | Rubio | **Rubio, holds** | AWR: Rubio "very low odour", 0% solvents; Fiddes "pleasant", Osmo "fine", both 30–60% solvents. Caveat: AWR says Rubio's part B contains isocyanates and needs protective equipment (a safety point, not odor). |
+| Curing time | Rubio | **Rubio, holds** | Rubio 5 days; Osmo 10–14 days (confirmed on Osmo UK). The Fiddes "7 days" lead is gone (retailer pages now 404), so Fiddes is "Not published" (ask Tom). |
+| Abrasion between coats | Osmo | **Tie (no winner)** | Fiddes brushed as instructed needs no denibbing (AWR's Fiddes review); Osmo needs none either. FWW: hard wax oils generally need "no sanding between coats". |
+| Cost | No winner | **No winner, holds** | Osmo now $57.99 per 0.75 L (about $0.60 per sq ft for two coats); Fiddes $0.46–$0.55; Rubio $0.37–$0.62 (Pure $0.29–$0.49). Ranges overlap. |
+
+**Result after the 12/10 check: Rubio 5 (coats, coverage, tint options, odor, curing time), Fiddes 3 (drying time, sheen levels, aesthetics), Osmo 2 (ease of application, sanding scratches). Best Overall: Rubio Monocoat.** Aesthetics goes to Fiddes as a judgment call (Gabriel, 12/10); abrasion is a tie; Osmo gains ease of application.
+
+**Suggested verdict text for aesthetics (for Gavin):** "Looks come down to taste, and the tests disagreed: Peak Oak rated Fiddes one of the smoothest and best-colored finishes, Fine Woodworking put Osmo at the top for sheen and clarity, and Australian Wood Review found Rubio exceptional when buffed. We give it to Fiddes for its smooth, even, light-colored finish, which two of the tests praised."
+
+Not counted toward any criterion, but worth knowing for the comparison page: in durability tests, **Fiddes did very well**: one of the two standouts for water and stain resistance in Fine Woodworking, close behind Rubio in AWR's scratch test, unaffected by acetone, and free of marks in Peak Oak's stain tests. Osmo was ruined by acetone and least scratch-resistant in AWR.
+
+**Sources read in full:**
+- Australian Wood Review, Tried & Tested: 8 Hardwax Oils (May 2025): https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils
+- Australian Wood Review, Fiddes Hard Wax Oil review (June 2024): https://www.woodreview.com.au/tools-and-equipment/fiddes-hard-wax-oil
+- Fine Woodworking, Testing Hard-Wax Oil Finishes (June 2024): https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes
+- Peak Oak, Best Oak Floor Finishes: The Definitive Test: https://www.peakoak.co.uk/guides/best-oak-floor-finishes-the-definitive-test/
+- Flooring Around, Which Finish Is The Best? (May 2025): https://www.flooringaround.co.uk/article/which-finish-is-the-best-we-test-the-leading-four-hardwax-oil-finishes
+- Flooring Around, Hard Wax vs Poly Shootout (June 2025): https://www.flooringaround.co.uk/article/hard-wax-vs-poly-shootout-rubio-monocoat-osmo-finishing-test
+
+The 12/8 reasoning below is kept for the record; where it differs from this table, **this table wins**.
 
 ### Ease of application: tie, Fiddes and Osmo
 - **Fiddes:** Australian Wood Review's reviewer found it "applies easily" and dries exceptionally quickly; UK Workshop users call both Fiddes and Osmo easy to apply. Against it: Fine Woodworking found that brushing (as Fiddes instructs) makes it easy to leave streaks and drips at edges, and Peak Oak found it "thick" yet "quite runny".
@@ -120,6 +150,25 @@ Ties (count for no one): ease of application, aesthetics. No winner: cost, sandi
 ---
 
 # Wax Polish (Fiddes Supreme Wax Polish vs Briwax Wax Polish)
+
+> **CORRECTION 12/10 (Gabriel's session):** the 12/8 Wax Polish findings below came from search summaries that **mixed up products**. Fine Woodworking's wax test, read in full on 12/10 (https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best), actually says:
+> - **Fiddes Supreme Wax Polish:** "a fairly strong mineral spirits smell"; "soft and slippery… dries fast"; "easy to buff out as long as the coating was thin"; "a slightly above-average sheen".
+> - **Briwax Original:** "the strongest smelling wax, probably from its toluene solvent"; "hard to apply evenly, which meant that buffing out took more effort"; "one of the highest shines".
+> - "Difficult to apply in a thin layer" was said of **Mylands**, and "the lowest shine" of a different wax, not of Fiddes or Briwax.
+> - Overall: "There wasn't a substantial difference in the final appearance of the test boards." The test did not measure durability.
+>
+> **Revised Wax Polish decisions (12/10):**
+> | Criterion | 12/8 | 12/10 | Why |
+> |---|---|---|---|
+> | Ease of application | Tie | **Fiddes** (low) | Fiddes was easy to buff when applied thinly; Briwax Original was hard to apply evenly and took more effort to buff. Caveat: the test used Briwax Original, the predecessor of the compared Briwax Wax Polish. |
+> | Aesthetics | No winner | **Tie** | "No substantial difference in the final appearance." |
+> | Odor | No winner yet | **No winner yet** (unchanged) | Briwax Original was the strongest smelling, but Fiddes also had "a fairly strong mineral spirits smell", which contradicts Fiddes's "virtually odour free" claim. The current Briwax Wax Polish is a "new formula" with reduced hazards, so the Original's toluene smell may not apply. Still pending Rustins' data sheet. **Gavin: add a note to Fiddes Supreme's odor value that Fine Woodworking found a fairly strong mineral spirits smell.** |
+> | Durability | — | **No winner** | No comparative test. |
+>
+> Wax Polish result: **Fiddes 3 (drying time, coats, ease of application), Briwax 0. Best Overall: Fiddes.**
+
+*12/8 notes (superseded where they differ):*
+
 
 | Criterion | Decision | Confidence |
 |---|---|---|
@@ -308,3 +357,22 @@ Most of these would only come from the makers. Fiddes's gaps (Danish Oil, Exteri
 - **Exterior Wood Oil, curing time → Rubio Monocoat.** Rubio's 7 days beats Osmo's 10–14 days; Fiddes publishes none (same approach as the Danish Oil coverage verdict, where Fiddes won while Watco published nothing). Confidence medium-low: if Fiddes's own figure turns up and is shorter, this changes. **Exterior result becomes Rubio 4, Fiddes 1, Osmo 0.**
 - **Wax Polish:** curing time, abrasion between coats, coverage and sanding scratches become N/A. No change in wins (Fiddes 2, Briwax 0).
 - **Hard Wax Oil, Danish Oil, Shellac:** the new values don't change any verdict (Fiddes still has the most sheen choices in Hard Wax Oil; Danish Oil sheen stays a tie; Shellac abrasion stays a tie).
+
+
+---
+
+# Durability: new criterion 15 (added 12/10)
+
+Durability = resistance to water, stains, solvents and scratches. Makers don't publish comparable figures, so it's judged from independent tests only. A product wins only if the tests clearly put it ahead.
+
+| Finish type | Decision | Evidence |
+|---|---|---|
+| **Hard Wax Oil** | **Tie: Fiddes and Rubio Monocoat** (Osmo behind) | **Fine Woodworking:** Fiddes was one of the two standouts for water and stain resistance; Osmo "showed some issues" after 90 minutes. **Australian Wood Review:** water: only Rubio "completely unaffected", with Fiddes among the best overall; acetone: Fiddes and Rubio unaffected, "acetone ruined all… Osmo samples"; scratches: Rubio best, "Fiddes was close behind", Osmo least. **Peak Oak:** Fiddes and Rubio free of marks, Osmo slight orange marks. **Flooring Around** (low weight): Rubio "very high", Osmo "high", Fiddes "medium-high". The two strongest tests split between Fiddes and Rubio, so it's a tie. |
+| **Wax Polish** | **No winner** | Fine Woodworking's wax test didn't test durability; no other comparative test found. |
+| **Danish Oil** | **No winner** | No head-to-head test. The only test found is a 2006 Fine Woodworking review of Watco alone (water resistance rated poor) on an older formula. |
+| **Exterior Wood Oil** | **No winner** | No independent outdoor weathering test of these specific products. (Australian Wood Review's results are for interior Osmo Polyx-Oil, a different product.) |
+| **Shellac** | **No winner** | No head-to-head test; general guidance only (shellac has poor water, heat and alcohol resistance). |
+
+**Effect: none of the five Best Overall results change.** Durability adds a tie in Hard Wax Oil and "no winner" elsewhere.
+
+Sources: Fine Woodworking hard-wax oil test and wax test (above); Australian Wood Review test (above); Peak Oak (above); Flooring Around (above); Fine Woodworking, Watco Natural Danish Oil review (2006): https://www.finewoodworking.com/2006/08/01/watco-natural-danish-oil-review
