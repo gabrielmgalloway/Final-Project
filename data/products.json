@@ -26,11 +26,11 @@
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "We can't call the cheapest option yet, because Osmo's US price isn't sourced. Fiddes costs about $0.23–$0.28 per sq ft per coat, so about $0.46–$0.55 for its two coats. Rubio's single coat works out to about $0.37–$0.62 per sq ft ($0.29–$0.49 for the uncolored Pure), so the two ranges overlap. All prices are snapshots from the makers' own shops."
+          "explanation": "We don't pick a winner on cost. Prices were checked on 2026-12-10 (Rubio's could not be re-checked). Fiddes is $59.25 a litre, about $0.23–$0.28 per sq ft per coat, so about $0.46–$0.55 for its two coats. Osmo is $56.99–$57.99 per 0.75 L (and $169.99 per 2.5 L at Woodcraft), about $0.26–$0.30 per coat, so about $0.53–$0.60 for two. Rubio's single coat works out to about $0.37–$0.62 per sq ft ($0.29–$0.49 for the uncolored Pure). The ranges overlap, so no one is clearly cheapest. Rubio's price is not verified yet."
         },
         "sandingGrit": {
           "winner": null,
-          "explanation": "This is a prep detail, not a quality score. Fiddes asks for 150 grit, Rubio for 120 (100–150 is fine), and Osmo for 100–150 on floors or 180–240 on furniture. We don't pick a winner."
+          "explanation": "This is a prep detail, not a quality score. Fiddes asks for 150 grit, Rubio for 120 on furniture (100–150 is fine) or 100–120 on floors, and Osmo for 100–150 on floors or 180–240 on furniture. We don't pick a winner."
         },
         "applicationOptions": {
           "winner": null,
@@ -350,9 +350,19 @@
         "Trim, doors and cabinets"
       ],
       "bestOverall": {
-        "productId": "fiddes-transparent-polish",
-        "reason": "No product wins any criterion we could compare, so all seven tie at zero wins. Under the site's tie rule, a tie that includes Fiddes goes to Fiddes.",
-        "summary": "No product wins a criterion we could compare, so this is a tie across all seven products, and the site's tie rule gives Best Overall to Fiddes. That is a tie-break, not a lead: Fiddes and Bulls Eye tie on drying time, Liberon Easy French Polish is slower than both, and 13 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared. Liberon's four traditional polishes (Button, Garnet, Black, Special Pale) are shade variants that publish almost no specs, so they can't win on this data. Fiddes Transparent Polish is a traditional French polish for brush or pad work, while Bulls Eye is a ready-to-use shellac.",
+        "productId": null,
+        "tie": true,
+        "tiedProductIds": [
+          "fiddes-transparent-polish",
+          "zinsser-bulls-eye-shellac",
+          "liberon-easy-french-polish",
+          "liberon-button-polish",
+          "liberon-garnet-polish",
+          "liberon-black-polish",
+          "liberon-special-pale-french-polish"
+        ],
+        "reason": "No product wins any criterion we could compare, so all 7 tie at zero wins. Under the site's tie rule a tie goes to the cheaper product, and Cost has no winner here, so we don't name a Best Overall.",
+        "summary": "No product wins a criterion we could compare, so all 7 products tie at zero wins. The site's tie rule gives a tie to the cheaper product, but Cost has no winner here (the prices are unverified and Liberon has no usable US price), so we name no Best Overall. Fiddes and Bulls Eye tie on drying time, Liberon Easy French Polish is slower than both, and 13 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared. Fiddes Transparent Polish is a traditional French polish for brush or pad work, Bulls Eye is a ready-to-use shellac, and Liberon's four traditional polishes (Button, Garnet, Black, Special Pale) are shade variants that publish almost no specs.",
         "runnersUp": []
       },
       "showHwoBox": false,
@@ -430,13 +440,13 @@
       "brand": "Fiddes",
       "name": "Hard Wax Oil",
       "productUrl": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
-      "retrieved": "2026-12-07",
+      "retrieved": "2026-12-10",
       "specs": {
         "cost": {
-          "value": "$59.25 per 1 L can (Clear Satin, Matt or Semi-Gloss); about $0.23–$0.28 per sq ft per coat",
+          "value": "$59.25 per 1 L can (Clear Satin, Matt or Semi-Gloss), price checked 2026-12-10; about $0.23–$0.28 per sq ft per coat",
           "unit": null,
           "source": "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
-          "verified": false
+          "verified": true
         },
         "sandingGrit": {
           "value": "150 grit",
@@ -523,7 +533,7 @@
       "brand": "Rubio Monocoat",
       "name": "Oil Plus 2C",
       "productUrl": "https://www.rubiomonocoatusa.com/products/oil-plus-2c-1-3l",
-      "retrieved": "2026-12-07",
+      "retrieved": "2026-12-10",
       "specs": {
         "cost": {
           "value": "$241.99 for the 1.3 L set (standard colors; Pure is $189.99); about $0.37–$0.62 per sq ft (Pure: $0.29–$0.49)",
@@ -532,7 +542,7 @@
           "verified": false
         },
         "sandingGrit": {
-          "value": "120 grit recommended (100–150 acceptable); sanding finer hurts oil penetration",
+          "value": "120 grit recommended for furniture, stairs and countertops (100–150 acceptable); 100–120 grit for floors. Sanding finer than recommended hurts oil penetration.",
           "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Oil_Plus_2C_TDS_English.pdf",
           "verified": true
@@ -615,16 +625,18 @@
     "osmo-polyx-oil": {
       "brand": "Osmo",
       "name": "Polyx-Oil High Solid",
-      "productUrl": "https://int.osmo.com/finishes/interior-finishes/flooring/polyxr-oil-original",
-      "retrieved": "2026-12-07",
-      "note": "Specs are from Osmo's US product information sheet for Polyx-Oil High Solid 3031 (clear matte) and 3043 (clear satin), Version 07/18. That PDF is hosted on a Shopify CDN, and Osmo's own US site (osmousa.com) now redirects to osmo.de, so recheck every value against a current Osmo document before the final. productUrl is Osmo's official page for Polyx-Oil Original (the European version), the closest official product page we could reach; it is NOT the US High Solid product. cost is null only because no US price source was reachable.",
+      "productUrl": "https://toolsforworkingwood.com/store/item/OS-PX3043.XX",
+      "retrieved": "2026-12-10",
+      "note": "Specs are from Osmo's US product information sheet for Polyx-Oil High Solid 3031 (clear matte) and 3043 (clear satin), Version 07/18. Woodcraft's current listing links the same file, so no newer Osmo sheet was found. The PDF is hosted on a Shopify CDN. Osmo's own US site (osmousa.com) now redirects to osmo.de, and neither it nor Osmo's international site (int.osmo.com) has a page for 3031/3043 (their Polyx-Oil pages cover other article numbers), so there is no official Osmo US product page. productUrl is a US retailer's listing for 3043 (Tools for Working Wood); the price comes from it and from Woodcraft, both opened on 2026-12-10. Two differences from the sheet are worth a look before the final: Woodcraft's listing describes a \"new advanced North American formulation\" and gives VOC under 270 g/L, while the 2018 sheet and its safety data sheet say under 450 g/L; and the sheet's header icon says 1 COAT while its directions (and Woodcraft's listing) say 2 coats.",
       "specs": {
         "cost": {
-          "value": null,
+          "value": "$56.99 per 0.75 L (Clear Satin 3043) at Tools for Working Wood and $57.99 at Woodcraft; Woodcraft also lists the 2.5 L at $169.99. Prices checked 2026-12-10. About $0.26–$0.30 per sq ft per coat, or about $0.53–$0.60 for two coats, at Osmo's 258 sq ft per litre.",
           "unit": null,
-          "source": null,
-          "verified": false,
-          "note": "US price not sourced yet"
+          "source": "https://toolsforworkingwood.com/store/item/OS-PX3043.XX",
+          "verified": true,
+          "sources": [
+            "https://www.woodcraft.com/products/satin-clear-polyx-oil-3043-solvent-based-75-l-osmo"
+          ]
         },
         "sandingGrit": {
           "value": "Floors: 100–150 grit final sanding. Furniture: 180–240 grit.",
@@ -654,7 +666,11 @@
           "value": "2 coats (apply a second coat the same way)",
           "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
-          "verified": true
+          "verified": true,
+          "sources": [
+            "https://www.woodcraft.com/products/satin-clear-polyx-oil-3043-solvent-based-75-l-osmo"
+          ],
+          "note": "The sheet's header icon says 1 COAT, but its directions say to apply a second coat, and Woodcraft's listing says Coats: 2."
         },
         "abrasionBetweenCoats": {
           "value": "None needed: no primer or sanding between coats",
@@ -684,7 +700,8 @@
           "value": "Faint or mild; odourless after drying. VOC under 450 g/L.",
           "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0091/2169/3747/files/Polyx_3031_and_3043.pdf",
-          "verified": true
+          "verified": true,
+          "note": "VOC under 450 g/L is from Osmo's 2018 sheet and safety data sheet. Woodcraft's current listing says under 270 g/L for what it calls a new North American formulation."
         },
         "sandingScratches": {
           "value": null,

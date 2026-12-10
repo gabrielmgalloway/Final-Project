@@ -81,9 +81,9 @@
       if (best) {
         parts.push(el("div", { className: "compare-best" }, [
           el("p", { className: "compare-best__label", text: text.bestOverallLabel }),
-          el("p", { className: "compare-best__name", text: displayName(best.product) }),
+          el("p", { className: "compare-best__name", text: best.product ? displayName(best.product) : text.tieName }),
           el("p", { text: best.reason }),
-          GF.link(best.product.productUrl, GF.fill(text.productLink, { brand: best.product.brand }), { className: "btn" })
+          best.product ? GF.link(best.product.productUrl, GF.fill(text.productLink, { brand: best.product.brand }), { className: "btn" }) : null
         ]));
       }
       return section("overview-heading", text.overviewHeading, parts);
@@ -150,7 +150,7 @@
         headingLevel: 2,
         title: text.bestOverallHeading,
         content: [
-          el("p", { className: "compare-best-overall__name", text: displayName(best.product) }),
+          el("p", { className: "compare-best-overall__name", text: best.product ? displayName(best.product) : text.tieName }),
           el("p", { text: best.summary || best.reason }),
           runners.length ? el("h3", { text: text.runnersUpHeading }) : null,
           runners.length ? el("ul", { className: "compare-runners" }, runners) : null
@@ -222,9 +222,12 @@
       }).filter(Boolean);
 
       var bestData = category.bestOverall;
+      // A tie (bestOverall.tie, no productId) is shown as "no single winner" with its reason.
       var best = bestData && byId[bestData.productId]
         ? { product: byId[bestData.productId], reason: bestData.reason, summary: bestData.summary, runnersUp: bestData.runnersUp }
-        : null;
+        : (bestData && bestData.tie
+          ? { product: null, reason: bestData.reason, summary: bestData.summary, runnersUp: bestData.runnersUp }
+          : null);
 
       if (category.intro) content.appendChild(el("p", { className: "compare-intro", text: category.intro }));
       content.appendChild(overview(category, best, byId));
