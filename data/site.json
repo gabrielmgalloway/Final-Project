@@ -1,7 +1,7 @@
 {
   "siteName": "Grain & Finish",
   "tagline": "Honest comparisons of premium wood finishes.",
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-10",
   "nav": [
     {
       "label": "Home",
@@ -38,7 +38,7 @@
   },
   "hwoBox": {
     "title": "Why hard wax oil over polyurethane?",
-    "body": "Polyurethane forms a plastic-like film on top of the wood. Hard wax oil soaks in and hardens inside the wood, so the surface still looks and feels like wood. The bigger difference shows up years later: when polyurethane wears through or gets scratched, the usual fix is sanding the whole surface back to bare wood and starting over. Hard wax oil can be repaired in just the worn spot, with a cloth and a little more oil, so a well-used table or floor keeps looking good without a full refinish.",
+    "body": "Polyurethane forms a plastic-like film on top of the wood. Hard wax oil soaks in and hardens inside the wood, so the surface still looks and feels like wood. The bigger difference shows up years later: when polyurethane wears through or gets scratched, the usual fix is sanding the whole surface back to bare wood and starting over. Hard wax oil can be repaired in just the worn spot, with a light sanding and a little more oil, so a well-used table or floor keeps looking good without a full refinish.",
     "learnMoreLabel": "Learn more",
     "learnMoreHref": "why-hard-wax-oil.html"
   },
@@ -136,7 +136,7 @@
     "whatItIs": {
       "heading": "What hard wax oil is and how it works",
       "paragraphs": [
-        "Hard wax oil is a blend of natural oils and waxes. The oil soaks into the wood and hardens inside it as it cures. The wax stays near the surface, adding a thin layer of protection that still lets the wood breathe.",
+        "Hard wax oil is a blend of natural oils and waxes. The oil soaks into the wood and hardens inside it as it cures. The wax stays near the surface, adding a thin layer of protection.",
         "Because it works inside the wood instead of sitting on top of it, there's no plastic shell to crack or peel as the wood expands and shrinks with the seasons. The surface keeps the look and feel of real wood."
       ],
       "sources": [
@@ -155,7 +155,7 @@
         },
         {
           "title": "Repair just the worn spot",
-          "text": "Scratches and worn areas can be cleaned and touched up with a little more oil, and they blend into the rest of the surface. With polyurethane, the usual fix is sanding the whole surface back to bare wood and recoating."
+          "text": "Scratches and worn areas can be lightly sanded and re-oiled on their own, and they blend into the rest of the surface. With polyurethane, the usual fix is sanding the whole surface back to bare wood and recoating."
         },
         {
           "title": "Won't crack, peel or flake",
@@ -163,7 +163,7 @@
         },
         {
           "title": "Easy to apply",
-          "text": "It's wiped or buffed on with a cloth or pad, usually in one or two thin coats, with no sanding between coats and no brush marks to worry about."
+          "text": "Most go on with a cloth, pad or roller in one or two thin coats, usually with no sanding between coats."
         }
       ],
       "sources": [
@@ -172,7 +172,10 @@
         "https://www.bobvila.com/articles/best-hardwood-floor-finish/",
         "https://www.agwoodcare.co.uk/blog/hardwax-oils-why-use-them",
         "https://finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
-        "https://www.canadianwoodworking.com/tipstechniques/hardwax-oil"
+        "https://www.canadianwoodworking.com/tipstechniques/hardwax-oil",
+        "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
+        "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
+        "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils"
       ]
     },
     "whenPoly": {
@@ -224,7 +227,7 @@
         },
         {
           "label": "Applying it",
-          "hwo": "Wiped on, 1–2 thin coats, no sanding between",
+          "hwo": "Wiped, rolled or brushed on in 1–2 thin coats, usually no sanding between",
           "poly": "Brushed on in several coats, sanding between coats; brush marks and dust can show",
           "edge": "hwo"
         },
@@ -236,7 +239,7 @@
         },
         {
           "label": "Sheen choices",
-          "hwo": "Mostly matte to satin",
+          "hwo": "Mostly matte to satin; some brands offer semi-gloss",
           "poly": "Matte to high gloss",
           "edge": "poly"
         },
@@ -265,7 +268,8 @@
         "https://www.builddirect.com/blogs/expert-advice-on-flooring/oil-vs-urethane-wood-floor-finish-which-one-is-right-for-you",
         "https://finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
         "https://www.homedepot.com/c/ah/how-to-apply-polyurethane/9ba683603be9fa5395fab901d96f5888",
-        "https://finewoodworking.com/2004/11/01/selecting-a-finish"
+        "https://finewoodworking.com/2004/11/01/selecting-a-finish",
+        "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes"
       ],
       "showEdge": false
     },
