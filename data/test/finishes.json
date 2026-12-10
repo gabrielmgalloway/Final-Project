@@ -1,9 +1,0 @@
-{
-  "_note": "FAKE TEST DATA for test.html only. Not real finish types.",
-  "finishes": [
-    { "id": "sample-a", "name": "Sample Finish A", "compared": true },
-    { "id": "sample-b", "name": "Sample Finish B", "compared": true },
-    { "id": "sample-c", "name": "Sample Finish With a Much Longer Name", "compared": true },
-    { "id": "sample-d", "name": "Sample Finish D (not compared, should not appear)", "compared": false }
-  ]
-}

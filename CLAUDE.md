@@ -30,7 +30,7 @@
   - Step 3 (shared design pieces): `css/styles.css` (all §5 values as CSS variables), `js/data.js` (`GF.load`, helpers), `js/layout.js` (top bar, sidebar, mobile ☰ menu + "Finish types" dropdown, footer, and the components `GF.accordion`, `GF.winnerBadge`, `GF.placeholderCard`, `GF.hwoBox`). Page scripts start with `GF.ready.then(({site, finishes}) => ...)`. All visible text, including button/badge labels, comes from `site.json` (`labels`, `hwoBox`, `nav`, etc.).
   - Prep for Gavin (12/6): `site.json` filled with the wording the spec gives (nav, footer, box title, labels); disclosure, "How we pick winners" text and the hard wax oil box text are still empty and stay hidden until written. `finishes.json` has `hard-wax-oil` and `wax-polish` (ids and names only). New shared component `GF.specValue` shows "Not verified yet" / "Not published" labels and source links.
   - Step 4, Home page (merged to `main` 12/6): `index.html` + `js/home.js`, all text in `site.json` "home". Passed its "Done when" checks and the Habit 1 test. The two teaser sentences and the "Finishes we compare" heading are Claude drafts awaiting Gabriel's approval.
-  - Test page: `test.html` + `js/test.js` + `data/test/`. See "Shared pieces and the test page" in §11. Kept on purpose.
+  - Test page: `test.html` + `js/test.js` + `data/test/` **deleted 12/10** (Gabriel), after both people's pages were built and a full-site test passed.
 - **Interim choices (change if the team decides otherwise):** heading sizes and spacing are a temporary scale in `styles.css`; the sidebar shows at 1024px and wider, so 768px tablets get the mobile layout; placeholder cards are HTML/CSS, so no placeholder .jpg files are needed.
 - **Next:**
   - **Research split (Gabriel, 12/6):** Gabriel is doing the finish-type research for the Which Finish page (step 2, second half), including polyurethane. **Gavin's Claude Code: skip that part**; research only the Fiddes USA product lines and their competitors.
@@ -55,6 +55,7 @@
   - **Wax Polish verification**, same split as Hard Wax Oil: Gavin verifies sourced values in `products.json`; Gabriel fills gaps (Briwax odor/toluene, Briwax US price, sanding grit) and checks the N/A calls.
   - **Email Tom** (draft ready): Fiddes Hard Wax Oil technical data sheet; cure time matters most (if under Rubio's 5 days, Hard Wax Oil becomes a 4–4 tie). Also Danish Oil and Exterior High Build cure times and the exterior oil's VOC.
   - Every "Not verified yet" value (Wax Polish, Danish Oil, Exterior Wood Oil, Shellac, plus review-based Hard Wax Oil values) needs checking by the final (12/14). Osmo's US sheet is from 2018.
+- **12/10 (Gabriel's session): full-site test passed** (all pages at 375/768/1280, every internal link, menus, picker, dropdowns, keyboard controls, crash tests with bad links and missing or broken data files): no problems found. Not covered: the live github.io address (tested the same files locally), a real phone, and whether every external link still resolves. Note for the polish pass: on phones the comparison table scrolls sideways and only the Fiddes column shows at first.
 - **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
   - Fiddes publishes little: its data sheet is a safety data sheet, so cure time, abrasion between coats and sanding scratches are `null` for Fiddes. Sanding scratches, ease of application and aesthetics are `null` for every product, because no manufacturer publishes them. Open question for the team: how to judge those three criteria, or exclude them from winner counts.
   - Open question: whether to show that the Fiddes Hard Wax Oil safety data sheet classifies it as flammable and "may cause cancer" (H350, 30–60% naphtha). It is not one of the 14 criteria.
@@ -409,10 +410,8 @@ A `winner` can be a product id, `"tie"`, or `"n/a"`.
 - Shared files are changed only on Gabriel's branch. Gavin's branch pulls them in from `main`.
 - Pull the latest `main` before starting. Merge into `main` only after the page has been checked.
 
-### Shared pieces and the test page (read this, Gavin's Claude Code)
-- **`test.html` is a reference page, not part of the site.** It shows every shared piece (top bar, sidebar, mobile menus, footer, button, winner badges, accordion, spec value status labels, placeholder card, hard wax oil box) so you can see how they look and copy how they're called. Open it at `http://localhost:8000/test.html`. Its code is in `js/test.js`.
-- **All of its text and products are fake.** It reads from `data/test/`, never from the real data files. Never copy values from `data/test/` into `products.json` or any real data file, and never link to `test.html` from a real page.
-- It stays on `main` (Gabriel's decision, 12/6) until both people's pages are done; then Gabriel deletes `test.html`, `js/test.js` and `data/test/`. It's hidden from search engines (`noindex`).
+### Shared pieces (read this, Gavin's Claude Code)
+- The reference test page (`test.html`, `js/test.js`, `data/test/`) was **deleted 12/10**. To see the shared pieces in use, look at the real pages.
 - The shared pieces live in `js/layout.js` (`GF.accordion`, `GF.winnerBadge`, `GF.specValue`, `GF.placeholderCard`, `GF.hwoBox`) and `js/data.js` (`GF.load`, `GF.el`, `GF.link`). Each is documented at the top of its file. Page scripts start with `GF.ready.then(({site, finishes}) => ...)` and load their own files with `GF.load("products")`.
 - Labels such as "Tie", "Winner: {name}" and "Not verified yet" come from `data/site.json` `labels`. If a page needs a new shared label or component, that's a Gabriel file: stop and ask, don't add it on Gavin's branch.
 

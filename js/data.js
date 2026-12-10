@@ -10,7 +10,7 @@
    GF.formatDate("2026-12-06") -> "December 6, 2026"
 
    The data folder is "data/" unless the <body> says otherwise, e.g.
-   <body data-data-dir="data/test/"> (used only by test.html).
+   <body data-data-dir="data/other/"> (handy for testing with sample data).
    ========================================================================== */
 (function () {
   "use strict";
