@@ -263,7 +263,7 @@ Claude Code researches **every product line Fiddes USA sells** (starting from th
 
 ## 7. Review criteria (from the team's research)
 
-Every product is rated on these 14 criteria plus Best Overall. If a criterion doesn't apply, show "N/A for this product type"; don't hide the row.
+Every product is rated on these 15 criteria plus Best Overall. If a criterion doesn't apply, show "N/A for this product type"; don't hide the row.
 
 1. Cost (price + price per sq ft)
 2. Sanding grit level
@@ -279,6 +279,7 @@ Every product is rated on these 14 criteria plus Best Overall. If a criterion do
 12. Sanding scratches
 13. Ease of application
 14. Aesthetics
+15. Durability (resistance to water, stains, solvents and scratches, judged from independent tests) *(added 12/10 by Gabriel)*
 
 ★ **Best Overall:** a summary verdict. **Decided 12/6 (Gabriel):** Best Overall goes to the product that **wins the most categories**. If two or more products tie on category wins: **the cheaper one wins** (the winner of the Cost criterion); **if Cost has no winner, the result is a tie** and no Best Overall is named. *(Changed 12/8 by Gabriel; before that, ties went to Fiddes.)* Criteria marked "tie" or "n/a" don't count as a win for anyone.
 
@@ -307,7 +308,7 @@ Every product is rated on these 14 criteria plus Best Overall. If a criterion do
 ├── data/
 │   ├── site.json             ← site name, nav links, home text, footer text, disclosure, "how we pick winners", lastUpdated
 │   ├── finishes.json         ← every finish type (incl. poly): what it is, best for, pros/cons, durability, price range, picker tags, compared yes/no
-│   ├── criteria.json         ← the 14 criteria: id, name, short explanation
+│   ├── criteria.json         ← the 15 criteria: id, name, short explanation
 │   └── products.json         ← comparison categories, products, spec values, verdicts, links
 └── images/
     ├── placeholders/         ← placeholder-<brand>-<product>.jpg
@@ -469,6 +470,8 @@ Stop after each step so the owner can check it in the browser before moving on.
 
 ### Decided
 
+- **12/10:** **Durability added as criterion 15** (§7): resistance to water, stains, solvents and scratches, judged from independent tests, since makers don't publish comparable figures. Applies to all five comparisons. **Gavin's Claude Code: add `durability` to `criteria.json` and a `durability` verdict to every category in `products.json`, using `research/unpublished-criteria.md`.**
+- **12/10:** Hard Wax Oil aesthetics goes to Fiddes as a judgment call (§6); the verdict text says the tests disagreed.
 - **12/7:** "Stain" is fine in visible text when it means spills marking the wood ("stain resistance", "resists stains"). The "finish, not stain" rule (§3) is about calling a product a stain.
 - **12/8:** Best Overall tie rule changed: ties now go to the **cheaper product**; if no product is clearly cheaper, it's a tie with no Best Overall. Fiddes no longer gets ties. Full rule in §7. **Gavin's Claude Code: re-apply this to every category's `bestOverall` in `products.json`; it changes Shellac, where all seven products tie at zero wins and Cost has no winner.**
 - **12/6:** Best Overall = most category wins (tie rule since changed, see 12/8).
