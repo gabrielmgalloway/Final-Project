@@ -376,3 +376,15 @@ Durability = resistance to water, stains, solvents and scratches. Makers don't p
 **Effect: none of the five Best Overall results change.** Durability adds a tie in Hard Wax Oil and "no winner" elsewhere.
 
 Sources: Fine Woodworking hard-wax oil test and wax test (above); Australian Wood Review test (above); Peak Oak (above); Flooring Around (above); Fine Woodworking, Watco Natural Danish Oil review (2006): https://www.finewoodworking.com/2006/08/01/watco-natural-danish-oil-review
+
+
+---
+
+## Corrections from Gavin's check (12/10)
+
+When applying these decisions, Gavin's Claude Code opened the cited sources and found two values they don't support. They were **not applied**:
+- **Liberon Garnet Polish drying time "about 1 hour"**: the Liberon Product Guide 2024 doesn't give it for Garnet. Stays "Not published".
+- **Briwax Wax Polish "lightly sand with fine glass paper"**: the cited Rustins sources don't say it. Stays with no grit.
+- **Liberon "0000 steel wool between coats"** is general French polishing advice in Liberon's guide, not a per-product instruction.
+
+These came from search summaries on 12/8, before this session could open the sources directly. Recheck them in the Wax Polish and Shellac verification passes.
