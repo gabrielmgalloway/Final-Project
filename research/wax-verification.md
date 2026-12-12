@@ -1,0 +1,97 @@
+# Wax Polish verification
+
+**Session:** 2026-12-12, Gabriel's session (Gabriel away; questions at the end). **Goal:** (1) check every Wax Polish value in `data/products.json` against its source, (2) fill the "Not published" gaps.
+
+`products.json` is Gavin's file, so nothing in it was changed. **Gavin's Claude Code: apply the "Changes for products.json" section once Gabriel approves.**
+
+Sources were opened and read in full from this session (environment `final-project`), on 12/12 unless noted:
+- Fiddes Supreme Wax Polish product page: https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/
+- Fiddes Supreme Wax Polish safety data sheet (Revision 4, 29/09/2017, hosted by Wood Finishes Direct): https://www.wood-finishes-direct.com/datasheets/fiddes-wax/SupremeWaxPolishSDS.pdf
+- Briwax Wax Polish product page (Rustins): https://www.rustins.ltd/briwax/our-products/waxes/briwax-wax-polish
+- Briwax Wax Polish product data sheet (September 2025): https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf
+- Briwax Wax Polish product data sheet (February 2023, older): https://www.rustins.ltd/images/files/2700-PDS-Briwax%20Wax%20Polish%20new%20PDS%20.pdf
+- **Briwax Wax Polish safety data sheet (issued 26/02/2025):** https://www.rustins.ltd/images/files/2867-SDS-BriwaxWaxPolish_SDS25.pdf
+- Briwax Wax Polish 400 g label (April 2025): https://www.rustins.ltd/images/files/2867-Label-BriwaxWaxPolish400gmLabel.pdf
+- Briwax Original safety data sheet, UK (revised 17/08/2023): https://www.rustins.ltd/images/files/1751-SDS-BriwaxOriginalWax_SDS.pdf
+- Fine Woodworking, Which Waxes Work Best? (read in full 12/10): https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best
+- Rockler, Briwax Original Formula (US): https://www.rockler.com/briwax-original-formula
+
+## 1. Verification: Fiddes Supreme Wax Polish
+
+| Criterion | Value in `products.json` | Result |
+|---|---|---|
+| Cost | $17.50 per 400 ml; $98.50 per 5 L; about $0.25 / $0.11 per sq ft per coat | **Matches.** The page shows "$17.50 – $98.50" for the two sizes (400 ml, 5 lt); per-size prices load by script, but the range endpoints match. Math checks: $17.50 ÷ 0.4 L ÷ 172 sq ft = $0.25; $98.50 ÷ 5 L ÷ 172 = $0.11. **Set `verified: true`, checked 2026-12-12.** |
+| Sanding grit | 120, then 180–220 | Matches ("120 grit… through to… 180–220 grit"). |
+| Application options | Cloth, brush or sponge; remove excess right away | Matches. |
+| Drying time | 3 minutes, then buff | Matches ("3 minutes at room temperature"). |
+| Curing time | N/A | Holds: buffed after about 3 minutes; the page gives no cure stage. |
+| Coats | 1 coat; more deepen color and sheen | Matches. |
+| Abrasion between coats | N/A | Holds: the page has no sanding step between coats. |
+| Coverage | 172 sq ft per litre | Matches. |
+| Sheen levels | No fixed levels; buff to the sheen you want | Matches ("once buffed to the desired sheen level"). |
+| Tint options | Clear plus 7 shades | Matches (Light, Stripped Pine, Rugger Brown, Forest Brown, Cherry Brown, Antique Brown, Jacobean, Clear). |
+| Odor | "Virtually odour free" (Fiddes' claim); toluene-free, low aromatic; plus Fine Woodworking's "fairly strong mineral spirits smell" | Fiddes's claim is quoted correctly. **Add the safety data sheet:** odour "Characteristic"; solvent is mostly hydrotreated light naphtha (60–100%) with 10–30% aliphatic hydrocarbons and only 5–10% C9 aromatics, which supports "low aromatic". Highly flammable (flash point 14 °C). The sheet is from 2017 and hosted by a retailer, so `verified: false` until a current Fiddes sheet is found. |
+| Sanding scratches | N/A | Holds. |
+| Ease of application | Fine Woodworking: easy to buff out as long as the coat was thin | **Quote matches** the article ("It was easy to buff out as long as the coating was thin"). |
+| Aesthetics | Fine Woodworking: no substantial difference in final appearance | **Quote matches** ("There wasn't a substantial difference in the final appearance of the test boards"). |
+| Durability | No independent test found | Holds. |
+
+Not checked: the "Product Data Sheet – DOWNLOAD" link on the Fiddes page has no address in the page itself (it loads by script).
+
+## 2. Verification: Briwax Wax Polish (Rustins, UK)
+
+| Criterion | Value in `products.json` | Result |
+|---|---|---|
+| Cost | Not published ("US price not sourced yet") | **Still no US price for this product.** It's Rustins' UK product; in the US, Briwax is sold by a different company (see section 4). |
+| Sanding grit | No grit given; surface must be smooth, clean and dry | Matches the September 2025 data sheet. |
+| Application options | Lint-free cloth (page also mentions 0000 steel wool); not for dining tables, worktops, or anywhere it will touch water | Matches: the data sheet says "Not recommended for use on dining tables and kitchen worktops"; the product page and label mention 0000 steel wool and "not recommended for use in areas where it will come into contact with water". |
+| Drying time | 10 minutes before buffing; re-apply after 15–20 minutes | Matches the September 2025 data sheet. (The February 2023 sheet said "after a few minutes"; the 2025 one wins.) |
+| Curing time | N/A | Holds. |
+| Coats | 2 usually enough | Matches the 2025 sheet. (The 2023 sheet said "One coat is usually sufficient"; the 2025 one wins.) |
+| Abrasion between coats | N/A | Holds. |
+| Coverage | N/A (Rustins' sheet says N/A) | Matches. |
+| Sheen levels | Satin | Matches ("long-lasting satin sheen"). |
+| Tint options | 16 shades on the page; data sheet says Clear and Black | **Both confirmed.** The page lists exactly the 16 names in `products.json`; the 2025 data sheet says "Available in Clear and Black". The conflict is Rustins', so no winner stays right. |
+| **Odor** (was empty) | — | **New value: "Paraffinic" odour (safety data sheet, Feb 2025). No toluene.** Solvents: C9 aromatic hydrocarbons 45–50% and C9–C11 aliphatic hydrocarbons 20–25%. Hazards include "Harmful if inhaled" and "May cause drowsiness or dizziness"; the label says to use it "only outdoors or in a well-ventilated area". `verified: true` (maker's own sheet, read in full). |
+| Sanding scratches | N/A | Holds. |
+| Ease of application | Fine Woodworking: Briwax Original hard to apply evenly | **Quote matches**, but see section 4: Fine Woodworking tested the toluene formula, not this one. |
+| Aesthetics | Fine Woodworking: no substantial difference | Quote matches (same caveat). |
+| Durability | No independent test found | Holds. |
+
+## 3. Toluene question: answered
+
+- **UK Briwax Original** contained **70–80% toluene** (Rustins' sheet, revised Aug 2023).
+- **The current UK Briwax Wax Polish has no toluene** (Feb 2025 sheet). The 400 g label's file is named "Briwax Original 400gm WAX POLISH", so it is the reformulated Original.
+- **US Briwax Original**, sold by Briwax International, Inc. (briwax.com), **still carries a California Prop 65 warning for toluene** (briwax.com and Amazon listings, seen in search; briwax.com can't be opened from this session).
+- So the odor win does **not** go to Fiddes for the UK product the site compares: no source compares the two smells, and both are mostly petroleum solvent. Fiddes has far fewer aromatics (5–10% vs 45–50%), but the "Characteristic" vs "Paraffinic" sheet wording doesn't settle which smells stronger.
+
+## 4. Bigger issue: which Briwax should a US site compare?
+
+The site is for US buyers (Fiddes USA). The compared product, Rustins' **Briwax Wax Polish**, is a UK product with no US price. What US buyers actually find is **Briwax Original** from Briwax International, Inc.:
+- **Rockler: $39.99 for 16 oz** (Clear, Light Brown, Dark Brown), checked 12/12, opened directly. Rockler calls it "a solvent-based blend of beeswax and carnauba wax".
+- Amazon: about $29.00 for 16 oz (search snapshot); briwax.com lists $25.95–$204.95 across 8 oz, 16 oz and 3.5 L (search snapshot); Walmart lists Briwax Toluene Free 16 oz at $28.40 (search snapshot).
+- It's the product Fine Woodworking tested, so its findings would apply directly.
+
+**If the team switches to US Briwax Original:**
+- **Cost** becomes comparable. Fiddes is $43.75 per litre (400 ml). Briwax is $39.99 per 16 oz; the tin is sold by weight, so a per-litre figure needs Briwax's density or coverage, which no source found gives. Cost likely stays "no winner" unless Briwax publishes coverage.
+- **Odor → Fiddes** (Fine Woodworking: Briwax Original "the strongest smelling wax, probably from its toluene solvent"; Fiddes "a fairly strong mineral spirits smell").
+- **Ease of application → Fiddes**, now at medium confidence (same test, same product).
+- Wax Polish would become **Fiddes 4, Briwax 0** (drying time, coats, ease, odor).
+- Needed first: the US Briwax Original instructions and safety data sheet from briwax.com (dry time, coats, shades). This session can't open briwax.com or `go.rockler.com` (where Rockler hosts its copy of the sheet); search summaries of the instructions disagree ("dry one minute" vs "once dry").
+
+## 5. Changes for `products.json` (Gavin, after Gabriel approves)
+
+1. Fiddes Supreme cost: `verified: true`, checked 2026-12-12.
+2. Fiddes Supreme odor: add the safety data sheet facts (odour "Characteristic"; 60–100% naphtha; 5–10% aromatics) with its source, `verified: false` (2017 sheet via a retailer).
+3. Briwax Wax Polish odor: new value "Paraffinic odour; no toluene; about 45–50% aromatic and 20–25% aliphatic petroleum solvents; harmful if inhaled", source the Feb 2025 safety data sheet, `verified: true`.
+4. Briwax Wax Polish ease of application and aesthetics: add a note that Fine Woodworking tested Briwax Original (toluene formula), not the current Wax Polish.
+5. Mark every other Wax Polish value above as checked 2026-12-12 (all matched).
+
+**Result unchanged: Fiddes 3 (drying time, coats, ease of application), Briwax 0 → Fiddes.** Odor stays no winner for the UK product.
+
+## Questions for Gabriel
+
+1. **Which Briwax should the site compare?** Keep Rustins' UK "Briwax Wax Polish" (no US price, no toluene), or switch to the **US Briwax Original** that US buyers can buy (Rockler $39.99/16 oz, toluene)? **Recommendation: switch**, since it's what US customers see and what Fine Woodworking tested. That's Gavin's file and a product choice for Tom's matchup ("Fiddes Supreme vs Briwax"), so decide with Gavin.
+2. If you switch: OK to add `briwax.com` and `go.rockler.com` to the `final-project` environment, so the US instructions and safety data sheet can be opened?
+3. If you keep the UK product: odor is a judgment call (Fiddes has far fewer aromatic solvents, but no source compares the smells). Leave it as no winner (my recommendation), or give it to Fiddes under §6?
+4. Fiddes says Supreme is "virtually odour free", but its own safety data sheet says "Characteristic" and Fine Woodworking found "a fairly strong mineral spirits smell". The site already shows both; worth mentioning to Tom?

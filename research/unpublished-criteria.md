@@ -151,6 +151,8 @@ Ties (count for no one): ease of application, aesthetics. No winner: cost, sandi
 
 # Wax Polish (Fiddes Supreme Wax Polish vs Briwax Wax Polish)
 
+> **12/12:** Wax Polish was verified and the toluene question answered: see `research/wax-verification.md`. The current UK Briwax Wax Polish has **no toluene** (Feb 2025 safety data sheet; "Paraffinic" odour), so odor stays no winner for it. Open question there: whether a US site should compare the **US Briwax Original** (toluene) instead.
+
 > **CORRECTION 12/10 (Gabriel's session):** the 12/8 Wax Polish findings below came from search summaries that **mixed up products**. Fine Woodworking's wax test, read in full on 12/10 (https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best), actually says:
 > - **Fiddes Supreme Wax Polish:** "a fairly strong mineral spirits smell"; "soft and slippery… dries fast"; "easy to buff out as long as the coating was thin"; "a slightly above-average sheen".
 > - **Briwax Original:** "the strongest smelling wax, probably from its toluene solvent"; "hard to apply evenly, which meant that buffing out took more effort"; "one of the highest shines".
