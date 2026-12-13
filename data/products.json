@@ -379,7 +379,7 @@
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "We can't pick a winner on cost. Fiddes is $19.00 a litre on sale (regular $47.70). Bulls Eye is about $26–$34 a quart in the retailer listings we saw. Liberon Easy French Polish is $39.99 in one Rockler listing whose size we couldn't confirm. For Liberon's four traditional polishes we found no US price, only UK prices of about £8.49–£18.90 for 250 ml. None of these prices is verified, so we can't work out a fair cost per sq ft."
+          "explanation": "We don't pick a winner on cost. Per sq ft per coat, Fiddes is about $0.22 at its sale price ($19.00 a litre; regular $47.70) and Bulls Eye about $0.21–$0.32 ($31.98 a quart at Home Depot), so neither is clearly cheaper. Liberon Easy French Polish is much dearer at about $1.24–$1.86 ($39.99 per 250 ml at Rockler). Liberon's four traditional polishes have no US price, only UK prices of about £11.78–£16.74 for 250 ml."
         },
         "sandingGrit": {
           "winner": null,
@@ -391,7 +391,7 @@
         },
         "dryTimeHours": {
           "winner": "tie",
-          "explanation": "Fiddes (20–30 minutes), Bulls Eye (30 minutes to the touch), Liberon Button and Black (about 30 minutes) and Special Pale (10–20 minutes) all dry in about half an hour or less, from different kinds of sources (the makers and UK retailers), so we call it a tie. Fiddes doesn't say which stage its figure is for. Liberon Easy French Polish is much slower, at 3–4 hours between coats, and Garnet publishes no drying time."
+          "explanation": "Fiddes (20–30 minutes), Bulls Eye (30 minutes to the touch) and Liberon Button and Black (about 30 minutes, a UK retailer's figure) all dry in about half an hour, so we call it a tie. Fiddes doesn't say which stage its figure is for. Liberon Easy French Polish is much slower, at 3–4 hours between coats, and Garnet and Special Pale publish no drying time."
         },
         "cureTimeDays": {
           "winner": null,
@@ -399,7 +399,7 @@
         },
         "coats": {
           "winner": "zinsser-bulls-eye-shellac",
-          "explanation": "Bulls Eye says \"1 or more light coats\" for woodwork, the lowest count published, against two or more for Fiddes (a UK retailer says at least 3), 3–4 for Liberon Easy French Polish, 3–10 for Liberon Button and at least 3 for Garnet. \"One or more\" is a minimum, not a fixed count (Zinsser also says two full coats to seal odors), so this is a medium-confidence call."
+          "explanation": "Bulls Eye says \"1 or more light coats\" for woodwork, the lowest count published, against two or more for Fiddes (a UK retailer says at least 3), 3–4 for Liberon Easy French Polish, up to 10 for Liberon Button (a UK retailer's figure) and at least 3 for Garnet. \"One or more\" is a minimum, not a fixed count (Zinsser also says two full coats to seal odors), so this is a medium-confidence call."
         },
         "abrasionBetweenCoats": {
           "winner": "tie",
@@ -407,7 +407,7 @@
         },
         "coverage": {
           "winner": null,
-          "explanation": "The ranges overlap, so we don't pick a winner. Bulls Eye claims about 106–159 sq ft per litre and Liberon Easy French Polish about 86–129, so Bulls Eye isn't clearly ahead of every product. Fiddes claims about 86, Liberon Button and Black up to about 86 and Special Pale about 43–65, and Garnet publishes none. These are the makers' own claims, measured under their own conditions."
+          "explanation": "The ranges overlap, so we don't pick a winner. Bulls Eye claims about 106–159 sq ft per litre and Liberon Easy French Polish about 86–129, so Bulls Eye isn't clearly ahead of every product. Fiddes claims about 86, and a UK retailer gives up to about 86 for Liberon Button and Black; Garnet and Special Pale publish none."
         },
         "sheenLevels": {
           "winner": null,
@@ -1352,10 +1352,11 @@
       "note": "The closest Fiddes match to a clear brush-on shellac. Fiddes sells several other shellac polishes (Button, White, Garnet, Dark Red, Heavy French, Table Top) that are not compared here.",
       "specs": {
         "cost": {
-          "value": "$19.00 per 1 L (on sale from $47.70) and $5.00 per 250 ml (on sale from $14.70); about $0.22 per sq ft per coat for the 1 L, at the stated coverage",
+          "value": "$19.00 per 1 L (on sale from $47.70) and $5.00 per 250 ml (on sale from $14.70); about $0.22 per sq ft per coat for the 1 L at the sale price, at the stated coverage",
           "unit": null,
           "source": "https://fiddesusa.com/shop/wood-finishes/shellac-polish/transparent-polish/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": null,
@@ -1379,7 +1380,8 @@
           "value": "About 7 days before burnishing to a high gloss",
           "unit": null,
           "source": "https://priorypolishes.co.uk/product/fiddes-transparent-polish/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coats": {
           "value": "Two coats on hardwood; at most three on softwood or other porous wood",
@@ -1395,7 +1397,8 @@
           "value": "Yes: flatten with P320–400 grit between coats",
           "unit": null,
           "source": "https://priorypolishes.co.uk/product/fiddes-transparent-polish/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coverage": {
           "value": "8 sq m per litre (about 86 sq ft), depending on the wood and how it is applied",
@@ -1407,7 +1410,8 @@
           "value": "No fixed levels: gloss builds with the number of coats; burnish after about 7 days for a high gloss",
           "unit": null,
           "source": "https://priorypolishes.co.uk/product/fiddes-transparent-polish/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "tintOptions": {
           "value": "Keeps a slight amber tint once dry. It can also be mixed with Fiddes spirit dyes or pigment powders, which it then binds. Fiddes sells its other shellac shades (Button, White, Garnet, Dark Red) as separate products.",
@@ -1458,10 +1462,11 @@
       "note": "Specs are from the Bulls Eye Shellac technical data sheet (BEY-06, Rev. 031124). The data sheet covers Clear and Amber.",
       "specs": {
         "cost": {
-          "value": "About $26–$34 per quart in retailer listings seen in a search (one listing: $25.99); about $0.17–$0.34 per sq ft per coat, from those prices and the stated coverage. I could not open the retailer pages from here.",
+          "value": "$31.98 per quart (Clear, 00304H) at Home Depot; about $0.21–$0.32 per sq ft per coat at the stated coverage",
           "unit": null,
-          "source": "https://www.farmandfleet.com/products/892621-zinsser-1-qt-bulls-eye-clear-shellac.html",
-          "verified": false
+          "source": "https://www.homedepot.com/p/Zinsser-1-qt-Clear-Shellac-Traditional-Interior-Finish-and-Sealer-00304H/100203332",
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "220 grit or finer between coats. Bare wood left exposed for more than 4 weeks: 80–100 grit first.",
@@ -1807,10 +1812,11 @@
       "note": "Liberon is a UK maker; specs are from its UK product page (liberon.co.uk). Rockler lists it in the US. The page links to a safety data sheet on a third-party site that was not read, so odor is not published here. Liberon's four traditional French polishes (Button, Garnet, Black, Special Pale) are compared as separate products.",
       "specs": {
         "cost": {
-          "value": "$39.99 in a Rockler listing seen in a search. The listing's size wasn't shown, so there is no cost per sq ft. I could not open the page from here.",
+          "value": "$39.99 per 250 ml at Rockler (about $160 per litre); about $1.24–$1.86 per sq ft per coat at the stated coverage",
           "unit": null,
           "source": "https://www.rockler.com/liberon-easy-french-polish",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "Sand with extra-fine abrasive paper (no grit number is given); rub down between coats with 0000 steel wool",
@@ -1834,7 +1840,8 @@
           "value": "At least 7 days before burnishing",
           "unit": null,
           "source": "https://priorypolishes.co.uk/wp-content/uploads/2021/03/Easy-French-Polish.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coats": {
           "value": "3–4 coats are usually enough",
@@ -1858,7 +1865,8 @@
           "value": "No fixed levels: a natural finish; Liberon's burnishing cream after 7 days gives a higher gloss",
           "unit": null,
           "source": "https://priorypolishes.co.uk/wp-content/uploads/2021/03/Easy-French-Polish.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "tintOptions": {
           "value": "Clear only. Liberon's other shellac polishes (Button, Garnet, Black, Special Pale) are separate products, compared here on their own.",
@@ -2137,13 +2145,15 @@
       "note": "Sold in 250 ml. Liberon is a UK maker; specs are from its UK product page (liberon.co.uk), which gives no drying time, number of coats, coverage or sheen for this polish. It is one of Liberon's traditional French polishes, sold as a separate shade from Easy French Polish. The page calls it a French polish and doesn't state what it is made of. I found no US price, and the page links to a safety data sheet on a third-party site that was not read, so odor is not published here.",
       "specs": {
         "cost": {
-          "value": "No US price found. UK retailers list 250 ml at about £8.49 (Homecare Essentials) to £18.90 (B&Q, sold by a marketplace seller), seen in a search; I could not open the pages from here, so there is no cost per sq ft.",
+          "value": "No US price found. UK: £11.78 for 250 ml (Wood Finishes Direct) to £16.74 (B&Q, sold by Wood Finishes Direct), so there is no US cost per sq ft.",
           "unit": null,
-          "source": "https://homecareessentials.co.uk/categories/woodcare-products/wood-finishes/french-polishes/product/liberon-button-polish-250ml",
+          "source": null,
           "sources": [
+            "https://www.wood-finishes-direct.com/product/liberon-button-polish",
             "https://www.diy.com/departments/liberon-014654-button-polish-250ml-libbup250/5022640006629_BQ.prd"
           ],
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "Sand with extra-fine abrasive paper (no grit number is given) and remove dust with a tack cloth; fill open-grained woods with a suitable grain filler",
@@ -2158,10 +2168,11 @@
           "verified": true
         },
         "dryTimeHours": {
-          "value": "About 30 minutes; recoat after 30 minutes",
+          "value": "About 30 minutes (a UK retailer's figure; Liberon's page gives none)",
           "unit": null,
           "source": "https://www.wood-finishes-direct.com/product/liberon-button-polish",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "cureTimeDays": {
           "value": null,
@@ -2170,28 +2181,32 @@
           "verified": false
         },
         "coats": {
-          "value": "3–10 coats",
+          "value": "Up to 10 coats (a UK retailer's figure; Liberon's page gives none)",
           "unit": null,
           "source": "https://www.wood-finishes-direct.com/product/liberon-button-polish",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "abrasionBetweenCoats": {
           "value": "Yes, per Liberon's French polishing guide, which says to rub down lightly between coats with 0000 steel wool or 320 grit paper (after every 4–5 applications, once the work has hardened for a couple of hours). The guide is general technique, not a figure for this polish alone.",
           "unit": null,
           "source": "https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coverage": {
-          "value": "Up to 8 sq m per litre (about 86 sq ft per litre)",
+          "value": "Up to 8 sq m per litre (about 86 sq ft per litre), a UK retailer's figure",
           "unit": null,
           "source": "https://www.wood-finishes-direct.com/product/liberon-button-polish",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sheenLevels": {
           "value": "No fixed levels: sheen builds with coats. Liberon's French polishing guide says you can cut back and wax for a softer sheen, or burnish after a week to 10 days for a mirror finish.",
           "unit": null,
           "source": "https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "tintOptions": {
           "value": "One shade: golden brown. Liberon says it warms new or pale-looking wood and covers blemishes and marks.",
@@ -2242,13 +2257,11 @@
       "note": "Sold in 250 ml. Liberon is a UK maker; specs are from its UK product page (liberon.co.uk), which gives no drying time, number of coats, coverage or sheen for this polish. It is one of Liberon's traditional French polishes, sold as a separate shade from Easy French Polish. The page calls it a French polish and doesn't state what it is made of. I found no US price, and the page links to a safety data sheet on a third-party site that was not read, so odor is not published here.",
       "specs": {
         "cost": {
-          "value": "No US price found. UK retailers list 250 ml at about £8.50 (Homecare Essentials) to £13.99 (Town Tools), seen in a search; I could not open the pages from here, so there is no cost per sq ft.",
+          "value": "No US price found. UK: £13.99 for 250 ml (Town Tools), so there is no US cost per sq ft.",
           "unit": null,
-          "source": "https://homecareessentials.co.uk/categories/woodcare-products/wood-finishes/french-polishes/product/liberon-garnet-polish-250ml",
-          "sources": [
-            "https://towntools.co.uk/products/liberon-garnet-polish-250ml"
-          ],
-          "verified": false
+          "source": "https://towntools.co.uk/products/liberon-garnet-polish-250ml",
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "Sand with extra-fine abrasive paper (no grit number is given) and remove dust with a tack cloth; fill open-grained woods with a suitable grain filler",
@@ -2278,13 +2291,15 @@
           "value": "At least 3, depending on the wood and the finish",
           "unit": null,
           "source": "https://priorypolishes.co.uk/product/liberon-garnet-polish/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "abrasionBetweenCoats": {
           "value": "Yes, per Liberon's French polishing guide, which says to rub down lightly between coats with 0000 steel wool or 320 grit paper (after every 4–5 applications, once the work has hardened for a couple of hours). The guide is general technique, not a figure for this polish alone.",
           "unit": null,
           "source": "https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coverage": {
           "value": null,
@@ -2296,7 +2311,8 @@
           "value": "No fixed levels: sheen builds with coats. Liberon's French polishing guide says you can cut back and wax for a softer sheen, or burnish after a week to 10 days for a mirror finish.",
           "unit": null,
           "source": "https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "tintOptions": {
           "value": "One shade: dark brown. Liberon says it darkens wood to an aged effect and completely obscures the grain.",
@@ -2347,13 +2363,16 @@
       "note": "Sold in 250 ml. Liberon is a UK maker; specs are from its UK product page (liberon.co.uk), which gives no drying time, number of coats, coverage or sheen for this polish. It is one of Liberon's traditional French polishes, sold as a separate shade from Easy French Polish. The page calls it a French polish and doesn't state what it is made of. I found no US price, and the page links to a safety data sheet on a third-party site that was not read, so odor is not published here.",
       "specs": {
         "cost": {
-          "value": "No US price found. UK retailers list 250 ml at about £12.99 (Antiques World) to £13.11 (B&Q, sold by a marketplace seller), seen in a search; I could not open the pages from here, so there is no cost per sq ft.",
+          "value": "No US price found. UK: £12.45 for 250 ml (Wood Finishes Direct) to £15.71 (B&Q marketplace), so there is no US cost per sq ft.",
           "unit": null,
-          "source": "https://antiquesworld.co.uk/antique-furniture/liberon-black-polish/",
+          "source": null,
           "sources": [
+            "https://www.wood-finishes-direct.com/product/liberon-black-polish",
+            "https://antiquesworld.co.uk/antique-furniture/liberon-black-polish/",
             "https://www.diy.com/departments/liberon-126831-black-polish-250ml-libbp250n/3282391063834_BQ.prd"
           ],
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "Sand with extra-fine abrasive paper (no grit number is given) and remove dust with a tack cloth; fill open-grained woods with a suitable grain filler",
@@ -2368,10 +2387,11 @@
           "verified": true
         },
         "dryTimeHours": {
-          "value": "About 30 minutes",
+          "value": "About 30 minutes (a UK retailer's figure; Liberon's page gives none)",
           "unit": null,
           "source": "https://www.wood-finishes-direct.com/product/liberon-black-polish",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "cureTimeDays": {
           "value": null,
@@ -2389,19 +2409,22 @@
           "value": "Yes: Liberon's guide says to apply the first two coats, let them dry, then rub down with 0000 steel wool, and to keep rubbing down between further coats",
           "unit": null,
           "source": "https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coverage": {
-          "value": "Up to 8 sq m per litre (about 86 sq ft per litre)",
+          "value": "Up to 8 sq m per litre (about 86 sq ft per litre), a UK retailer's figure",
           "unit": null,
           "source": "https://www.wood-finishes-direct.com/product/liberon-black-polish",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sheenLevels": {
           "value": "No fixed levels: sheen builds with coats. Liberon's French polishing guide says you can cut back and wax for a softer sheen, or burnish after a week to 10 days for a mirror finish.",
           "unit": null,
           "source": "https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "tintOptions": {
           "value": "One shade: black, used for ebonising. Liberon says it stops the grain of the wood showing through.",
@@ -2452,10 +2475,11 @@
       "note": "Sold in 250 ml, 1 L and 5 L. Liberon is a UK maker; specs are from its UK product page (liberon.co.uk), which gives no drying time, number of coats, coverage or sheen for this polish. It is one of Liberon's traditional French polishes, sold as a separate shade from Easy French Polish. The page calls it a French polish and doesn't state what it is made of. I found no US price, and the page links to a safety data sheet on a third-party site that was not read, so odor is not published here.",
       "specs": {
         "cost": {
-          "value": "No US price found. A UK B&Q marketplace listing shows £15.25 for 250 ml, seen in a search; I could not open the page from here, so there is no cost per sq ft.",
+          "value": "No US price found. UK: £15.25 for 250 ml (B&Q marketplace), so there is no US cost per sq ft.",
           "unit": null,
           "source": "https://www.diy.com/departments/liberon-014646-special-pale-french-polish-250ml-libfp250/5022640006483_BQ.prd",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "Sand with extra-fine abrasive paper (no grit number is given) and remove dust with a tack cloth; fill open-grained woods with a suitable grain filler",
@@ -2470,9 +2494,9 @@
           "verified": true
         },
         "dryTimeHours": {
-          "value": "10–20 minutes",
+          "value": null,
           "unit": null,
-          "source": "https://manualzz.com/doc/77194612/liberon-special-pale-french-polish-instructions",
+          "source": null,
           "verified": false
         },
         "cureTimeDays": {
@@ -2491,19 +2515,21 @@
           "value": "Yes, per Liberon's French polishing guide, which says to rub down lightly between coats with 0000 steel wool or 320 grit paper (after every 4–5 applications, once the work has hardened for a couple of hours). The guide is general technique, not a figure for this polish alone.",
           "unit": null,
           "source": "https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coverage": {
-          "value": "500 ml covers about 2–3 sq m (about 4–6 sq m per litre, or 43–65 sq ft per litre)",
+          "value": null,
           "unit": null,
-          "source": "https://manualzz.com/doc/77194612/liberon-special-pale-french-polish-instructions",
+          "source": null,
           "verified": false
         },
         "sheenLevels": {
           "value": "No fixed levels: sheen builds with coats. Liberon's French polishing guide says you can cut back and wax for a softer sheen, or burnish after a week to 10 days for a mirror finish.",
           "unit": null,
           "source": "https://liberon.co.uk/wp-content/uploads/2024/01/Liberon-Product-Guide-2024-web.pdf",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "tintOptions": {
           "value": "One shade: colorless. Liberon says it gives a warm, natural effect, brings out the grain and is ideal for preserving the color on marquetry.",

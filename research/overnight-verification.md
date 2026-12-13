@@ -38,3 +38,18 @@ All data-sheet values spot-checked against the Fiddes page, Rubio's data sheet a
 - Cost verdict: still no winner (ranges overlap).
 
 **Result unchanged:** Rubio 4 (coats, tint options, odor, cure time), Fiddes 1 (drying time), Osmo 0 → Best Overall Rubio Monocoat. 0 "Not verified yet" labels.
+
+## Shellac (`shellac`)
+
+Zinsser's data sheet values spot-checked (grits, coats, sheen, tinting): they match. Unverified values re-opened:
+- **Fiddes Transparent Polish:** $19.00 / $5.00 on sale (regular $47.70 / $14.70) confirmed. Priory Polishes' 7 days before burnishing and P320–400 between coats confirmed; AG Woodcare's "minimum 3 coats but can be as high as 6" confirmed. Verified.
+- **Zinsser Bulls Eye:** the Farm & Fleet page refuses automated requests (403). **New price: $31.98 per quart (Clear, 00304H) at Home Depot**, about $0.21–$0.32 per sq ft per coat. Replaces the "about $26–$34" search snapshot. Verified.
+- **Liberon Easy French Polish:** Rockler's page now opens and shows **$39.99 for 250 ml** (size was unknown before), so about $1.24–$1.86 per sq ft per coat. Burnish after 7 days confirmed (Liberon sheet). Verified.
+- **Liberon Button:** Homecare Essentials' page is gone (404). UK prices now £11.78 (Wood Finishes Direct) to £16.74 (B&Q). Drying 30 minutes and coverage up to 8 m²/L confirmed on Wood Finishes Direct. **Corrected:** coats were "3–10"; the retailer says 10 coats, and the "recoat after 30 minutes" part came from a customer review, so it was removed.
+- **Liberon Garnet:** Town Tools £13.99 confirmed (Homecare Essentials 404). Priory's "minimum of three coats" confirmed.
+- **Liberon Black:** UK prices now £12.45 (Wood Finishes Direct) to £15.71 (B&Q); 30 minutes and up to 8 m²/L confirmed.
+- **Liberon Special Pale:** B&Q £15.25 confirmed. **Drying time (10–20 minutes) and coverage (500 ml covers 2–3 m²) now show "Not published"**: their only source, a manualzz.com scan, now refuses automated requests and Liberon's own pages and 2024 guide don't give them. **Q:** if you can open https://manualzz.com/doc/77194612/liberon-special-pale-french-polish-instructions in a browser and it is Liberon's sheet, they can go back.
+- Liberon's French polishing guide (2024) confirmed for abrasion between coats and sheen on all four traditional polishes. It also says French polishes "are made up from flaked shellac dissolved in methylated spirit" and that Special Pale is de-waxed shellac.
+- Cost verdict: still no winner (Fiddes $0.22 at its sale price sits inside Bulls Eye's $0.21–$0.32).
+
+**Result unchanged:** Zinsser 1 (coats), others 0 → Best Overall Zinsser Bulls Eye. 0 "Not verified yet" labels.
