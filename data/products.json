@@ -13,11 +13,11 @@
       ],
       "bestOverall": {
         "productId": "rubio-monocoat-oil-plus-2c",
-        "reason": "Rubio Monocoat Oil Plus 2C wins the most criteria: 5, against 3 for Fiddes and 2 for Osmo.",
-        "summary": "Rubio wins the most criteria (5 of the 10 where we could pick a winner): number of coats, coverage, tint options, odor and curing time. Fiddes wins 3 (drying time, sheen levels and aesthetics, the last a judgment call where the tests disagreed) and Osmo wins 2 (ease of application and sanding scratches). Durability is a tie between Fiddes and Rubio. Several of these verdicts rest on independent tests rather than the makers' numbers, so read the reasons.",
+        "reason": "Rubio Monocoat Oil Plus 2C wins the most criteria: 5, against 4 for Fiddes and 2 for Osmo.",
+        "summary": "Rubio wins the most criteria (5 of the 11 where we could pick a winner): number of coats, coverage, tint options, odor and curing time. Fiddes wins 4 (drying time, sheen levels, durability and aesthetics; the last two rest on independent tests that partly disagree) and Osmo wins 2 (ease of application and sanding scratches). Several of these verdicts rest on independent tests rather than the makers' numbers, so read the reasons.",
         "runnersUp": [
           {
-            "label": "Fastest drying, most sheen choices and our pick for looks",
+            "label": "Fastest drying, most sheen choices, best in the stain tests and our pick for looks",
             "productId": "fiddes-hwo"
           },
           {
@@ -46,7 +46,7 @@
         },
         "cureTimeDays": {
           "winner": "rubio-monocoat-oil-plus-2c",
-          "explanation": "Rubio's data sheet gives 5 days (80% cured in 48 hours). Osmo UK says about 10–14 days for its products, and other Osmo documents say 2–4 weeks. Fiddes doesn't publish a cure time. Rubio is the quickest of the two that give a figure, so it wins. If Fiddes' own figure turns up and is shorter, this changes."
+          "explanation": "Rubio's data sheet gives 5 days (80% cured in 48 hours). Osmo UK says about 10–14 days for its products. Fiddes doesn't publish a cure time. Rubio is the quickest of the two that give a figure, so it wins. If Fiddes' own figure turns up and is shorter, this changes."
         },
         "coats": {
           "winner": "rubio-monocoat-oil-plus-2c",
@@ -85,8 +85,8 @@
           "explanation": "Looks come down to taste, and the tests disagreed: Peak Oak rated Fiddes one of the smoothest and best-colored finishes, Fine Woodworking put Osmo at the top for sheen and clarity, and Australian Wood Review found Rubio exceptional when buffed. We give it to Fiddes for its smooth, even, light-colored finish, which two of the tests praised."
         },
         "durability": {
-          "winner": "tie",
-          "explanation": "Fiddes and Rubio are level, and Osmo is behind. Fine Woodworking: Fiddes was one of two standouts for water and stain resistance, and Osmo showed some issues after 90 minutes of water. Australian Wood Review: only Rubio was completely unaffected by water, with Fiddes among the best; acetone left Fiddes and Rubio unaffected and ruined every Osmo sample; Rubio was best in the scratch test, Fiddes close behind and Osmo least resistant. Peak Oak: Fiddes and Rubio left no marks, Osmo slight orange ones. The two strongest tests split between Fiddes and Rubio. Flooring Around, which gives no test method, rated Rubio very high, Osmo high and Fiddes medium-high, and gets little weight. Fine Woodworking and Australian Wood Review tested Osmo Polyx-Oil Original, not the US High Solid version compared here."
+          "winner": "fiddes-hwo",
+          "explanation": "Fiddes and Rubio are close, and Osmo is behind. Fine Woodworking: Fiddes was one of two standouts for water and stain resistance, and Osmo was fine after 90 minutes of water but showed issues after that. Australian Wood Review: only Rubio was completely unaffected by water, with Fiddes among the best; acetone left Fiddes and Rubio unaffected and ruined every Osmo sample; Rubio was best in the scratch test, Fiddes close behind and Osmo least resistant. Peak Oak: after 48 hours, Fiddes had no stains at all, while washing-up liquid left a dark stain on Rubio and a greenish mark on Osmo. The two strongest tests split between Fiddes and Rubio, and Peak Oak's longer test favors Fiddes, so Fiddes wins, with medium-low confidence. Flooring Around, which gives no test method, rated Rubio very high, Osmo high and Fiddes medium-high, and gets little weight. Fine Woodworking and Australian Wood Review tested Osmo Polyx-Oil Original, not the US High Solid version compared here."
         }
       },
       "products": [
@@ -530,36 +530,40 @@
           "value": "Australian Wood Review: scratches were \"prominent\" when sanded to Fiddes' own 150 grit, no more than other products sanded to 150.",
           "unit": null,
           "source": "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "easeOfApplication": {
           "value": "Australian Wood Review found it easy to apply. Fine Woodworking found that brushing it, as Fiddes instructs, makes it easy to leave streaks and drips, even with a pad.",
           "unit": null,
           "source": "https://www.woodreview.com.au/tools-and-equipment/fiddes-hard-wax-oil",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes"
-          ]
+          ],
+          "retrieved": "2026-12-13"
         },
         "aesthetics": {
           "value": "Peak Oak: \"one of the smoothest and best colour\" finishes. Australian Wood Review: \"nearly as good\" as the most even ones. Fine Woodworking: looks like a thin film finish, close to wipe-on polyurethane rather than an oiled look.",
           "unit": null,
           "source": "https://www.peakoak.co.uk/guides/best-oak-floor-finishes-the-definitive-test/",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
             "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes"
-          ]
+          ],
+          "retrieved": "2026-12-13"
         },
         "durability": {
-          "value": "Fine Woodworking: one of the two standouts for water and stain resistance. Australian Wood Review: among the best for water, unaffected by acetone, and close behind Rubio in the scratch test. Peak Oak: no marks in its stain tests.",
+          "value": "Fine Woodworking: one of the two standouts for water and stain resistance. Australian Wood Review: among the best for water, unaffected by acetone, and close behind Rubio in the scratch test. Peak Oak: no marks or stains after either its 2-hour or its 48-hour stain test.",
           "unit": null,
           "source": "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
             "https://www.peakoak.co.uk/guides/best-oak-floor-finishes-the-definitive-test/"
-          ]
+          ],
+          "retrieved": "2026-12-13"
         }
       },
       "reviewSummary": null
@@ -646,41 +650,45 @@
           "value": "Australian Wood Review found scratches no more prominent than for other products sanded to the same grit. Rubio itself warns that sanding flaws show, especially with its colored oils.",
           "unit": null,
           "source": "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.rubiomonocoatusa.com/blogs/blog/what-is-hardwax-oil"
-          ]
+          ],
+          "retrieved": "2026-12-13"
         },
         "easeOfApplication": {
           "value": "Easy to mix (Australian Wood Review), but Fine Woodworking judged the two-part products \"not worth the trouble\".",
           "unit": null,
           "source": "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes"
-          ]
+          ],
+          "retrieved": "2026-12-13"
         },
         "aesthetics": {
           "value": "Australian Wood Review: \"exceptional\" when buffed. Fine Woodworking: too yellow on light woods.",
           "unit": null,
           "source": "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes"
-          ]
+          ],
+          "retrieved": "2026-12-13"
         },
         "durability": {
-          "value": "Australian Wood Review: the only finish completely unaffected by water, unaffected by acetone, and best in the scratch test. Peak Oak: no marks in its stain tests.",
+          "value": "Australian Wood Review: the only finish completely unaffected by water, unaffected by acetone, and best in the scratch test. Peak Oak: no marks after its 2-hour stain test, but washing-up liquid left a dark stain that was still visible after its 48-hour test.",
           "unit": null,
           "source": "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.peakoak.co.uk/guides/best-oak-floor-finishes-the-definitive-test/"
           ],
           "caveat": {
             "text": "Flooring Around (which gives no test method, so it gets little weight) rated Rubio very high, Osmo high and Fiddes medium-high.",
             "source": "https://www.flooringaround.co.uk/article/which-finish-is-the-best-we-test-the-leading-four-hardwax-oil-finishes"
-          }
+          },
+          "retrieved": "2026-12-13"
         }
       },
       "reviewSummary": null
@@ -720,10 +728,11 @@
           "verified": true
         },
         "cureTimeDays": {
-          "value": "About 10–14 days (Osmo UK's figure for Polyx-Oils and all its other products; other Osmo documents say 2–4 weeks)",
+          "value": "About 10–14 days (Osmo UK's figure for Polyx-Oils and all its other products)",
           "unit": null,
           "source": "https://osmouk.com/faq/application/what-is-the-curing-time-for-your-products/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coats": {
           "value": "2 coats (apply a second coat the same way)",
@@ -775,39 +784,42 @@
           "value": "Osmo's instructions call for the finest prep of the three (180–240 grit on furniture), the range Australian Wood Review recommends for all hard wax oils.",
           "unit": null,
           "source": "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "easeOfApplication": {
           "value": "Fine Woodworking's pick: \"relatively affordable and very easy to apply\". Peak Oak's sample came out streaky.",
           "unit": null,
           "source": "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.peakoak.co.uk/guides/best-oak-floor-finishes-the-definitive-test/"
           ],
           "caveat": {
             "text": "Fine Woodworking tested Osmo Polyx-Oil Original, not the US High Solid version compared here.",
             "source": "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes"
-          }
+          },
+          "retrieved": "2026-12-13"
         },
         "aesthetics": {
           "value": "Fine Woodworking: tied for the top sheen, clarity and depth. Peak Oak: its sample was streaky.",
           "unit": null,
           "source": "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.peakoak.co.uk/guides/best-oak-floor-finishes-the-definitive-test/"
           ],
           "caveat": {
             "text": "Fine Woodworking tested Osmo Polyx-Oil Original, not the US High Solid version compared here.",
             "source": "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes"
-          }
+          },
+          "retrieved": "2026-12-13"
         },
         "durability": {
-          "value": "Fine Woodworking: showed some issues after 90 minutes of water. Australian Wood Review: acetone ruined every Osmo sample, and it was the least scratch-resistant. Peak Oak: slight orange marks in its stain tests.",
+          "value": "Fine Woodworking: fine after 90 minutes of water, but showed some issues after that. Australian Wood Review: acetone ruined every Osmo sample, and it was the least scratch-resistant. Peak Oak: slight orange marks after its 2-hour stain test, and washing-up liquid left a greenish mark after 48 hours.",
           "unit": null,
           "source": "https://www.finewoodworking.com/2024/06/24/testing-hard-wax-oil-finishes",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils",
             "https://www.peakoak.co.uk/guides/best-oak-floor-finishes-the-definitive-test/"
@@ -815,7 +827,8 @@
           "caveat": {
             "text": "Fine Woodworking and Australian Wood Review tested Osmo Polyx-Oil Original, not the US High Solid version compared here.",
             "source": "https://www.woodreview.com.au/tools-and-equipment/tried-and-tested-8-hardwax-oils"
-          }
+          },
+          "retrieved": "2026-12-13"
         }
       },
       "reviewSummary": null
@@ -2644,10 +2657,11 @@
           "verified": true
         },
         "tintOptions": {
-          "value": "At least Clear, Light Brown and Dark Brown (Rockler). Briwax's full US color list is on briwax.com and hasn't been checked yet.",
+          "value": "At least Clear, Light Brown and Dark Brown (Rockler, $39.99 each for 16 oz). Briwax's full US color list is on briwax.com and hasn't been checked yet.",
           "unit": null,
           "source": "https://www.rockler.com/briwax-original-formula",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "odor": {
           "value": "\"Moderate Aromatic\"; contains 60–90% toluene (US safety data sheet, 2017).",

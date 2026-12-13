@@ -53,3 +53,18 @@ Zinsser's data sheet values spot-checked (grits, coats, sheen, tinting): they ma
 - Cost verdict: still no winner (Fiddes $0.22 at its sale price sits inside Bulls Eye's $0.21–$0.32).
 
 **Result unchanged:** Zinsser 1 (coats), others 0 → Best Overall Zinsser Bulls Eye. 0 "Not verified yet" labels.
+
+## Hard Wax Oil: review-based values re-checked
+
+The four independent tests (Australian Wood Review's 8-oil test and Fiddes review, Fine Woodworking 2024, Peak Oak) were re-opened and every quoted claim compared. All match except Peak Oak:
+- **Correction:** the site said Peak Oak found "no marks" on Rubio. That is true only of its 2-hour test. In its **48-hour test, washing-up liquid left a dark stain on Rubio that stayed visible**, and a greenish mark on Osmo; Fiddes stayed completely stain-free, and Peak Oak names Fiddes (with Blanchon) its best floor finish.
+- **Verdict change (Q for the team): durability now goes to Fiddes** (was a Fiddes/Rubio tie). The tie rested on "the two strongest tests split"; with Peak Oak correctly read, the third test favors Fiddes. Medium-low confidence; the text says the tests disagree. **New tally: Rubio 5, Fiddes 4, Osmo 2: Best Overall still Rubio.** Revert by setting `verdicts.durability.winner` back to `"tie"` if you disagree.
+- Osmo's Fine Woodworking water result reworded: "fine after 90 minutes, some issues after that" (the old text said issues *after 90 minutes*).
+- Osmo cure time: "other Osmo documents say 2–4 weeks" removed from the value and verdict: no source for it was cited.
+- Flooring Around (low-weight caveat on Rubio durability) now shows a bot check, so it was not re-checked; left as is.
+- All Hard Wax Oil values are now verified (0 "Not verified yet" labels).
+
+## Wax Polish
+
+- Briwax colors (Clear, Light Brown, Dark Brown) confirmed on Rockler's page. Verified.
+- **Still "Not verified yet" (4 values: sanding grit, application, drying time, coats):** they come from Rustins' 2019 sheet for the UK version of the same formula. Briwax International's own US directions are on briwax.com, which blocks automated requests. A search found only retailer copies of the UK directions, which disagree on drying time (1 minute vs 15–20 minutes). **Q (Gabriel): open https://briwax.com/product/briwax-original-16oz/ in a browser and send the directions, colors and sizes.**
