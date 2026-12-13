@@ -68,3 +68,26 @@ The four independent tests (Australian Wood Review's 8-oil test and Fiddes revie
 
 - Briwax colors (Clear, Light Brown, Dark Brown) confirmed on Rockler's page. Verified.
 - **Still "Not verified yet" (4 values: sanding grit, application, drying time, coats):** they come from Rustins' 2019 sheet for the UK version of the same formula. Briwax International's own US directions are on briwax.com, which blocks automated requests. A search found only retailer copies of the UK directions, which disagree on drying time (1 minute vs 15–20 minutes). **Q (Gabriel): open https://briwax.com/product/briwax-original-16oz/ in a browser and send the directions, colors and sizes.**
+
+## Which Finish price ranges (`finishes.json`)
+
+All nine price ranges were snapshots from Walmart, Zoro and Ace, which refuse automated requests, so they could not be checked. They were replaced with prices from pages that open (Home Depot product pages and the verified prices in `products.json`), all checked 12/13 and now `verified: true`:
+
+| Finish type | Was | Now |
+|---|---|---|
+| Hard wax oil | $59–$186 per liter | same (Osmo source changed from Rockler to Tools for Working Wood) |
+| Wax polish | about $30 per 16 oz tin | $17.50 (Fiddes Supreme, 400 ml) to $39.99 (Briwax Original, 16 oz) |
+| Polyurethane | $15–$19 per quart | $16–$27 per quart (oil-based $16–$19, water-based $25–$27) |
+| Penetrating oil | $8–$51 per quart | $16–$28 per quart for boiled linseed and Danish oils; pure tung costs more (about $58 a quart in one listing) |
+| Cutting board oil | $9–$13 per 12 oz | about $13 per 12 oz (Howard) |
+| Exterior oil | $43–$60 per gallon | $47–$62 per gallon for store brands; premium oils cost far more (Fiddes $145 per 2.5 L) |
+| Spar varnish | $23–$32 per quart | $28–$30 per quart |
+| Lacquer | $27–$37 per quart | about $23 per quart (Watco brushing lacquer) |
+| Shellac | $28–$33 per quart | about $32 per quart (Zinsser Bulls Eye); Fiddes $19 a litre on sale |
+
+## Link check (all 116 external URLs in the data files, 12/13)
+
+108 open. Not counted as broken:
+- **Removed:** a Craftsman Hardware (Australia) Fiddes listing, one of ten general sources on the hard wax oil card, now returns 404.
+- Refuse automated requests but are real pages (worth one click in a browser): briwax.com, archipro.co.nz, learn.kregtool.com, canadianwoodworking.com.
+- popularwoodworking.com (3 sources on the Which Finish page) now redirects to www.popularwoodworking.com, which this environment doesn't allow, so they weren't checked.
