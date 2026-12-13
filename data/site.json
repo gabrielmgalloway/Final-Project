@@ -47,7 +47,7 @@
     "mainNav": "Main",
     "menu": "Menu",
     "finishTypes": "Finish types",
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "Last updated: {date}",
     "winner": "Winner: {name}",
     "tie": "Tie",
     "notApplicable": "N/A for this product type",
