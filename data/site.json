@@ -1,7 +1,7 @@
 {
   "siteName": "Grain & Finish",
   "tagline": "Honest comparisons of premium wood finishes.",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-13",
   "nav": [
     {
       "label": "Home",
@@ -47,7 +47,7 @@
     "mainNav": "Main",
     "menu": "Menu",
     "finishTypes": "Finish types",
-    "lastUpdated": "Last updated: {date}",
+    "lastUpdated": "2026-12-13",
     "winner": "Winner: {name}",
     "tie": "Tie",
     "notApplicable": "N/A for this product type",
@@ -298,7 +298,7 @@
       "heading": "Where our information comes from",
       "paragraphs": [
         "Every spec, price and claim on this site comes from a public source: the manufacturer's product page or technical data sheet, a retailer listing, or an established woodworking publication. Each value links to its source.",
-        "We're still checking values against their sources. Until a value has been checked, it carries a \"Not verified yet\" label. When a manufacturer doesn't publish a figure, we say \"Not published\" instead of guessing.",
+        "Every value is checked against its source, and the date we checked it is kept with the data. If a value hasn't been checked yet, it carries a \"Not verified yet\" label. When a manufacturer doesn't publish a figure, we say \"Not published\" instead of guessing.",
         "Prices change often and differ between stores, so treat them as a guide and check the current price before you buy."
       ],
       "allSourcesLabel": "All sources used on this site ({count})"

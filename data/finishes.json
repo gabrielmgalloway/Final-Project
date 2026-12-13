@@ -37,10 +37,11 @@
         "value": "About $59–$186 per liter, depending on brand (Fiddes is lowest, Rubio Monocoat highest)",
         "sources": [
           "https://fiddesusa.com/shop/floor-finishes/hard-wax-oil/",
-          "https://www.rockler.com/osmo-polyx-oil-clear-satin-3043-0-75l",
+          "https://toolsforworkingwood.com/store/item/OS-PX3043.XX",
           "https://www.rubiomonocoatusa.com/products/oil-plus-2c-1-3l"
         ],
-        "verified": false
+        "verified": true,
+        "retrieved": "2026-12-13"
       },
       "pickerTags": [
         "tabletops",
@@ -97,11 +98,13 @@
         "note": "Re-wax and buff from time to time."
       },
       "priceRange": {
-        "value": "About $30 for a 16 oz tin",
+        "value": "About $17.50 for a 400 ml tin (Fiddes Supreme) to $39.99 for a 16 oz tin (Briwax Original)",
         "sources": [
-          "https://www.walmart.com/ip/Briwax-Original-Furniture-Wax-16-Oz-Clear/751557038"
+          "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "https://www.rockler.com/briwax-original-formula"
         ],
-        "verified": false
+        "verified": true,
+        "retrieved": "2026-12-13"
       },
       "pickerTags": [
         "furniture"
@@ -145,13 +148,14 @@
         "note": "Little upkeep until it wears through; then the whole area is usually sanded and recoated."
       },
       "priceRange": {
-        "value": "About $15–$19 per quart",
+        "value": "About $16–$27 per quart (oil-based about $16–$19, water-based about $25–$27)",
         "sources": [
-          "https://www.walmart.com/ip/17300097",
-          "https://www.homedepot.com/p/311622305",
-          "https://www.acehardware.com/p/13114"
+          "https://www.homedepot.com/p/BEHR-PREMIUM-1-qt-Satin-Clear-Fast-Drying-Oil-Based-Interior-Polyurethane-B710004/311622309",
+          "https://www.homedepot.com/p/Varathane-1-qt-Clear-Satin-Oil-Based-Interior-Polyurethane-341720/305583791",
+          "https://www.homedepot.com/p/Varathane-1-qt-Clear-Gloss-Water-Based-Interior-Polyurethane-200041H/100193658"
         ],
-        "verified": false
+        "verified": true,
+        "retrieved": "2026-12-13"
       },
       "pickerTags": [
         "tabletops",
@@ -199,13 +203,15 @@
         "note": "Reapply periodically as the surface dulls."
       },
       "priceRange": {
-        "value": "About $8–$51 per quart (boiled linseed cheapest, pure tung most expensive)",
+        "value": "About $16–$28 per quart for boiled linseed oil and Danish oils; pure tung oil costs more (about $58 a quart in one Home Depot listing)",
         "sources": [
-          "https://www.walmart.com/ip/17208798",
-          "https://www.woodcraft.com/products/watco-danish-oil-solvent-based",
-          "https://www.zoro.com/old-masters-1-qt-100-pure-tung-oil-90004/i/G702451923/"
+          "https://www.homedepot.com/p/Klean-Strip-1-qt-Boiled-Linseed-Oil-QKLO146/315435742",
+          "https://www.rockler.com/watco-danish-oil-finish",
+          "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
+          "https://www.homedepot.com/p/Wudkey-2-Quart-Natural-Pure-Tung-Oil-in-White-Bucket-for-Wood-Finishing-Food-Grade-Safe-Countertop-Maintenance-Oil-BQ2M82-6/336848788"
         ],
-        "verified": false
+        "verified": true,
+        "retrieved": "2026-12-13"
       },
       "pickerTags": [
         "furniture",
@@ -248,12 +254,13 @@
         "note": "Reapply regularly, especially after washing."
       },
       "priceRange": {
-        "value": "About $9–$13 for a 12 oz bottle",
+        "value": "About $13 for a 12 oz bottle",
         "sources": [
-          "https://flooranddecor.com/wood-cleaner--wood-laminate-installation-materials/howard-butcher-block-conditioner-100031335.html",
-          "https://www.acehardware.com/p/1409085"
+          "https://www.homedepot.com/p/Howard-12-Oz-Clear-Liquid-Interior-Butcher-Block-Cutting-Board-Oil-BBB012/202500132",
+          "https://www.homedepot.com/p/Howard-12-oz-Clear-Hardwax-Mineral-Butcher-Block-Oil-Conditioner-BBC012/202097756"
         ],
-        "verified": false
+        "verified": true,
+        "retrieved": "2026-12-13"
       },
       "pickerTags": [
         "food-contact"
@@ -297,12 +304,14 @@
         "note": "Plan to re-oil every two to three years."
       },
       "priceRange": {
-        "value": "About $43–$60 per gallon",
+        "value": "About $47–$62 per gallon for store brands; premium oils such as those we compare cost far more (Fiddes is $145 for 2.5 L)",
         "sources": [
-          "https://www.walmart.com/ip/7085952490",
-          "https://www.walmart.com/ip/149115096"
+          "https://www.homedepot.com/p/Preserva-Wood-1-Gal-Clear-100-VOC-Oil-Based-Penetrating-Exterior-Stain-and-Sealer-20101/202521243",
+          "https://www.homedepot.com/p/Watco-1-gal-Clear-Oil-Exterior-Wood-Finish-2-Pack-67732/204803633",
+          "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/"
         ],
-        "verified": false
+        "verified": true,
+        "retrieved": "2026-12-13"
       },
       "pickerTags": [
         "outdoor"
@@ -345,12 +354,13 @@
         "note": "Touch up or refinish every few years; sand where it has flaked."
       },
       "priceRange": {
-        "value": "About $23–$32 per quart",
+        "value": "About $28–$30 per quart",
         "sources": [
-          "https://www.walmart.com/ip/Minwax-Helmsman-Spar-Urethane-Indoor-Outdoor-Wood-Finish-Quart-Gloss/17253537",
-          "https://www.walmart.com/ip/17300104"
+          "https://www.homedepot.com/p/BEHR-PREMIUM-1-qt-Satin-Clear-Oil-Based-Interior-Exterior-Spar-Urethane-Wood-Sealer-B720004/311624740",
+          "https://www.homedepot.com/p/Varathane-1-qt-Clear-Satin-Oil-Based-Exterior-Spar-Urethane-9341H/100141869"
         ],
-        "verified": false
+        "verified": true,
+        "retrieved": "2026-12-13"
       },
       "pickerTags": [
         "outdoor"
@@ -390,12 +400,12 @@
         "note": "Scratches can be blended in with a fresh coat."
       },
       "priceRange": {
-        "value": "About $27–$37 per quart (brushing lacquer)",
+        "value": "About $23 per quart (brushing lacquer)",
         "sources": [
-          "https://www.walmart.com/ip/46652083",
-          "https://www.walmart.com/ip/Deft-Interior-Lacquer-Clear-Wood-Finish/27398054"
+          "https://www.homedepot.com/p/Watco-1-qt-Clear-Satin-Lacquer-Wood-Finish-63241/305562539"
         ],
-        "verified": false
+        "verified": true,
+        "retrieved": "2026-12-13"
       },
       "pickerTags": [
         "furniture",
@@ -436,12 +446,13 @@
         "note": "Touch up marks as they happen."
       },
       "priceRange": {
-        "value": "About $28–$33 per quart",
+        "value": "About $32 per quart (Zinsser Bulls Eye); Fiddes Transparent Polish is $19 a litre on sale",
         "sources": [
-          "https://www.walmart.com/ip/442828463",
-          "https://www.zoro.com/zinsser-bulls-eye-clear-shellac-flat-quart-304h/i/G311897495/"
+          "https://www.homedepot.com/p/Zinsser-1-qt-Clear-Shellac-Traditional-Interior-Finish-and-Sealer-00304H/100203332",
+          "https://fiddesusa.com/shop/wood-finishes/shellac-polish/transparent-polish/"
         ],
-        "verified": false
+        "verified": true,
+        "retrieved": "2026-12-13"
       },
       "pickerTags": [
         "furniture"
