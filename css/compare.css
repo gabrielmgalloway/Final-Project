@@ -61,6 +61,9 @@
 .compare-table thead th { border-bottom: 2px solid var(--color-heading); color: var(--color-heading); }
 .compare-table tbody th { width: 16%; color: var(--color-heading); }
 .compare-table .status-label { white-space: nowrap; }
+.compare-table-hint { margin: 0 0 var(--space-2); color: var(--color-muted); font-size: var(--font-size-small); }
+/* Keep the spec names in view while the brands scroll past. */
+.compare-table tbody th, .compare-table thead th:first-child { position: sticky; left: 0; z-index: 1; background: var(--color-bg, #fff); }
 
 /* One dropdown per criterion */
 .criterion { border-bottom: 1px solid var(--color-border); }

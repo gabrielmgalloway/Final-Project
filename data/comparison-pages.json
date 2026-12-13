@@ -9,6 +9,7 @@
     "tableHeading": "Quick comparison",
     "tableCaption": "Key specs for each brand, side by side",
     "tableSpecHeader": "Spec",
+    "tableScrollHint": "This table has {n} brands. Swipe or scroll it sideways to see them all →",
     "tableCriteria": [
       "cost",
       "dryTimeHours",

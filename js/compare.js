@@ -125,9 +125,16 @@
         el("thead", null, [head]),
         el("tbody", null, body)
       ]);
-      return section("table-heading", text.tableHeading, [
-        el("div", { className: "compare-table-wrap", tabindex: "0", role: "region", "aria-label": text.tableCaption }, [table])
-      ]);
+      var wrap = el("div", { className: "compare-table-wrap", tabindex: "0", role: "region", "aria-label": text.tableCaption }, [table]);
+      // On narrow screens the table scrolls sideways; say so, or people only see the first brand.
+      var hint = text.tableScrollHint ? el("p", { className: "compare-table-hint", text: GF.fill(text.tableScrollHint, { n: prods.length }) }) : null;
+      if (hint) {
+        hint.hidden = true;
+        var checkHint = function () { hint.hidden = wrap.scrollWidth <= wrap.clientWidth + 1; };
+        window.addEventListener("resize", checkHint);
+        requestAnimationFrame(checkHint);
+      }
+      return section("table-heading", text.tableHeading, [hint, wrap].filter(Boolean));
     }
 
     function criterionDropdowns(category, prods, byId) {
