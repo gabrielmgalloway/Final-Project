@@ -199,7 +199,7 @@
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "We can't pick a winner on cost. Fiddes is $19.00 per 1 L on sale (regular $40.00). Watco is about $19–$26 per quart in the retailer listings we saw, which is about $21–$27 per litre. Rustins has no US price. None of these prices are verified, and Watco gives no coverage figure, so we can't work out a cost per sq ft."
+          "explanation": "We can't pick a winner on cost. Fiddes is $19.00 per 1 L on sale (regular $40.00). Watco is $21.00–$27.99 per quart (about $22–$30 per litre). Rustins isn't sold in the US that we could find. Watco gives no coverage figure, so we can't compare cost per sq ft, and the Fiddes price is a sale price."
         },
         "sandingGrit": {
           "winner": null,
@@ -215,7 +215,7 @@
         },
         "cureTimeDays": {
           "winner": null,
-          "explanation": "Watco says about 3 days (Rust-Oleum product support, in an answer on a Home Depot listing). Fiddes and Rustins publish no cure time, so there is nothing to compare."
+          "explanation": "Rust-Oleum Product Support says Watco fully cures in about 3 days. Fiddes and Rustins publish no cure time, so there is nothing to compare."
         },
         "coats": {
           "winner": "watco-danish-oil",
@@ -223,15 +223,15 @@
         },
         "abrasionBetweenCoats": {
           "winner": null,
-          "explanation": "None of the three makers says anything about sanding between coats."
+          "explanation": "Watco and Rustins both skip sanding between coats (Watco goes on wet after 15 minutes; Rustins removes nibs on the last coat with a scouring pad while oiling). Fiddes doesn't say. Not sanding isn't clearly better or worse, so we pick no winner."
         },
         "coverage": {
           "winner": "fiddes-danish-oil",
-          "explanation": "Fiddes claims 20–24 sq m per litre per coat and Rustins about 14. Watco gives no figure (its data sheet says coverage varies with the wood), so it can't be compared. These are the makers' own claims."
+          "explanation": "Fiddes claims 20–24 sq m per litre per coat and Rustins about 14. Rust-Oleum gives no figure for Watco (its data sheet says coverage varies with the wood; a Home Depot listing's \"covers up to 550 sq. ft.\" isn't Rust-Oleum's claim), so it can't be compared. These are the makers' own claims."
         },
         "sheenLevels": {
           "winner": "tie",
-          "explanation": "Fiddes calls its finish low sheen and Rustins satin (low lustre). Rust-Oleum says Watco is low sheen with a hand-rubbed look. All three give one low-sheen finish."
+          "explanation": "Fiddes calls its finish low sheen and Rustins satin (low lustre). Rust-Oleum Product Support calls Watco low sheen with a hand-rubbed look (Fine Woodworking's 2006 test found it flat). All three give one low-sheen finish, so it's a tie."
         },
         "tintOptions": {
           "winner": "watco-danish-oil",
@@ -239,7 +239,7 @@
         },
         "odor": {
           "winner": null,
-          "explanation": "Fiddes' safety data sheet says \"characteristic\" and Watco's says \"solvent like\"; several Home Depot reviewers say Watco's smell is strong and lingers. Rustins' data sheet doesn't describe the odor. These aren't comparable descriptions, so we pick no winner."
+          "explanation": "The safety data sheets say \"characteristic\" (Fiddes), \"paraffinic\" (Rustins) and \"solvent like\" (Watco); Home Depot reviewers mostly call Watco's smell slight or noticeable. These descriptions can't be ranked, so we pick no winner."
         },
         "sandingScratches": {
           "winner": null,
@@ -247,7 +247,7 @@
         },
         "easeOfApplication": {
           "winner": null,
-          "explanation": "Home Depot reviewers call Watco easy and \"foolproof\", but we found no independent reviews or tests of Fiddes or Rustins Danish Oil, so Watco isn't shown to be ahead. We pick no winner."
+          "explanation": "Home Depot reviewers mostly call Watco easy to apply, but we found no independent reviews or tests of Fiddes or Rustins Danish Oil, so Watco isn't shown to be ahead. We pick no winner."
         },
         "aesthetics": {
           "winner": null,
@@ -944,7 +944,8 @@
           "value": "$19.00 per 1 L (on sale from $40.00); about $0.07–$0.09 per sq ft per coat, or about $0.22–$0.26 for 3 coats",
           "unit": null,
           "source": "https://fiddesusa.com/shop/wood-finishes/oils/danish-oil/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "150 grit when renovating; no grit is given for new wood",
@@ -1042,17 +1043,17 @@
       "note": "Rustins is a UK maker. Its site says online ordering is unavailable, so there is no US price.",
       "specs": {
         "cost": {
-          "value": null,
+          "value": "No US seller found. In the UK it is £14.99 per 500 ml (Town Tools), about £30 per litre, so there is no US cost per sq ft.",
           "unit": null,
-          "source": null,
-          "verified": false,
-          "note": "US price not sourced yet"
+          "source": "https://towntools.co.uk/products/rustins-original-danish-oil-500ml",
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
-          "value": null,
+          "value": "No grit given: bare wood must be clean, smooth, dry and free of wax and dust",
           "unit": null,
-          "source": null,
-          "verified": false
+          "source": "https://www.rustins.ltd/images/files/1135-PDS-Danish%20Oil%20PDS%20Feb%2020.pdf",
+          "verified": true
         },
         "applicationOptions": {
           "value": "Apply liberally with a clean rag or brush, then wipe off the surplus after a few minutes",
@@ -1079,10 +1080,10 @@
           "verified": true
         },
         "abrasionBetweenCoats": {
-          "value": null,
+          "value": "No sanding between coats is given. Any dust nibs on the last coat are removed by applying oil with a fine scouring pad.",
           "unit": null,
-          "source": null,
-          "verified": false
+          "source": "https://www.rustins.ltd/images/files/1135-PDS-Danish%20Oil%20PDS%20Feb%2020.pdf",
+          "verified": true
         },
         "coverage": {
           "value": "About 14 sq m per litre per coat (about 150 sq ft), depending on how absorbent the wood is",
@@ -1103,10 +1104,10 @@
           "verified": true
         },
         "odor": {
-          "value": null,
+          "value": "\"Paraffinic\" per the safety data sheet (about 80% hydrocarbon solvent, under 2% aromatics)",
           "unit": null,
-          "source": null,
-          "verified": false
+          "source": "https://www.rustins.ltd/images/files/1135-SDS-RustinsDanishOilSDS25.pdf",
+          "verified": true
         },
         "sandingScratches": {
           "value": null,
@@ -1561,15 +1562,16 @@
       "note": "Specs are from the standard Watco Danish Oil data sheet (WAT-02, Rev. 050620). Watco also sells a 350 VOC version (WAT-06) with a 2-hour touch time and a 5–10 minute soak, which is not compared. The data sheet says coverage \"varies with type and porosity of wood\", so there is no coverage figure.",
       "specs": {
         "cost": {
-          "value": "About $19–$26 per quart (Natural) in retailer listings seen in a search: $25.99, $21.00 and $19.50. The data sheet gives no coverage figure, so there is no cost per sq ft. I could not open the retailer pages from here.",
+          "value": "$21.00–$27.99 per quart (Natural): $21.00 at Highland Woodworking, $21.09 at ThePaintStore.com, $27.99 at Rockler. Rust-Oleum gives no coverage figure, so there is no cost per sq ft.",
           "unit": null,
           "source": null,
           "sources": [
-            "https://www.rockler.com/watco-danish-oil-finish",
             "https://www.highlandwoodworking.com/watco-danish-oil-quart-1.aspx",
-            "https://thepaintstore.com/products/watco-danish-oil-quart"
+            "https://thepaintstore.com/products/watco-danish-oil-quart",
+            "https://www.rockler.com/watco-danish-oil-finish"
           ],
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "Start with 120 grit, then 150, 180 and 220",
@@ -1590,13 +1592,15 @@
           "value": "Touch-dry in 6–8 hours; handle after 10 hours; 72 hours before a polyurethane topcoat (at 70–80°F and 50% humidity). More oil goes on after 15 minutes of soaking in.",
           "unit": null,
           "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
-          "verified": true
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "cureTimeDays": {
-          "value": "About 3 days to cure fully (Rust-Oleum product support, in an answer on a Home Depot listing)",
+          "value": "About 3 days to cure fully (Rust-Oleum Product Support, answering a question on a Home Depot listing)",
           "unit": null,
           "source": "https://www.homedepot.com/p/203164638",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coats": {
           "value": "One coat; add more only if needed",
@@ -1605,22 +1609,28 @@
           "verified": true
         },
         "abrasionBetweenCoats": {
-          "value": null,
+          "value": "No sanding between coats: extra coats go on after 15 minutes of soaking in, then are wiped dry",
           "unit": null,
-          "source": null,
-          "verified": false
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true
         },
         "coverage": {
           "value": null,
           "unit": null,
-          "source": null,
-          "verified": false
+          "source": "https://www.rustoleum.com/-/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Watco/WAT-02_Danish_Oil_TDS_1.ashx",
+          "verified": true,
+          "note": "Not published (Rust-Oleum says it varies with the wood)"
         },
         "sheenLevels": {
-          "value": "Low sheen, with a hand-rubbed look (Rust-Oleum's answer on a Home Depot listing)",
+          "value": "Low sheen, \"hand rubbed\" look (Rust-Oleum Product Support, answering a question on a Home Depot listing)",
           "unit": null,
           "source": "https://www.homedepot.com/p/203164638",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13",
+          "caveat": {
+            "text": "Fine Woodworking's 2006 test found it dried to a flat finish.",
+            "source": "https://www.finewoodworking.com/2006/08/01/watco-natural-danish-oil-review"
+          }
         },
         "tintOptions": {
           "value": "Natural plus 8 colors: Golden Oak, Cherry, Black Walnut, Fruit Wood, Light Walnut, Red Mahogany, Dark Walnut and Medium Walnut (Red Mahogany is not made in the gallon size)",
@@ -1637,7 +1647,7 @@
           "source": "https://www.rustoleum.com/MSDS/ENGLISH/65751.PDF",
           "verified": true,
           "caveat": {
-            "text": "Several Home Depot reviewers say the smell is strong and lingers.",
+            "text": "Home Depot reviewers who mention the smell mostly call it slight or noticeable and advise good ventilation (first page of reviews, 12/13; many were collected in a promotion).",
             "source": "https://www.homedepot.com/p/reviews/Watco-1-Pint-Danish-Oil-in-Natural-265503/203164644/1"
           }
         },
@@ -1648,10 +1658,11 @@
           "verified": false
         },
         "easeOfApplication": {
-          "value": "Home Depot reviewers call it easy and \"foolproof\"; one warns that waiting too long to wipe off the second coat leaves it gummy.",
+          "value": "Home Depot reviewers mostly call it easy to apply; one calls it \"nearly foolproof\". Many of these reviews were collected in a promotion.",
           "unit": null,
           "source": "https://www.homedepot.com/p/reviews/Watco-1-Pint-Danish-Oil-in-Natural-265503/203164644/1",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "aesthetics": {
           "value": null,
@@ -1663,7 +1674,7 @@
           "value": "A 2006 Fine Woodworking review of Watco alone rated its water resistance poor, on an older formula.",
           "unit": null,
           "source": "https://www.finewoodworking.com/2006/08/01/watco-natural-danish-oil-review",
-          "verified": false
+          "verified": true
         }
       },
       "reviewSummary": null
