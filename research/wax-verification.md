@@ -114,7 +114,7 @@ The site is for US buyers (Fiddes USA). The compared product, Rustins' **Briwax 
 
 ---
 
-## 6. DECIDED 12/13 (Gabriel): switch to US Briwax Original
+## 6. DECIDED 12/13 (Gabriel): switch to US Briwax Original — APPLIED to products.json 12/13 (Gabriel's session, at Gabriel's request, standing in for Gavin)
 
 Gabriel decided the Wax Polish comparison uses **US Briwax Original** (Briwax International, Inc.), the product US buyers can buy, instead of Rustins' UK Briwax Wax Polish. **Gavin's Claude Code: replace `briwax-wax-polish` in `products.json` with the entry below** (suggested id `briwax-original-us`), and use these verdicts.
 

@@ -107,76 +107,76 @@
       ],
       "bestOverall": {
         "productId": "fiddes-supreme-wax-polish",
-        "reason": "Fiddes Supreme Wax Polish wins the most criteria: 3, against none for Briwax.",
-        "summary": "Fiddes wins 3 criteria: drying time, number of coats and ease of application (a low-confidence call from Fine Woodworking's test, which used Briwax's older Original). Aesthetics is a tie, 3 criteria don't apply to a wax polish, and 8 have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data. Briwax has no US price we could source.",
+        "reason": "Fiddes Supreme Wax Polish wins the most criteria: 2, against none for Briwax Original.",
+        "summary": "Fiddes Supreme wins the two criteria where the products clearly differ: it's much milder-smelling than Briwax Original, which is mostly toluene, and Fine Woodworking found it easier to apply evenly. On drying time, coats and looks the two are close or can't be compared.",
         "runnersUp": []
       },
       "showHwoBox": false,
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "We can't compare cost yet, because Briwax has no US price we could source. Fiddes costs $17.50 for 400 ml, or about $0.25 per sq ft per coat at its stated coverage."
+          "explanation": "Fiddes is $17.50 per 400 ml, about $0.25 per sq ft per coat. Briwax Original is $39.99 per 16 oz tin but publishes no coverage figure, so the two can't be compared per square foot."
         },
         "sandingGrit": {
           "winner": null,
-          "explanation": "Fiddes gives grit steps (120, then 180–220). Briwax gives no grit number: its data sheet only says the surface must be smooth, clean and dry. There is nothing to compare."
+          "explanation": "Fiddes gives grit steps (120, then 180–220). Briwax only says the surface must be clean and dry. There's nothing to rank."
         },
         "applicationOptions": {
           "winner": null,
-          "explanation": "Both go on with a cloth and are buffed off. Fiddes also lists a brush or sponge; Briwax's page mentions 0000 steel wool. Briwax's data sheet adds that it isn't recommended for dining tables, kitchen worktops or wet areas; Fiddes says nothing either way. We don't pick a winner."
+          "explanation": "Both go on with a cloth and are buffed off. Fiddes also lists a brush or sponge; Briwax also 0000 steel wool. Neither is clearly better."
         },
         "dryTimeHours": {
-          "winner": "fiddes-supreme-wax-polish",
-          "explanation": "Fiddes says to buff after about 3 minutes. Briwax says to wait 10 minutes before buffing, and 15–20 minutes before a second coat."
+          "winner": null,
+          "explanation": "Fiddes says to buff after about 3 minutes. Briwax says only \"quick drying\" and gives no time, and Fine Woodworking found both dry fast. There's no figure to compare."
         },
         "cureTimeDays": {
           "winner": "n/a",
-          "explanation": "A wax polish is buffed within minutes (Fiddes after about 3, Briwax after 10), so it has no cure stage to compare."
+          "explanation": "A wax polish is buffed within minutes, so it has no cure stage to compare."
         },
         "coats": {
-          "winner": "fiddes-supreme-wax-polish",
-          "explanation": "Fiddes needs 1 coat, with more only to deepen the color and sheen. Briwax says 2 are usually enough."
+          "winner": "tie",
+          "explanation": "Both say one coat is usually enough, with more for a deeper color or a higher sheen."
         },
         "abrasionBetweenCoats": {
           "winner": "n/a",
-          "explanation": "Both are applied and buffed, not sanded between coats, so this doesn't apply to a wax polish. (Fiddes lists fine wire wool as a way to apply it, and Briwax's page mentions 0000 steel wool as an applicator.)"
+          "explanation": "Neither is sanded between coats, so this doesn't apply to a wax polish."
         },
         "coverage": {
           "winner": null,
-          "explanation": "Fiddes claims 172 sq ft per litre. Briwax's data sheet lists coverage as N/A, so there is nothing to compare."
+          "explanation": "Fiddes claims 172 sq ft per litre. Briwax gives no coverage figure, so there's nothing to compare."
         },
         "sheenLevels": {
           "winner": null,
-          "explanation": "Briwax gives a satin sheen. Fiddes lists no fixed levels and says you buff to the sheen you want. We can't call either one better."
+          "explanation": "Briwax gives a high luster; Fiddes is buffed to the sheen you want. Neither is better."
         },
         "tintOptions": {
           "winner": null,
-          "explanation": "Fiddes has clear plus 7 shades. Briwax's product page lists 16 shades, but its own data sheet says only Clear and Black. Because its pages disagree, we don't pick a winner."
+          "explanation": "Fiddes has clear plus 7 shades. Briwax's full US color list hasn't been checked yet, so we don't pick a winner."
         },
         "odor": {
-          "winner": null,
-          "explanation": "Fiddes calls its wax virtually odour free, but Fine Woodworking's wax test found \"a fairly strong mineral spirits smell\". The same test called Briwax Original the strongest-smelling wax, from its toluene, but the current Briwax Wax Polish is a reformulated product and Rustins' data sheet for it lists no ingredients, so we can't say whether the toluene is still there. No winner yet."
+          "winner": "fiddes-supreme-wax-polish",
+          "explanation": "Briwax Original is 60–90% toluene, and Fine Woodworking called it \"the strongest smelling wax\". Fiddes is toluene-free with only 5–10% aromatics. It isn't odorless, though: Fine Woodworking found \"a fairly strong mineral spirits smell\"."
         },
         "sandingScratches": {
           "winner": "n/a",
-          "explanation": "A wax polish is usually applied over an existing finish or to refresh one, not as the first coat on freshly sanded wood, so sanding scratches aren't a property of the wax."
+          "explanation": "A wax polish usually goes over an existing finish or refreshes one, so sanding scratches aren't a property of the wax."
         },
         "easeOfApplication": {
           "winner": "fiddes-supreme-wax-polish",
-          "explanation": "Fine Woodworking's wax test found Fiddes easy to buff out as long as the coat was thin, and Briwax Original hard to apply evenly, so buffing took more effort. Low confidence: the test used Briwax Original, the predecessor of the Briwax Wax Polish compared here."
+          "explanation": "Fine Woodworking tested both: Fiddes was \"easy to buff out as long as the coating was thin\", while Briwax Original was \"hard to apply evenly, which meant that buffing out took more effort\"."
         },
         "aesthetics": {
           "winner": "tie",
-          "explanation": "Fine Woodworking's wax test found no substantial difference in the final appearance of the test boards. (It tested Briwax Original.)"
+          "explanation": "Fine Woodworking's wax test found no substantial difference in the final appearance of the test boards."
         },
         "durability": {
           "winner": null,
-          "explanation": "Fine Woodworking's wax test did not test durability, and we found no other comparative test, so we pick no winner."
+          "explanation": "Fine Woodworking's wax test didn't test durability, and we found no other comparative test, so we pick no winner."
         }
       },
       "products": [
         "fiddes-supreme-wax-polish",
-        "briwax-wax-polish"
+        "briwax-original-us"
       ]
     },
     {
@@ -827,10 +827,10 @@
       "retrieved": "2026-12-07",
       "specs": {
         "cost": {
-          "value": "$17.50 per 400 ml and $98.50 per 5 L; about $0.25 per sq ft per coat for the 400 ml (about $0.11 for the 5 L), at the stated coverage",
+          "value": "$17.50 per 400 ml and $98.50 per 5 L; about $0.25 per sq ft per coat for the 400 ml (about $0.11 for the 5 L), at the stated coverage (checked 2026-12-12)",
           "unit": null,
           "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
-          "verified": false
+          "verified": true
         },
         "sandingGrit": {
           "value": "Sand in stages: 120 grit, then 180–220 grit",
@@ -893,12 +893,16 @@
         "odor": {
           "value": "\"Virtually odour free\" (Fiddes' claim); toluene-free and low aromatic",
           "unit": null,
-          "source": "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+          "source": null,
           "verified": true,
           "caveat": {
-            "text": "Fine Woodworking's wax test found \"a fairly strong mineral spirits smell\", which doesn't match the \"virtually odour free\" claim.",
+            "text": "Fine Woodworking's wax test found \"a fairly strong mineral spirits smell\". Fiddes' safety data sheet (2017) gives the odour as \"Characteristic\": mostly hydrotreated naphtha (60–100%), with only 5–10% aromatics and no toluene.",
             "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best"
-          }
+          },
+          "sources": [
+            "https://fiddesusa.com/shop/wood-finishes/wax/supreme-wax-polish/",
+            "https://www.wood-finishes-direct.com/datasheets/fiddes-wax/SupremeWaxPolishSDS.pdf"
+          ]
         },
         "sandingScratches": {
           "value": null,
@@ -912,135 +916,13 @@
           "value": "Fine Woodworking's wax test: easy to buff out as long as the coat was thin.",
           "unit": null,
           "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best",
-          "verified": false
+          "verified": true
         },
         "aesthetics": {
           "value": "Fine Woodworking's wax test found no substantial difference in the final appearance of the test boards.",
           "unit": null,
           "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best",
-          "verified": false
-        },
-        "durability": {
-          "value": null,
-          "unit": null,
-          "source": null,
-          "verified": false,
-          "note": "No independent test found"
-        }
-      },
-      "reviewSummary": null
-    },
-    "briwax-wax-polish": {
-      "brand": "Briwax",
-      "name": "Wax Polish",
-      "productUrl": "https://www.rustins.ltd/briwax/our-products/waxes/briwax-wax-polish",
-      "retrieved": "2026-12-07",
-      "note": "Briwax is made in the UK by Rustins. Rustins lists the older Briwax Original as discontinued, so this is the current product. Its site says online ordering is unavailable, so there is no US price.",
-      "specs": {
-        "cost": {
-          "value": null,
-          "unit": null,
-          "source": null,
-          "verified": false,
-          "note": "US price not sourced yet"
-        },
-        "sandingGrit": {
-          "value": "No grit is given. The surface must be smooth, clean and dry.",
-          "unit": null,
-          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
           "verified": true
-        },
-        "applicationOptions": {
-          "value": "Lint-free cloth worked into the grain (the product page also mentions 0000 steel wool). Not recommended for dining tables, kitchen worktops, or anywhere it will touch water.",
-          "unit": null,
-          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
-          "verified": true
-        },
-        "dryTimeHours": {
-          "value": "Leave 10 minutes before buffing; re-apply after 15–20 minutes if needed (depends on temperature and humidity)",
-          "unit": null,
-          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
-          "verified": true
-        },
-        "cureTimeDays": {
-          "value": null,
-          "unit": null,
-          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
-          "verified": false,
-          "na": true,
-          "note": "A wax polish is buffed within minutes; it has no cure stage."
-        },
-        "coats": {
-          "value": "2 usually enough; more can be added to build the sheen",
-          "unit": null,
-          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
-          "verified": true
-        },
-        "abrasionBetweenCoats": {
-          "value": null,
-          "unit": null,
-          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
-          "verified": false,
-          "na": true,
-          "note": "Applied and buffed, not sanded between coats."
-        },
-        "coverage": {
-          "value": null,
-          "unit": null,
-          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
-          "verified": true,
-          "na": true,
-          "note": "Rustins' own data sheet lists coverage as N/A."
-        },
-        "sheenLevels": {
-          "value": "Satin (long-lasting satin sheen)",
-          "unit": null,
-          "source": "https://www.rustins.ltd/images/files/2867-PDS-BriwaxWaxPolish_PDS25.pdf",
-          "verified": true
-        },
-        "tintOptions": {
-          "value": "The product page lists 16 shades (Clear, Antique Brown, Antique Mahogany, Antique Pine, Black, Dark Oak, Honey, Jacobean, Medium Brown, Old Pine, Rustic Pine, Spanish Mahogany, Teak, Tudor Oak, Walnut, Red Mahogany); the September 2025 data sheet says only Clear and Black",
-          "unit": null,
-          "source": "https://www.rustins.ltd/briwax/our-products/waxes/briwax-wax-polish",
-          "verified": true
-        },
-        "odor": {
-          "value": null,
-          "unit": null,
-          "source": null,
-          "verified": false,
-          "caveat": {
-            "text": "Fine Woodworking found Briwax Original the strongest-smelling wax in its test, from its toluene solvent. The current Briwax Wax Polish is a reformulated product, and Rustins' data sheet for it lists no ingredients, so we can't say whether it still contains toluene.",
-            "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best"
-          }
-        },
-        "sandingScratches": {
-          "value": null,
-          "unit": null,
-          "source": null,
-          "verified": false,
-          "na": true,
-          "note": "A wax polish goes over an existing finish or prepared wood, so sanding scratches aren't a property of the wax."
-        },
-        "easeOfApplication": {
-          "value": "Fine Woodworking found Briwax Original hard to apply evenly, so buffing took more effort.",
-          "unit": null,
-          "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best",
-          "verified": false,
-          "caveat": {
-            "text": "The test used Briwax Original, the predecessor of the Briwax Wax Polish compared here.",
-            "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best"
-          }
-        },
-        "aesthetics": {
-          "value": "Fine Woodworking's wax test found no substantial difference in the final appearance of the test boards.",
-          "unit": null,
-          "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best",
-          "verified": false,
-          "caveat": {
-            "text": "The test used Briwax Original, the predecessor of the Briwax Wax Polish compared here.",
-            "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best"
-          }
         },
         "durability": {
           "value": null,
@@ -2650,6 +2532,122 @@
         }
       },
       "reviewSummary": null
+    },
+    "briwax-original-us": {
+      "brand": "Briwax",
+      "name": "Briwax Original",
+      "productUrl": "https://briwax.com/product/briwax-original-16oz/",
+      "retrieved": "2026-12-12",
+      "note": "The US Briwax, made by Briwax International, Inc. It's a solvent-based blend of beeswax and carnauba wax; its solvent is toluene. (Rustins' UK Briwax Wax Polish is a different, reformulated product that isn't sold in the US.)",
+      "reviewSummary": null,
+      "specs": {
+        "cost": {
+          "value": "$39.99 per 16 oz tin (Rockler, checked 2026-12-12). No cost per sq ft: Briwax publishes no coverage figure.",
+          "unit": null,
+          "source": "https://www.rockler.com/briwax-original-formula",
+          "verified": true
+        },
+        "sandingGrit": {
+          "value": "No grit given: the surface must be clean and dry.",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1751-PDS-Briwax%20Original%20Wax%20Polish_PDS%202019.pdf",
+          "verified": false,
+          "note": "From Rustins' 2019 data sheet for the UK version of the same toluene formula; Briwax International's US directions on briwax.com still need checking."
+        },
+        "applicationOptions": {
+          "value": "Soft lint-free cloth or 0000 steel wool, working with the grain; buff with a lint-free cotton cloth once dry. Not designed for areas that get wet or hot.",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1751-PDS-Briwax%20Original%20Wax%20Polish_PDS%202019.pdf",
+          "verified": false,
+          "note": "From Rustins' 2019 data sheet for the UK version of the same toluene formula; Briwax International's US directions on briwax.com still need checking."
+        },
+        "dryTimeHours": {
+          "value": "\"Quick drying\": buff once dry, and re-apply if needed after a few minutes. No time in minutes is given.",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1751-PDS-Briwax%20Original%20Wax%20Polish_PDS%202019.pdf",
+          "verified": false,
+          "note": "From Rustins' 2019 data sheet for the UK version of the same toluene formula; Briwax International's US directions on briwax.com still need checking."
+        },
+        "cureTimeDays": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false,
+          "na": true,
+          "note": "A wax polish is buffed within minutes; it has no cure stage."
+        },
+        "coats": {
+          "value": "One coat is usually enough; a second gives a higher sheen.",
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1751-PDS-Briwax%20Original%20Wax%20Polish_PDS%202019.pdf",
+          "verified": false,
+          "note": "From Rustins' 2019 data sheet for the UK version of the same toluene formula; Briwax International's US directions on briwax.com still need checking."
+        },
+        "abrasionBetweenCoats": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false,
+          "na": true,
+          "note": "Applied and buffed, not sanded between coats."
+        },
+        "coverage": {
+          "value": null,
+          "unit": null,
+          "source": "https://www.rustins.ltd/images/files/1751-PDS-Briwax%20Original%20Wax%20Polish_PDS%202019.pdf",
+          "verified": false,
+          "note": "Briwax gives no coverage figure (its data sheet says \"N/A\")."
+        },
+        "sheenLevels": {
+          "value": "High luster: \"a higher luster finish faster\" (Rockler); \"one of the highest shines\" in Fine Woodworking's test.",
+          "unit": null,
+          "source": "https://www.rockler.com/briwax-original-formula",
+          "verified": true
+        },
+        "tintOptions": {
+          "value": "At least Clear, Light Brown and Dark Brown (Rockler). Briwax's full US color list is on briwax.com and hasn't been checked yet.",
+          "unit": null,
+          "source": "https://www.rockler.com/briwax-original-formula",
+          "verified": false
+        },
+        "odor": {
+          "value": "\"Moderate Aromatic\"; contains 60–90% toluene (US safety data sheet, 2017).",
+          "unit": null,
+          "source": "https://go.rockler.com/msds/grp11468-briwax-original.PDF",
+          "verified": true,
+          "caveat": {
+            "text": "Fine Woodworking: \"The strongest smelling wax, probably from its toluene solvent.\"",
+            "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best"
+          }
+        },
+        "sandingScratches": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false,
+          "na": true,
+          "note": "A wax polish goes over an existing finish or prepared wood, so sanding scratches aren't a property of the wax."
+        },
+        "easeOfApplication": {
+          "value": "Fine Woodworking found it hard to apply evenly, so buffing out took more effort.",
+          "unit": null,
+          "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best",
+          "verified": true
+        },
+        "aesthetics": {
+          "value": "Fine Woodworking's wax test found no substantial difference in the final appearance of the test boards.",
+          "unit": null,
+          "source": "https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best",
+          "verified": true
+        },
+        "durability": {
+          "value": null,
+          "unit": null,
+          "source": null,
+          "verified": false,
+          "note": "No independent test found"
+        }
+      }
     }
   }
 }
