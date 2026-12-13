@@ -23,3 +23,18 @@ Every sourced value in `products.json` for these finish types was opened with a 
 - Data sheet note: VOC 441–492 g/L (Highland lists 550 g/L, an older figure).
 
 **Result unchanged:** Watco 2 (coats, tint options), Fiddes 1 (coverage), Rustins 0 → Best Overall Watco. All Danish Oil values now verified (0 "Not verified yet" labels).
+
+## Exterior Wood Oil (`exterior-oil`)
+
+All data-sheet values spot-checked against the Fiddes page, Rubio's data sheet and Osmo's US sheets: they match. Prices were opened this time (none could be before):
+- **Fiddes:** $145.00 per 2.5 L. Verified.
+- **Rubio Hybrid Wood Protector:** $174.99 per 1 L, and also $434.99 per 2.5 L (added). Verified.
+- **Osmo UV-Protection Oil Extra:** $45.99 per 0.75 L at Rockler (Rockler opens from this environment). Verified.
+- **Osmo Decking-Oil:** $163.99 per 2.5 L and $52.99–$53.99 per 0.75 L at Tools for Working Wood. **Corrected** from "about $159–$164"; the Lee Valley price was dropped (Lee Valley refuses automated requests, 429). Per sq ft now $0.25–$0.28 per coat.
+- **Osmo Anti-Slip Decking Oil:** $53.99 / $163.99 at Tools for Working Wood; the 2.5 L is now in stock. Verified.
+- Osmo cure time (10–14 days, Osmo UK FAQ), Anti-Slip coverage (24 m²/L) and odor (430 sheet) confirmed. Verified.
+- Decorators Forum review of Fiddes (4.6, "quicker and easier to apply") confirmed. Verified.
+- **Removed (could not be re-checked):** Amazon blocks automated requests (503), so the Amazon reviewer claims ("easy to apply", "extremely yellow") were dropped. Rubio's ease of application now cites the DIY blog ("straightforward and easy", slower than Oil Plus 2C on big projects). The Festool Owners Group page now shows a bot check, so its "almost stink free" quote was dropped from Rubio's odor; Rubio still wins odor on its 0 g/L VOC (the verdict now says VOC isn't the same as smell). **Q:** put either back if you can confirm them in a browser.
+- Cost verdict: still no winner (ranges overlap).
+
+**Result unchanged:** Rubio 4 (coats, tint options, odor, cure time), Fiddes 1 (drying time), Osmo 0 → Best Overall Rubio Monocoat. 0 "Not verified yet" labels.

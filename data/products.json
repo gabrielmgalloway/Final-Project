@@ -293,7 +293,7 @@
       "verdicts": {
         "cost": {
           "winner": null,
-          "explanation": "We don't pick a winner. Fiddes is about $0.67–$0.81 per sq ft for its minimum 3 coats and Rubio about $0.58–$1.17 for its single application. Osmo UV-Protection Oil is about $0.64 for 2 coats and Osmo Decking-Oil about $0.49–$0.57 for 2 coats, both from retail prices seen in a search. Osmo Anti-Slip Decking Oil is about $0.25–$0.28 for its one coat, but it is a top coat that must go over a base coat, so that is only part of the cost of a finished deck. None of the Osmo prices is verified."
+          "explanation": "We don't pick a winner. Fiddes is about $0.67–$0.81 per sq ft for its minimum 3 coats and Rubio about $0.58–$1.17 for its single application. Osmo UV-Protection Oil is about $0.64 for 2 coats and Osmo Decking-Oil about $0.50–$0.55 for 2 coats. Osmo Anti-Slip Decking Oil is about $0.25–$0.28 for its one coat, but it is a top coat that must go over a base coat, so that is only part of the cost of a finished deck. The ranges overlap and coverage depends on the wood, so no product is clearly cheapest."
         },
         "sandingGrit": {
           "winner": null,
@@ -333,7 +333,7 @@
         },
         "odor": {
           "winner": "rubio-monocoat-hybrid-wood-protector",
-          "explanation": "Rubio lists 0 g/L VOC, the lowest possible, and a Festool Owners Group user calls it \"almost stink free\". Osmo's three oils say faint or mild, but list 250–500 g/L VOC (Decking-Oil under 250, UV-Protection Oil under 400, Anti-Slip Decking Oil up to 500). Fiddes doesn't describe odor for this oil. No product can beat 0 g/L, so Rubio wins, with medium confidence."
+          "explanation": "Rubio lists 0 g/L VOC, the lowest possible. Osmo's three oils say faint or mild, but list 250–500 g/L VOC (Decking-Oil under 250, UV-Protection Oil under 400, Anti-Slip Decking Oil up to 500). Fiddes doesn't describe odor for this oil. No product can beat 0 g/L, so Rubio wins, with medium confidence: VOC content isn't the same thing as smell."
         },
         "sandingScratches": {
           "winner": null,
@@ -341,11 +341,11 @@
         },
         "easeOfApplication": {
           "winner": null,
-          "explanation": "A Decorators Forum review (4.6/5) calls Fiddes thinner and \"quicker and easier to apply\", but it needs at least three coats with sanding between. Rubio is one application, but needs a cleaner first and an accelerator mix, and Amazon reviewers call it easy. We found nothing independent on the Osmo oils. The advantages point different ways, so we pick no winner."
+          "explanation": "A Decorators Forum review (4.6/5) calls Fiddes thinner and \"quicker and easier to apply\", but it needs at least three coats with sanding between. Rubio is one application, but needs a cleaner first and an accelerator mix; a DIY blog calls it straightforward and easy but slow on big projects. We found nothing independent on the Osmo oils. The advantages point different ways, so we pick no winner."
         },
         "aesthetics": {
           "winner": null,
-          "explanation": "One blog calls Rubio Hybrid \"the most beautiful exterior wood finish\", while one Amazon reviewer found it \"extremely yellow\". We found nothing independent on how Fiddes or the Osmo oils look. We pick no winner."
+          "explanation": "One DIY blog calls Rubio Hybrid \"the most beautiful exterior wood finish\", but that is one reviewer, and we found nothing independent on how Fiddes or the Osmo oils look. We pick no winner."
         },
         "durability": {
           "winner": null,
@@ -1147,7 +1147,8 @@
           "value": "$145.00 per 2.5 L; about $0.22–$0.27 per sq ft per coat, or about $0.67–$0.81 for the minimum 3 coats",
           "unit": null,
           "source": "https://fiddesusa.com/shop/wood-finishes/exterior-finishes/exterior-high-build-wood-oil/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "120 grit to prepare; then sand lightly with 320 grit after the first coat",
@@ -1219,7 +1220,8 @@
           "value": "A Decorators Forum review (4.6/5) calls it thinner and \"quicker and easier to apply\".",
           "unit": null,
           "source": "https://www.thedecoratorsforum.com/?p=1019784",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "aesthetics": {
           "value": null,
@@ -1244,10 +1246,11 @@
       "retrieved": "2026-12-07",
       "specs": {
         "cost": {
-          "value": "$174.99 per 1 L of oil (colors); the data sheet lists the Part B accelerator as a separate product. About $0.58–$1.17 per sq ft.",
+          "value": "$174.99 per 1 L or $434.99 per 2.5 L (colors; the 2.5 L is offered in fewer colors). The data sheet lists the Part B accelerator as a separate product. About $0.58–$1.17 per sq ft for the one application.",
           "unit": null,
           "source": "https://www.rubiomonocoatusa.com/products/hybrid-wood-protector",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "No final grit is given. To remove an old finish, work up through grits, for example 40, 80, 100, 120 (decks: 40, 60, 80 at most).",
@@ -1309,11 +1312,7 @@
           "value": "Oily. 0 g/L VOC.",
           "unit": null,
           "source": "https://www.rubiomonocoatusa.com/cdn/shop/files/Rubio_Monocoat_Hybrid_Wood_Protector_TDS_English.pdf",
-          "verified": true,
-          "caveat": {
-            "text": "A Festool Owners Group user calls it \"almost stink free\".",
-            "source": "https://festoolownersgroup.com/threads/rubio-hybrid-wood-protector.68462/"
-          }
+          "verified": true
         },
         "sandingScratches": {
           "value": null,
@@ -1322,19 +1321,18 @@
           "verified": false
         },
         "easeOfApplication": {
-          "value": "Amazon reviewers call it easy to apply.",
-          "unit": null,
-          "source": "https://www.amazon.com/Rubio-Monocoat-Hybrid-Protector-Chocolate/dp/B0B4PGMM5R",
-          "verified": false
-        },
-        "aesthetics": {
-          "value": "One blog calls it \"the most beautiful exterior wood finish\"; one Amazon reviewer found it \"extremely yellow\".",
+          "value": "A DIY blog calls application \"straightforward and easy\" (brush on, wait 10 minutes, brush again, wipe off after 5 more), but slower than Rubio's Oil Plus 2C on big projects.",
           "unit": null,
           "source": "https://www.biglivinglittlefootprint.com/rubio-monocoat-hybrid-wood-protector-review/",
-          "verified": false,
-          "sources": [
-            "https://www.amazon.com/Rubio-Monocoat-Hybrid-Protector-Chocolate/dp/B0B4PGMM5R"
-          ]
+          "verified": true,
+          "retrieved": "2026-12-13"
+        },
+        "aesthetics": {
+          "value": "One DIY blog calls it \"the most beautiful exterior wood finish\".",
+          "unit": null,
+          "source": "https://www.biglivinglittlefootprint.com/rubio-monocoat-hybrid-wood-protector-review/",
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "durability": {
           "value": null,
@@ -1687,10 +1685,11 @@
       "note": "Specs are from Osmo's US product sheet (Version 07/18) on a Shopify CDN, plus its international product page. Osmo's own US site now redirects to osmo.de, so the product link is the international page and the sheet should be rechecked against a current Osmo document. Osmo's Decking-Oil, made for decks, is compared as a separate product.",
       "specs": {
         "cost": {
-          "value": "$45.99 per 0.75 L in a Rockler listing seen in a search (about $61 per litre); I found no US price for the 2.5 L can. About $0.32 per sq ft per coat, or about $0.64 for the 2 coats needed for full UV protection, at the stated coverage. I could not open the retailer page from here.",
+          "value": "$45.99 per 0.75 L at Rockler (about $61 per litre); no US price found for the 2.5 L can. About $0.32 per sq ft per coat, or about $0.64 for the 2 coats needed for full UV protection, at the stated coverage.",
           "unit": null,
           "source": "https://www.rockler.com/osmo-uv-protection-oil-0-75l-clear-satin-extra-with-biocides-420",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "No grit is given. Remove old varnish and clean old finishes first; recoating needs no sanding.",
@@ -1720,7 +1719,8 @@
           "value": "About 10–14 days (Osmo UK's figure for all its products)",
           "unit": null,
           "source": "https://osmouk.com/faq/application/what-is-the-curing-time-for-your-products/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coats": {
           "value": "2 coats on raw wood (needed for UV protection factor 12); 1 coat to renovate a clean surface",
@@ -1912,14 +1912,11 @@
       "note": "Specs are from Osmo's US product sheet (Version 07/18) on a Shopify CDN, plus its international product page. Osmo's own US site now redirects to osmo.de, so the product link is the international page and the sheet should be rechecked against a current Osmo document. The international page lists different color names and numbers (for example 007 Teak Clear) from the US sheet; the US sheet is used here.",
       "specs": {
         "cost": {
-          "value": "About $159–$164 per 2.5 L at Tools for Working Wood and $55.50 per 0.75 L at Lee Valley (US), seen in a search; about $0.24–$0.28 per sq ft per coat, or about $0.49–$0.57 for the 2 coats on raw wood. The two retailers' currency wasn't stated on the first page, and I could not open either page from here.",
+          "value": "$163.99 per 2.5 L and $52.99–$53.99 per 0.75 L (depending on the tone) at Tools for Working Wood; about $0.25–$0.28 per sq ft per coat, or about $0.50–$0.55 for the 2 coats on raw wood.",
           "unit": null,
-          "source": null,
-          "sources": [
-            "https://toolsforworkingwood.com/store/item/OS-DO.XX/Decking+Oil",
-            "https://www.leevalley.com/en-us/shop/tools/finishing/oils/drying-oils/114879-osmo-rosewood-decking-oil"
-          ],
-          "verified": false
+          "source": "https://toolsforworkingwood.com/store/item/OS-DO.XX/Decking+Oil",
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "No grit is given. New hard or oily wood must weather first (about 6 weeks for softwoods, about 12 weeks for pressure-treated, thermo-treated or tropical wood). Old microporous stains: clean or lightly sand; old varnish: remove completely.",
@@ -1946,7 +1943,8 @@
           "value": "About 10–14 days (Osmo UK's figure for all its products)",
           "unit": null,
           "source": "https://osmouk.com/faq/application/what-is-the-curing-time-for-your-products/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coats": {
           "value": "2 coats on raw wood; 1 coat to renovate a clean surface. (The sheet's header says \"1 COAT\", but its text calls for a second coat.)",
@@ -2026,10 +2024,11 @@
       "note": "This is a clear top coat, not a standalone finish: Osmo says it goes over a pigmented oil (such as a colored Osmo Decking-Oil) and is not suitable for a single-product application, so its numbers cover the top coat only and the base coat is extra. Specs are from Osmo's international product page. Coverage and odor wording are from Osmo's international product sheet (Version 06/15, Shopify CDN) because the current page doesn't give them; that sheet differs from the page on small details (for example 20% against 18% wood moisture). No US Osmo sheet was found. Osmo's own US site redirects to osmo.de, so the product link is the international page.",
       "specs": {
         "cost": {
-          "value": "$53.99 per 0.75 L and $163.99 per 2.5 L (listed as unavailable) at Tools for Working Wood, seen in a search; about $0.25–$0.28 per sq ft for the one coat, not counting the base coat it has to go over. I could not open the page from here.",
+          "value": "$53.99 per 0.75 L and $163.99 per 2.5 L at Tools for Working Wood; about $0.25–$0.28 per sq ft for the one coat, not counting the base coat it has to go over.",
           "unit": null,
           "source": "https://toolsforworkingwood.com/store/item/OS-ASDO.XX",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "sandingGrit": {
           "value": "No grit is given. It goes over an oiled base coat of pigmented oil. Wood must be clean, dry and frost-free (moisture 18% max). Old microporous finishes: clean thoroughly; old paints, varnishes and lacquers: remove completely.",
@@ -2053,7 +2052,8 @@
           "value": "About 10–14 days (Osmo UK's figure for all its products)",
           "unit": null,
           "source": "https://osmouk.com/faq/application/what-is-the-curing-time-for-your-products/",
-          "verified": false
+          "verified": true,
+          "retrieved": "2026-12-13"
         },
         "coats": {
           "value": "1 top coat over a base coat of pigmented oil (for example a colored Osmo Decking-Oil); 1 coat to renovate a clean surface. Osmo says it is not suitable as a single-product finish.",
@@ -2071,11 +2071,12 @@
           "value": "About 258 sq ft per litre (24 m² per litre) for one coat, on smooth planed or cut wood; depends heavily on the wood's condition",
           "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0595/0533/files/430.pdf",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://toolsforworkingwood.com/store/item/OS-ASDO.XX"
           ],
-          "note": "From Osmo's international product sheet (Version 06/15) on a Shopify CDN, matching the retailer listing; the current Osmo page doesn't state a coverage figure."
+          "note": "From Osmo's international product sheet (Version 06/15) on a Shopify CDN, matching the retailer listing; the current Osmo page doesn't state a coverage figure.",
+          "retrieved": "2026-12-13"
         },
         "sheenLevels": {
           "value": "Satin",
@@ -2093,11 +2094,12 @@
           "value": "Faint/mild; odorless after drying. VOC max 500 g/L (EU limit).",
           "unit": null,
           "source": "https://cdn.shopify.com/s/files/1/0595/0533/files/430.pdf",
-          "verified": false,
+          "verified": true,
           "sources": [
             "https://int.osmo.com/finishes/exterior-finishes/finishes-for-decking-and-paving/anti-slip-decking-oil"
           ],
-          "note": "The odor wording is from Osmo's international product sheet (Version 06/15); the VOC figure is on the current Osmo page."
+          "note": "The odor wording is from Osmo's international product sheet (Version 06/15); the VOC figure is on the current Osmo page.",
+          "retrieved": "2026-12-13"
         },
         "sandingScratches": {
           "value": null,
