@@ -111,3 +111,63 @@ The site is for US buyers (Fiddes USA). The compared product, Rustins' **Briwax 
 2. ~~Add `briwax.com` and `go.rockler.com` to the environment?~~ Done 12/12 (Gabriel approved). The US safety data sheet is read; briwax.com itself still blocks automated requests, so **please open https://briwax.com/product/briwax-original-16oz/ in a browser** and send the directions, colors and sizes if you switch.
 3. If you keep the UK product: odor is a judgment call (Fiddes has far fewer aromatic solvents, but no source compares the smells). Leave it as no winner (my recommendation), or give it to Fiddes under §6?
 4. Fiddes says Supreme is "virtually odour free", but its own safety data sheet says "Characteristic" and Fine Woodworking found "a fairly strong mineral spirits smell". The site already shows both; worth mentioning to Tom?
+
+---
+
+## 6. DECIDED 12/13 (Gabriel): switch to US Briwax Original
+
+Gabriel decided the Wax Polish comparison uses **US Briwax Original** (Briwax International, Inc.), the product US buyers can buy, instead of Rustins' UK Briwax Wax Polish. **Gavin's Claude Code: replace `briwax-wax-polish` in `products.json` with the entry below** (suggested id `briwax-original-us`), and use these verdicts.
+
+Sources used below:
+- **US safety data sheet** (Briwax International, Inc., version 2.00, 20/01/2017, via Rockler): https://go.rockler.com/msds/grp11468-briwax-original.PDF
+- **Rockler listing** (opened 12/12): https://www.rockler.com/briwax-original-formula
+- **Official directions for the toluene formula:** Rustins' UK Briwax Original data sheet (June 2019): https://www.rustins.ltd/images/files/1751-PDS-Briwax%20Original%20Wax%20Polish_PDS%202019.pdf. This is the closest official source, but it's the UK version of the same formula, so values from it are `verified: false` with a note, until someone reads the US directions on briwax.com in a browser.
+- **Fine Woodworking wax test** (tested Briwax Original): https://www.finewoodworking.com/project-guides/finishing/which-waxes-work-best
+
+### Product entry
+
+- **brand:** Briwax · **name:** Briwax Original (US) · **productUrl:** https://briwax.com/product/briwax-original-16oz/ (the maker's US page; it blocks automated reading, so open it in a browser to confirm)
+
+| Criterion | Value | Source | verified |
+|---|---|---|---|
+| Cost | $39.99 per 16 oz tin, checked 2026-12-12. No cost per sq ft: Briwax publishes no coverage figure. | Rockler | true |
+| Sanding grit | No grit given: "The surface must be clean and dry." | UK 2019 data sheet | false (note: UK version of the formula) |
+| Application options | Soft lint-free cloth or 0000 steel wool, working with the grain; buff with a lint-free cotton cloth once dry. Not designed for areas in contact with water or heat. | UK 2019 data sheet | false (same note) |
+| Drying time | "Quick drying"; buff once dry; re-apply if required "after a few minutes". No time in minutes is given. | UK 2019 data sheet | false (same note) |
+| Curing time | N/A for this product type | — | — |
+| Number of coats | "One coat is usually sufficient but a second coat may be applied to obtain a higher sheen." | UK 2019 data sheet | false (same note) |
+| Abrasion between coats | N/A for this product type | — | — |
+| Coverage | "N/A" (not given by the maker) | UK 2019 data sheet | false (same note) |
+| Sheen levels | High luster: "a higher luster finish faster" (Rockler); "one of the highest shines" (Fine Woodworking) | Rockler; Fine Woodworking | true |
+| Tint options | At least Clear, Light Brown and Dark Brown (the full US color list is on briwax.com, not yet read) | Rockler | false |
+| Odor | "Moderate Aromatic"; 60–90% toluene. Fine Woodworking: "The strongest smelling wax, probably from its toluene solvent." | US safety data sheet; Fine Woodworking | true |
+| Sanding scratches | N/A for this product type | — | — |
+| Ease of application | Fine Woodworking: "hard to apply evenly, which meant that buffing out took more effort" | Fine Woodworking | true (read in full) |
+| Aesthetics | Fine Woodworking: no substantial difference in the final appearance of the test boards | Fine Woodworking | true |
+| Durability | No independent test found | — | — |
+
+### Verdicts (Fiddes Supreme vs US Briwax Original)
+
+| Criterion | Winner | Explanation to show |
+|---|---|---|
+| Cost | No winner | Fiddes is $17.50 per 400 ml (about $0.25 per sq ft per coat). Briwax is $39.99 per 16 oz tin but publishes no coverage, so the two can't be compared per square foot. |
+| Sanding grit | No winner | Fiddes gives grit steps; Briwax only says the surface must be clean and dry. |
+| Application options | No winner | Both go on with a cloth (Fiddes also brush or sponge; Briwax also 0000 steel wool) and are buffed off. |
+| Drying time | **No winner** | Fiddes buffs after about 3 minutes; Briwax says only "quick drying" and gives no time. Fine Woodworking found both dry fast. |
+| Curing time | N/A | Wax polishes are buffed within minutes; no cure stage. |
+| Number of coats | **Tie** | Both say one coat is usually enough, with more for a deeper sheen. |
+| Abrasion between coats | N/A | Neither is sanded between coats. |
+| Coverage | No winner | Fiddes claims 172 sq ft per litre; Briwax gives none. |
+| Sheen levels | No winner | Briwax gives a high luster; Fiddes is buffed to the sheen you want. Neither is better. |
+| Tint options | No winner | Fiddes has Clear plus 7 shades; Briwax's full US list wasn't available to check. |
+| Odor | **Fiddes** | Briwax Original is 60–90% toluene, and Fine Woodworking called it "the strongest smelling wax". Fiddes is toluene-free with 5–10% aromatics; Fine Woodworking found "a fairly strong mineral spirits smell". |
+| Sanding scratches | N/A | Not a property of a wax polish. |
+| Ease of application | **Fiddes** | Fine Woodworking tested this formula: Briwax was "hard to apply evenly", while Fiddes was "easy to buff out as long as the coating was thin". |
+| Aesthetics | Tie | Fine Woodworking: no substantial difference in final appearance. |
+| Durability | No winner | No comparative test. |
+
+**Result: Fiddes 2 (odor, ease of application), Briwax 0 → Best Overall: Fiddes Supreme Wax Polish.**
+
+Suggested "why it wins" text: "Fiddes Supreme wins the two criteria where the products clearly differ: it's much milder-smelling than Briwax Original, which is mostly toluene, and Fine Woodworking found it easier to apply evenly. On drying time, coats and looks, the two are close or can't be compared."
+
+**Still to do before 12/14:** open https://briwax.com/product/briwax-original-16oz/ in a browser and record the US directions (buff time, coats), the full color list and the sizes. If the US directions give a buff time over 3 minutes, drying time goes to Fiddes (Fiddes 3–0).
