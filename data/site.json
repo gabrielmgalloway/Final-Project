@@ -1,7 +1,7 @@
 {
   "siteName": "Grain & Finish",
   "tagline": "Honest comparisons of premium wood finishes.",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-15",
   "nav": [
     {
       "label": "Home",
@@ -31,7 +31,7 @@
   "footer": {
     "copyright": "Grain & Finish © 2026"
   },
-  "disclosure": "",
+  "disclosure": "Grain & Finish was built for Fiddes USA, which sells some of the products we compare. We pick winners by the same published rules for every brand, and we say so when a competitor is better.",
   "howWePickWinners": {
     "label": "How we pick winners",
     "body": "We compare every product in a finish type on the same 15 criteria, from cost and drying time to coverage, odor, ease of application and durability. For each criterion we use the manufacturer's published figures first. Where a maker publishes nothing, as with ease of application, durability or how the finish looks, we weigh what independent reviewers and customers report, and link those sources. A criterion only counts as a win when one product is clearly ahead; ties and criteria that don't apply count for no one. Best Overall goes to the product with the most wins. If products tie on wins, the cheaper one gets the pick. If none is clearly cheaper, we call it a tie."
