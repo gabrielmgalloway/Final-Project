@@ -29,16 +29,16 @@
       "showHwoBox": true,
       "verdicts": {
         "cost": {
-          "winner": null,
-          "explanation": "We don't pick a winner on cost. Prices were checked on 2026-12-10. Fiddes is $59.25 a litre, about $0.23–$0.28 per sq ft per coat, so about $0.46–$0.55 for its two coats. Osmo is $56.99–$57.99 per 0.75 L (and $169.99 per 2.5 L at Woodcraft), about $0.26–$0.30 per coat, so about $0.53–$0.60 for two. Rubio's single coat works out to about $0.37–$0.62 per sq ft ($0.29–$0.49 for the uncolored Pure). The ranges overlap, so no one is clearly cheapest."
+          "winner": "tie",
+          "explanation": "Prices were checked on 2026-12-10. Fiddes is $59.25 a litre, about $0.23–$0.28 per sq ft per coat, so about $0.46–$0.55 for its two coats. Osmo is $56.99–$57.99 per 0.75 L (and $169.99 per 2.5 L at Woodcraft), about $0.26–$0.30 per coat, so about $0.53–$0.60 for two. Rubio's single coat works out to about $0.37–$0.62 per sq ft ($0.29–$0.49 for the uncolored Pure). The ranges overlap, so no one is clearly cheapest. No product is better on the facts we have, so we call it a tie."
         },
         "sandingGrit": {
-          "winner": null,
-          "explanation": "This is a prep detail, not a quality score. Fiddes asks for 150 grit, Rubio for 120 on furniture (100–150 is fine) or 100–120 on floors, and Osmo for 100–150 on floors or 180–240 on furniture. We don't pick a winner."
+          "winner": "tie",
+          "explanation": "This is a prep detail, not a quality score. Fiddes asks for 150 grit, Rubio for 120 on furniture (100–150 is fine) or 100–120 on floors, and Osmo for 100–150 on floors or 180–240 on furniture. No product is better on the facts we have, so we call it a tie."
         },
         "applicationOptions": {
-          "winner": null,
-          "explanation": "All three go on thin with a brush, pad or cloth. Osmo and Fiddes are ready to use. Rubio is a two-part mix (about 3 parts A to 1 part B) with a 4–6 hour working time once mixed. That is a difference, but not clearly a better or worse one, so we don't pick a winner."
+          "winner": "tie",
+          "explanation": "All three go on thin with a brush, pad or cloth. Osmo and Fiddes are ready to use. Rubio is a two-part mix (about 3 parts A to 1 part B) with a 4–6 hour working time once mixed. That is a difference, but not a better or worse one. No product is better on the facts we have, so we call it a tie."
         },
         "dryTimeHours": {
           "winner": "fiddes-hwo",
@@ -122,8 +122,8 @@
           "explanation": "Fiddes gives grit steps (120, then 180–220). Briwax only says the surface must be clean and dry. There's nothing to rank."
         },
         "applicationOptions": {
-          "winner": null,
-          "explanation": "Both go on with a cloth and are buffed off. Fiddes also lists a brush or sponge; Briwax also 0000 steel wool. Neither is clearly better."
+          "winner": "tie",
+          "explanation": "Both go on with a cloth and are buffed off. Fiddes also lists a brush or sponge; Briwax also 0000 steel wool. Neither is better on the facts we have, so we call it a tie."
         },
         "dryTimeHours": {
           "winner": null,
@@ -146,8 +146,8 @@
           "explanation": "Fiddes claims 172 sq ft per litre. Briwax gives no coverage figure, so there's nothing to compare."
         },
         "sheenLevels": {
-          "winner": null,
-          "explanation": "Briwax gives a high luster; Fiddes is buffed to the sheen you want. Neither is better."
+          "winner": "tie",
+          "explanation": "Briwax gives a high luster; Fiddes is buffed to the sheen you want. Neither is better on the facts we have, so we call it a tie."
         },
         "tintOptions": {
           "winner": "briwax-original-us",
@@ -192,7 +192,7 @@
       "bestOverall": {
         "productId": "watco-danish-oil",
         "reason": "Watco Danish Oil wins the most criteria: 2, against 1 for Fiddes Danish Oil and none for Rustins.",
-        "summary": "Watco wins 2 of the 3 criteria where we could pick a winner (number of coats and tint options). Fiddes wins one (coverage), and sheen is a tie. 11 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data. Watco is for indoor use only and is not recommended for floors.",
+        "summary": "Watco wins 2 of the 3 criteria where we could pick a winner (number of coats and tint options). Fiddes wins one (coverage), and sheen and application options are ties. 10 criteria don't have enough data to call, because the makers don't publish the numbers or no independent test exists, so this is a result on partial data. Watco is for indoor use only and is not recommended for floors.",
         "runnersUp": []
       },
       "showHwoBox": false,
@@ -206,8 +206,8 @@
           "explanation": "Watco gives full steps (120, 150, 180, then 220). Fiddes only gives a grit for renovating (150), and Rustins gives none. More detail isn't a better product, so we pick no winner."
         },
         "applicationOptions": {
-          "winner": null,
-          "explanation": "All three are brushed or ragged on and the surplus wiped off. Watco says it is for indoor use only and is not recommended for floors; Fiddes and Rustins don't say either way. We don't pick a winner."
+          "winner": "tie",
+          "explanation": "All three are brushed or ragged on and the surplus wiped off. Watco says it is for indoor use only and is not recommended for floors; Fiddes and Rustins don't say either way. No product is better on the facts we have, so we call it a tie."
         },
         "dryTimeHours": {
           "winner": null,
@@ -277,7 +277,7 @@
       "bestOverall": {
         "productId": "rubio-monocoat-hybrid-wood-protector",
         "reason": "Rubio Monocoat Hybrid Wood Protector wins the most criteria: 4, against 1 for Fiddes and none for any of the three Osmo oils.",
-        "summary": "Rubio Monocoat wins the most criteria (4 of the 5 where we could pick a winner): number of coats, tint options, odor and curing time. Fiddes wins drying time, and none of the three Osmo oils wins any. 10 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared, so this is a result on partial data. Of the Osmo oils, UV-Protection Oil is for vertical surfaces only, Decking-Oil is the one made for decks, and Anti-Slip Decking Oil is a clear top coat that goes over a colored base coat, not a standalone finish.",
+        "summary": "Rubio Monocoat wins the most criteria (4 of the 5 where we could pick a winner): number of coats, tint options, odor and curing time. Fiddes wins drying time, and none of the three Osmo oils wins any. Cost, coverage, application options and abrasion between coats are ties, and 6 criteria don't have enough data to call, so this is a result on partial data. Of the Osmo oils, UV-Protection Oil is for vertical surfaces only, Decking-Oil is the one made for decks, and Anti-Slip Decking Oil is a clear top coat that goes over a colored base coat, not a standalone finish.",
         "runnersUp": [
           {
             "label": "Fastest drying between coats",
@@ -292,16 +292,16 @@
       "showHwoBox": false,
       "verdicts": {
         "cost": {
-          "winner": null,
-          "explanation": "We don't pick a winner. Fiddes is about $0.67–$0.81 per sq ft for its minimum 3 coats and Rubio about $0.58–$1.17 for its single application. Osmo UV-Protection Oil is about $0.64 for 2 coats and Osmo Decking-Oil about $0.50–$0.55 for 2 coats. Osmo Anti-Slip Decking Oil is about $0.25–$0.28 for its one coat, but it is a top coat that must go over a base coat, so that is only part of the cost of a finished deck. The ranges overlap and coverage depends on the wood, so no product is clearly cheapest."
+          "winner": "tie",
+          "explanation": "Fiddes is about $0.67–$0.81 per sq ft for its minimum 3 coats and Rubio about $0.58–$1.17 for its single application. Osmo UV-Protection Oil is about $0.64 for 2 coats and Osmo Decking-Oil about $0.50–$0.55 for 2 coats. Osmo Anti-Slip Decking Oil is about $0.25–$0.28 for its one coat, but it is a top coat that must go over a base coat, so that is only part of the cost of a finished deck. The ranges overlap and coverage depends on the wood, so no product is clearly cheapest. No product is better on the facts we have, so we call it a tie."
         },
         "sandingGrit": {
           "winner": null,
           "explanation": "The brands aren't comparable: Fiddes gives grits for preparing and between coats (120, then 320), Rubio only gives grits for removing an old finish, and the three Osmo oils give no grit. Osmo Decking-Oil says new hard or oily wood must weather for weeks first, and Anti-Slip Decking Oil goes over a base coat that has already been applied."
         },
         "applicationOptions": {
-          "winner": null,
-          "explanation": "All go on with a brush; Osmo also names a microfibre roller (UV-Protection Oil), a cloth or a long-handled Decking Brush (Decking-Oil) and the 150 mm Decking Brush (Anti-Slip Decking Oil). Fiddes and the three Osmo oils are ready to use. Rubio needs a cleaning step first and a 10% accelerator mix on horizontal surfaces. Osmo's UV-Protection Oil is for vertical surfaces only, Decking-Oil is made for decks, and Anti-Slip Decking Oil is a top coat for decks and stairs. These are differences, not clearly better or worse, so we don't pick a winner."
+          "winner": "tie",
+          "explanation": "All go on with a brush; Osmo also names a microfibre roller (UV-Protection Oil), a cloth or a long-handled Decking Brush (Decking-Oil) and the 150 mm Decking Brush (Anti-Slip Decking Oil). Fiddes and the three Osmo oils are ready to use. Rubio needs a cleaning step first and a 10% accelerator mix on horizontal surfaces. Osmo's UV-Protection Oil is for vertical surfaces only, Decking-Oil is made for decks, and Anti-Slip Decking Oil is a top coat for decks and stairs. No product is better on the facts we have, so we call it a tie."
         },
         "dryTimeHours": {
           "winner": "fiddes-exterior-high-build-wood-oil",
@@ -316,12 +316,12 @@
           "explanation": "Rubio is a single application that works on its own. Osmo UV-Protection Oil and Decking-Oil need 2 coats on raw wood (1 to renovate), and Fiddes at least 3 plus a yearly refinish. Osmo Anti-Slip Decking Oil is 1 coat, but only on top of a base coat of pigmented oil, so a new deck needs at least 2 layers in total. These are the makers' own instructions."
         },
         "abrasionBetweenCoats": {
-          "winner": null,
-          "explanation": "Fiddes says to sand lightly with 320 grit after the first coat. The three Osmo oils say to apply without sanding. Rubio is a one-layer system, so the question doesn't come up. We don't pick a winner."
+          "winner": "tie",
+          "explanation": "Fiddes says to sand lightly with 320 grit after the first coat. The three Osmo oils say to apply without sanding. Rubio is a one-layer system, so the question doesn't come up. No product is better on the facts we have, so we call it a tie."
         },
         "coverage": {
-          "winner": null,
-          "explanation": "The ranges overlap, so we don't pick a winner: Fiddes claims about 215–258 sq ft per litre per coat, Rubio 150–300 for its one application, Osmo Decking-Oil about 260, Osmo Anti-Slip Decking Oil about 258 and Osmo UV-Protection Oil about 192 per coat."
+          "winner": "tie",
+          "explanation": "The ranges overlap: Fiddes claims about 215–258 sq ft per litre per coat, Rubio 150–300 for its one application, Osmo Decking-Oil about 260, Osmo Anti-Slip Decking Oil about 258 and Osmo UV-Protection Oil about 192 per coat. No product is better on the facts we have, so we call it a tie."
         },
         "sheenLevels": {
           "winner": null,
@@ -372,22 +372,22 @@
       "bestOverall": {
         "productId": "zinsser-bulls-eye-shellac",
         "reason": "Zinsser Bulls Eye Shellac wins the most criteria: 1, against none for the other six.",
-        "summary": "Zinsser Bulls Eye wins one criterion, number of coats (\"1 or more light coats\" against two or more for the others), and no other product wins any. That is a thin lead on partial data: drying time and abrasion between coats are ties, and 12 criteria have no winner yet because the makers don't publish the numbers or the numbers can't be compared. Fiddes Transparent Polish and Liberon's polishes are traditional French polishes (Liberon's four need a mop or rubber), while Bulls Eye is a ready-to-use brush-on shellac.",
+        "summary": "Zinsser Bulls Eye wins one criterion, number of coats (\"1 or more light coats\" against two or more for the others), and no other product wins any. That is a thin lead on partial data: six criteria are ties (cost, drying time, coverage, application options, abrasion between coats and tint options), and 8 don't have enough data to call, because the makers don't publish the numbers or no independent test exists. Fiddes Transparent Polish and Liberon's polishes are traditional French polishes (Liberon's four need a mop or rubber), while Bulls Eye is a ready-to-use brush-on shellac.",
         "runnersUp": []
       },
       "showHwoBox": false,
       "verdicts": {
         "cost": {
-          "winner": null,
-          "explanation": "We don't pick a winner on cost. Per sq ft per coat, Fiddes is about $0.22 at its sale price ($19.00 a litre; regular $47.70) and Bulls Eye about $0.21–$0.32 ($31.98 a quart at Home Depot), so neither is clearly cheaper. Liberon Easy French Polish is much dearer at about $1.24–$1.86 ($39.99 per 250 ml at Rockler). Liberon's four traditional polishes have no US price, only UK prices of about £11.78–£16.74 for 250 ml."
+          "winner": "tie",
+          "explanation": "Per sq ft per coat, Fiddes is about $0.22 at its sale price ($19.00 a litre; regular $47.70) and Bulls Eye about $0.21–$0.32 ($31.98 a quart at Home Depot), so neither is clearly cheaper. Liberon Easy French Polish is much dearer at about $1.24–$1.86 ($39.99 per 250 ml at Rockler). Liberon's four traditional polishes have no US price, only UK prices of about £11.78–£16.74 for 250 ml. Fiddes and Bulls Eye are level as the cheapest, so we call it a tie."
         },
         "sandingGrit": {
           "winner": null,
           "explanation": "Bulls Eye gives grit steps (220 or finer between coats; 80–100 on old bare wood). All five Liberon polishes say extra-fine paper and give no number, and Fiddes gives none on this product's page. There is nothing to compare."
         },
         "applicationOptions": {
-          "winner": null,
-          "explanation": "Fiddes names brush or rubber (pad). Bulls Eye is brush, pad or cloth, and also comes as a spray can. Liberon Easy French Polish is a brush or lint-free cloth and is best on small to medium pieces, while Liberon's four traditional polishes (Button, Garnet, Black, Special Pale) are for a French polishing mop or rubber only, which takes more skill. These are differences, not clearly better or worse, so we don't pick a winner."
+          "winner": "tie",
+          "explanation": "Fiddes names brush or rubber (pad). Bulls Eye is brush, pad or cloth, and also comes as a spray can. Liberon Easy French Polish is a brush or lint-free cloth and is best on small to medium pieces, while Liberon's four traditional polishes (Button, Garnet, Black, Special Pale) are for a French polishing mop or rubber only, which takes more skill. No product is better on the facts we have, so we call it a tie."
         },
         "dryTimeHours": {
           "winner": "tie",
@@ -406,16 +406,16 @@
           "explanation": "Fiddes (P320–400 grit, per a UK retailer), Bulls Eye (220 grit or finer) and Liberon (0000 steel wool, for Easy French Polish and, per Liberon's French polishing guide, the four traditional polishes) all call for a light sanding or rub-down between coats. That is a tie."
         },
         "coverage": {
-          "winner": null,
-          "explanation": "The ranges overlap, so we don't pick a winner. Bulls Eye claims about 106–159 sq ft per litre and Liberon Easy French Polish about 86–129, so Bulls Eye isn't clearly ahead of every product. Fiddes claims about 86, and a UK retailer gives up to about 86 for Liberon Button and Black; Garnet and Special Pale publish none."
+          "winner": "tie",
+          "explanation": "The ranges overlap. Bulls Eye claims about 106–159 sq ft per litre and Liberon Easy French Polish about 86–129, so Bulls Eye isn't clearly ahead of every product. Fiddes claims about 86, and a UK retailer gives up to about 86 for Liberon Button and Black; Garnet and Special Pale publish none. Bulls Eye and Liberon Easy French Polish are level at the top, so we call it a tie."
         },
         "sheenLevels": {
           "winner": null,
           "explanation": "Bulls Eye is one mid-tone sheen. Fiddes and the five Liberon polishes have no fixed levels: gloss builds with the number of coats and burnishing. There is nothing to compare."
         },
         "tintOptions": {
-          "winner": null,
-          "explanation": "Bulls Eye comes in Clear and Amber and can be tinted. Fiddes Transparent Polish keeps a slight amber tint and can carry Fiddes dyes or pigments. Liberon sells five shades, each as its own product: Easy French Polish (clear), Special Pale (colorless), Button (golden brown), Garnet (dark brown) and Black. We compare product to product, and Fiddes also sells other shellac shades as separate products, so we pick no winner."
+          "winner": "tie",
+          "explanation": "Bulls Eye comes in Clear and Amber and can be tinted. Fiddes Transparent Polish keeps a slight amber tint and can carry Fiddes dyes or pigments. Liberon sells five shades, each as its own product: Easy French Polish (clear), Special Pale (colorless), Button (golden brown), Garnet (dark brown) and Black. No product is better on the facts we have, so we call it a tie."
         },
         "odor": {
           "winner": null,

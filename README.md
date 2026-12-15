@@ -14,7 +14,7 @@ The site has six pages:
 |---|---|
 | Home (`index.html`) | Says what the site is and offers three paths: full comparison, "which finish should I use?", and the quick best brand. |
 | Which Finish Should I Use? (`which-finish.html`) | A picker ("What are you finishing?") that shows the finish types that suit the project, including types Fiddes doesn't sell, such as polyurethane. |
-| Compare (`compare.html?finish=<id>`) | The full brand-by-brand comparison for one finish type: 15 criteria, a winner (or tie, or "no winner yet") for each, and a Best Overall. |
+| Compare (`compare.html?finish=<id>`) | The full brand-by-brand comparison for one finish type: 15 criteria, a winner (or tie, N/A, or "not enough data") for each, and a Best Overall. |
 | Best Brands (`best-brands.html?finish=<id>`) | The short answer: the Best Overall brand for one finish type and why. |
 | Why Hard Wax Oil? (`why-hard-wax-oil.html`) | The case for hard wax oil over polyurethane, with a short, honest "when poly might make sense" section. |
 | About (`about.html`) | Who made the site, the Fiddes USA connection, and every source used. |
@@ -90,7 +90,7 @@ Each category in `data/products.json` has `"verdicts"`, one per criterion:
 }
 ```
 
-`"winner"` is a product id, `"tie"`, `"n/a"` (doesn't apply to this type of product), or `null` (no winner yet). Write 2–4 sentences in `"explanation"` that say why, using only sourced facts.
+`"winner"` is a product id, `"tie"`, `"n/a"` (doesn't apply to this type of product), or `null` (shown as "Not enough data": the makers don't publish the figure or no test exists). Write 2–4 sentences in `"explanation"` that say why, using only sourced facts.
 
 `"bestOverall"` names the product that wins the most criteria. Ties and "n/a" count for nobody. If two products win the same number, the one that wins Cost gets it; if Cost has no winner, it's a tie and `"productId"` is `null`. Update `"reason"` and `"summary"` to match.
 
