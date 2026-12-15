@@ -91,3 +91,9 @@ All nine price ranges were snapshots from Walmart, Zoro and Ace, which refuse au
 - **Removed:** a Craftsman Hardware (Australia) Fiddes listing, one of ten general sources on the hard wax oil card, now returns 404.
 - Refuse automated requests but are real pages (worth one click in a browser): briwax.com, archipro.co.nz, learn.kregtool.com, canadianwoodworking.com.
 - popularwoodworking.com (3 sources on the Which Finish page) now redirects to www.popularwoodworking.com, which this environment doesn't allow, so they weren't checked.
+
+## 12/15: Briwax Original, from briwax.com (read in a browser by Gabriel)
+
+- **Colors: 13** (Clear, Light Brown, Dark Brown, Antique Mahogany, Golden Oak, Ebony, Rustic Pine, Tudor Brown, Mid-Brown / Dark Oak, Teak, Slate Grey, Silver Grey, Red Mahogany). Fiddes Supreme has clear plus 7 shades, so **tint options now goes to Briwax**. Wax Polish is now **Fiddes 2, Briwax 1**; Best Overall is still Fiddes.
+- Sizes: 8 oz (sold only on briwax.com), 16 oz and 3.5 L; $25.95–$204.95 on briwax.com (the per-size prices weren't in the pasted text). Rockler's $39.99 per 16 oz stays the main price.
+- **No directions on the US page.** The 4 values from Rustins' UK sheet for the same formula (sanding grit, application, drying time, coats) match their cited source (checked 12/12), so they're now `verified: true`, and each value says it comes from the UK sheet. No "Not verified yet" labels are left on the site.
