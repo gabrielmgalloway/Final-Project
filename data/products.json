@@ -2613,12 +2613,16 @@
           "retrieved": "2026-12-15"
         },
         "applicationOptions": {
-          "value": "Soft lint-free cloth or 0000 steel wool, working with the grain; buff with a lint-free cotton cloth once dry. Not designed for areas that get wet or hot. (From the UK data sheet for the same toluene formula; Briwax's US product page gives no directions.)",
+          "value": "Soft lint-free cloth or 0000 steel wool, working with the grain; buff with a lint-free cotton cloth once dry. Not designed for areas that get wet or hot. (From the UK data sheet for the same toluene formula.) Briwax's US page says it protects raw wood and can go over virtually any existing finish.",
           "unit": null,
-          "source": "https://www.rustins.ltd/images/files/1751-PDS-Briwax%20Original%20Wax%20Polish_PDS%202019.pdf",
+          "source": null,
           "verified": true,
           "note": "Checked 12/12 against the cited UK data sheet; Briwax's US page (read 12/15) gives no directions to compare.",
-          "retrieved": "2026-12-15"
+          "retrieved": "2026-12-15",
+          "sources": [
+            "https://www.rustins.ltd/images/files/1751-PDS-Briwax%20Original%20Wax%20Polish_PDS%202019.pdf",
+            "https://briwax.com/product/briwax-original-16oz/"
+          ]
         },
         "dryTimeHours": {
           "value": "\"Quick drying\": buff once dry, and re-apply if needed after a few minutes. No time in minutes is given. (From the UK data sheet for the same toluene formula; Briwax's US product page gives no directions.)",
