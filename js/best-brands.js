@@ -28,8 +28,12 @@
     }));
     var picker = el("div", { className: "compare-picker" }, [
       el("label", { for: "finish-select", text: text.pickerLabel }),
-      select
-    ]);
+      select,
+      text.pickerHelp ? el("p", { className: "compare-picker__help" }, [
+        text.pickerHelp + " ",
+        el("a", { href: text.pickerHelpHref, text: text.pickerHelpLink })
+      ]) : null
+    ].filter(Boolean));
 
     select.addEventListener("change", function () {
       var url = new URL(location.href);

@@ -12,6 +12,7 @@
   margin-bottom: var(--space-5);
 }
 .compare-picker label { font-weight: 700; color: var(--color-heading); }
+.compare-picker__help { flex-basis: 100%; margin: 0; font-size: var(--font-size-small); color: var(--color-muted); }
 .compare-picker select {
   min-height: 44px;
   min-width: 14rem;

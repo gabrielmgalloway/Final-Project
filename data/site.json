@@ -63,15 +63,18 @@
     "buttons": [
       {
         "label": "Specific Finish Comparisons",
-        "href": "compare.html"
+        "href": "compare.html",
+        "hint": "Every brand of one finish type, side by side."
       },
       {
         "label": "Which Finish Should I Use?",
-        "href": "which-finish.html"
+        "href": "which-finish.html",
+        "hint": "Not sure what type of finish you need? Start here."
       },
       {
         "label": "Best Brand for Each Finish",
-        "href": "best-brands.html"
+        "href": "best-brands.html",
+        "hint": "The quick answer: our top brand for each finish type."
       }
     ],
     "hwoTeaser": {
@@ -81,7 +84,9 @@
       "linkHref": "why-hard-wax-oil.html"
     },
     "finishCardsHeading": "Finishes we compare",
-    "finishCardLinkLabel": "Compare brands →"
+    "finishCardLinkLabel": "Compare brands →",
+    "disclosureLinkLabel": "More about us",
+    "disclosureLinkHref": "about.html"
   },
   "whichFinish": {
     "heading": "Which Finish Should I Use?",

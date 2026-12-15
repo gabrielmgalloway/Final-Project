@@ -470,11 +470,15 @@ small { color: var(--color-muted); font-size: var(--font-size-small); }
   margin-bottom: var(--space-6);
 }
 .home-buttons__btn {
+  flex-direction: column;
+  gap: var(--space-1);
   min-height: 72px;
   padding: var(--space-3) var(--space-4);
   font-size: 1.1rem;
   text-align: center;
 }
+.home-buttons__hint { font-size: var(--font-size-small); font-weight: 400; }
+.home-hero__disclosure { margin-top: var(--space-2); max-width: 60ch; color: var(--color-muted); font-size: var(--font-size-small); }
 @media (max-width: 700px) {
   .home-buttons { grid-template-columns: minmax(0, 1fr); }
   .home-buttons__btn { min-height: 60px; }

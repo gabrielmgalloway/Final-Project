@@ -32,7 +32,10 @@
     "reviewsCons": "Complaints",
     "reviewsSources": "Sources",
     "noData": "We haven't built the {finish} comparison yet. Check back soon.",
-    "tieName": "No single winner (tie)"
+    "tieName": "No single winner (tie)",
+    "pickerHelp": "Not sure which type of finish you need?",
+    "pickerHelpLink": "Find the right finish for your project →",
+    "pickerHelpHref": "which-finish.html"
   },
   "bestBrands": {
     "titleTemplate": "Best {finish} Finish & Stain Brand | Grain & Finish",
@@ -43,6 +46,9 @@
     "fullComparison": "See full comparison →",
     "noData": "We haven't picked a best {finish} brand yet. Check back soon.",
     "noVerdict": "We haven't picked a best {finish} brand yet. See the full comparison to see where each product stands.",
-    "tieHeading": "It's a tie"
+    "tieHeading": "It's a tie",
+    "pickerHelp": "Not sure which type of finish you need?",
+    "pickerHelpLink": "Find the right finish for your project →",
+    "pickerHelpHref": "which-finish.html"
   }
 }

@@ -14,12 +14,22 @@
     // 1. Headline + pitch
     var hero = el("section", { className: "home-hero" }, [
       el("h1", { text: home.headline }),
-      el("p", { className: "home-hero__pitch", text: home.pitch })
+      el("p", { className: "home-hero__pitch", text: home.pitch }),
+      // The Fiddes USA connection, up front as well as in the footer.
+      data.site.disclosure
+        ? el("p", { className: "home-hero__disclosure" }, [
+            data.site.disclosure + " ",
+            home.disclosureLinkHref ? el("a", { href: home.disclosureLinkHref, text: home.disclosureLinkLabel }) : null
+          ])
+        : null
     ]);
 
     // 2. Three buttons (A, B, C)
     var buttons = el("div", { className: "home-buttons" }, (home.buttons || []).map(function (b) {
-      return el("a", { className: "btn home-buttons__btn", href: b.href, text: b.label });
+      return el("a", { className: "btn home-buttons__btn", href: b.href }, [
+        el("span", { className: "home-buttons__label", text: b.label }),
+        b.hint ? el("span", { className: "home-buttons__hint", text: b.hint }) : null
+      ]);
     }));
 
     // 3. "Why hard wax oil?" teaser

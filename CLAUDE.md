@@ -73,7 +73,7 @@
   - **Gavin's files changed tonight:** `data/products.json` (values, verdicts, Best Overall text), `js/compare.js`, `css/compare.css`, `data/comparison-pages.json` (new `tableScrollHint`). Gavin's branch has nothing newer than `main`, so no merge conflicts as of 12/13.
   - Checks passed: all five finish types on both comparison pages and the other four pages at 375/768/1280 (no errors, overflow or stray text); full-site test (0 problems); Habit 1 test (a product added to `products.json` appears with no other edit); every page has a unique title and meta description; all 289 external links open in a new tab. Link check: 108 of 116 data URLs open; the rest refuse automated requests or are on hosts this environment doesn't allow (list in the research file).
   - **Next (before 12/14):** Gabriel reads briwax.com in a browser (US directions, colors, sizes) so the last 4 values can be verified; team reviews the Hard Wax Oil durability change and the open questions in `research/overnight-verification.md` (Rustins has no US seller: swap it like Briwax?; Fiddes Danish Oil "3 coats" vs "4 exterior"; Special Pale source); Tom's disclosure wording and answers; merge to `main` and check the live site and a real phone; user testing (§13 still deferred).
-- **12/15 (Gabriel's session):** briwax.com read in a browser: 13 colors, so **Wax Polish tint options goes to Briwax (Fiddes 2, Briwax 1; Best Overall still Fiddes)**. The US page has no directions, so the 4 UK-sheet values are verified against their cited UK source and say so in their text. **No "Not verified yet" labels are left.** Team decisions (durability, Rustins, Fiddes coats) settled; see §14. Disclosure written (§14). Still open for the final: user testing, real-phone check, the Liberon Special Pale source. Note: briwax.com's product Description tab contains an unrelated crypto-casino spam paragraph (likely injected); not used.
+- **12/15 (Gabriel's session):** briwax.com read in a browser: 13 colors, so **Wax Polish tint options goes to Briwax (Fiddes 2, Briwax 1; Best Overall still Fiddes)**. The US page has no directions, so the 4 UK-sheet values are verified against their cited UK source and say so in their text. **No "Not verified yet" labels are left.** Team decisions (durability, Rustins, Fiddes coats) settled; see §14. Disclosure written (§14). User testing session 1 done 12/15 (§13; two fixes made). Still open for the final: real-phone check, the Liberon Special Pale source. Note: briwax.com's product Description tab contains an unrelated crypto-casino spam paragraph (likely injected); not used.
 - **Known issues:** the look (spacing, heading sizes, overall polish) is good enough for the prototype but needs another pass later (Gabriel, 12/6). Also see "Not yet decided" and "Ask the client" at the bottom.
   - Fiddes publishes little: its data sheet is a safety data sheet, so cure time, abrasion between coats and sanding scratches are `null` for Fiddes. Sanding scratches, ease of application and aesthetics: resolved for the five finish types by the 12/10 review-based decisions; still null for makers who publish nothing and where no test exists.
   - Open question: whether to show that the Fiddes Hard Wax Oil safety data sheet classifies it as flammable and "may cause cancer" (H350, 30–60% naphtha). It is not one of the 15 criteria.
@@ -465,7 +465,7 @@ Stop after each step so the owner can check it in the browser before moving on.
 
 ## 13. Test plan
 
-> **Status: deferred by the team.** Fill this in before testing the prototype. The tasks below are a **draft** and haven't been approved yet.
+> **Status:** first session run 12/15 with the draft tasks below (results at the end of this section).
 
 - **Who tests:** 3–5 people who match real users (DIYers or handymen, not classmates). *Testers: TBD.* Tom tests separately for content and accuracy.
 - **Devices:** testers' own phones, plus one desktop.
@@ -484,9 +484,12 @@ Stop after each step so the owner can check it in the browser before moving on.
 **What to measure:** task success (alone / with a hint / not completed), time on task 3, problems seen (confusion, wrong taps, unreadable text), and 1–5 ratings (easy to use, looks professional, would use it again).
 
 **Results log** (fix the problems most testers hit first):
+**Session 1 (12/15, 1 tester, her own phone, run by Gabriel):** tasks 1, 3, 4 and 5 done alone (task 3 about 1 minute, not timed exactly); task 2 done alone after some looking around, but she used a brand comparison and named wax polish instead of using the Which Finish picker; task 6 needed a hint (pointed to the bottom of the page). Ratings: easy to use 4.5/5, looks professional 5/5, would use again 5/5. Most confusing part, in her words: the fast questions during the test, not the site.
+
 | Problem found | Testers who hit it | Fix | Retested? |
 |---|---|---|---|
-| | | | |
+| Didn't find the "Which Finish Should I Use?" picker for a "which finish for my table" question; went to a brand comparison instead | 1 of 1 | Each home button now has a one-line hint ("Not sure what type of finish you need? Start here."); Compare and Best Brands show "Not sure which type of finish you need? Find the right finish for your project →" under the finish dropdown | Not yet |
+| Needed a hint to find the Fiddes USA disclosure (footer only) | 1 of 1 | The disclosure line now also shows under the headline on the home page, with a "More about us" link | Not yet |
 
 ---
 
